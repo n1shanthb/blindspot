@@ -1,0 +1,29 @@
+{
+  "label": "arm_C2_map_4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 812313,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.516,
+  "x_request_id": "req_proxy_mxkfo55x_h8ydrw",
+  "first_event_s": 0.516,
+  "request_id": "resp_01a26a60fffa7886a2a4bac1bd3f8f06",
+  "reasoning_started_s": 11.516,
+  "first_answer_token_s": 185.219,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"case_ids_potentially_relevant\": [\"C1_RPM_BRANCH_106129_HNGX\", \"C2_CALLENDAR_SQUARE_160868\", \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\", \"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\n      \"complete_verbatim_span\": \"=== DOCUMENT POL00028750 | TITLE: POL00028750 - PEAK Incident Management System log of customer call re: Receipts vs Payment Difference | YEARS: 2000 ===\",\n      \"contradictions_or_unresolved_refs\": \"The supplied extracts do not include a document whose ID matches any of the eight case references; several are corroborative process or defect records rather than case-specific evidence.\"\n   ,\n      \"dates\": [\"2000\"],\n      \"doc_id\": \"POL00028750\",\n      \"evidence_relationship\": \"NOT_RELEVAN\",\n      \"incident_and_kel_ids\": [\"PC0058161\", \"PC0059497\", \"PC0038631\"],\n      \"monetary_amounts\": [\"\u00a33236.00\", \"\u00a32882\", \"\u00a3107\", \"\u00a3125\", \"\u00a3176\"],\n      \"software_version\": \"CSR-CI3_2R; CSR-CI4R; CI4L1\"\n    },\n    {\n      \"case_ids_potentially_relevant\": [\"C1_RPM_BRANCH_106129_HNGX\", \"C2_CALLENDAR_SQUARE_160868\", \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\", \"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\n      \"complete_verbatim_span\": \"=== DOCUMENT POL00028984 | TITLE: POL00028984 - Email exchanges between Post Office and (Contract & Service Managers) Sandra MacKay, Brian Trotter, Shaun Turner, Gary Blackburn, Stewart Mike, Ly | YEARS: 2006 ===\",\n      \"contradictions_or_unresolved_refs\": \"No contradictory record supplied; the document links FAD 160868 to a wider cross-domain problem rather than an isolated branch error.\",\n      \"dates\": [\"2006\"],\n      \"doc_id\": \"POL00028984\",\n      \"evidence_relationship\": \"DIRECTLY_RELEVAN\",\n      \"incident_and_kel_ids\": [\"FAD 160868\", \"PC0126376\"],\n      \"monetary_amounts\": [\"\u00a32490\", \"\u00a343k\"],\n      \"software_version\": \"S90 counter release\"\n    },\n    {\n      \"case_ids_potentially_relevant\": [\"C1_RPM_BRANCH_106129_HNGX\"],\n      \"complete_verbatim_span\": \"=== DOCUMENT POL00029084 | TITLE: POL00029084 - Email from Mark Wright to Steve Bansal re Receipts and Payments Mis-match Bug (no.1) | YEARS: 2010 ===\",\n      \"contradictions_or_unresolved_refs\": \"The email says the calls \u2018don't seem to have been raised correctly\u2019 and that responsibility for counter events needs to be plugged.\",\n      \"dates\": [\"2010\"],\n      \"doc_id\": \"POL00029084\",\n      \"evidence_relationship\": \"DIRECTLY_RELEVAN\",\n      \"incident_and_kel_ids\": [\"PC0204765\"],\n      \"monetary_amounts\": [],\n      \"software_version\": \"unspecified; references BRSS and Tivoli 30-day event view\"\n    },\n    {\n      \"case_ids_potentially_relevant\": [\"C1_RPM_BRANCH_106129_HNGX\"],\n      \"complete_verbatim_span\": \"=== DOCUMENT POL00028898 | TITLE: POL00028898 - Peak Incident Management System | YEARS: 2010 ===\",\n      \"contradictions_or_unresolved_refs\": \"The call was initially closed \u2018without being investigated\u2019 and later attributed to a known software problem; the branch final update says the software issue caused the discrepancy.\",\n      \"dates\": [\"2010\"],\n      \"doc_id\": \"POL00028898\",\n      \"evidence_relationship\": \"DIRECTLY_RELEVAN\",\n      \"incident_and_kel_ids\": [\"PC0204765\", \"PC0204889\", \"PC0204537\", \"SSCKEL ballantj17590\", \"SSCKEL wrightm33145J\", \"FAD138824\"],\n      \"monetary_amounts\": [],\n      \"software_version\": \"HNG-X 01.00\"\n    },\n    {\n      \"case_ids_potentially_relevant\": [\"C1_RPM_BRANCH_106129_HNGX\"],\n      \"complete_verbatim_span\": \"=== DOCUMENT POL00029425 | TITLE: POL00029425 - HNG-X KEL ballantj1759Q | YEARS: 2010,2011 ===\",\n      \"contradictions_or_unresolved_refs\": \"The KEL lists multiple past causes, including a fixed Office Snapshot false report and stock-unit rollover cancel-button problem.\",\n      \"dates\": [\"2010\", \"2011\"],\n      \"doc_id\": \"POL00029425\",\n      \"evidence_relationship\": \"CORROBORATIVE\",\n      \"incident_and_kel_ids\": [\"ballantj1759Q\", \"PC0194381\", \"wrightm33145J\", \"PC0210277\"],\n      \"monetary_amounts\": [],\n      \"software_version\": \"HNGX; Counter\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 209249,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 13677,
+    "output_tokens_details": {
+      "reasoning_tokens": 12344
+    },
+    "total_tokens": 222926
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 205.438
+}

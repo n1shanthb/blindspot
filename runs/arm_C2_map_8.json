@@ -1,0 +1,29 @@
+{
+  "label": "arm_C2_map_8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 515642,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.515,
+  "x_request_id": "req_proxy_mxkg1672_3utitv",
+  "first_event_s": 0.515,
+  "request_id": "resp_01a26a6a465c79b8967c151ddd20eeb9",
+  "reasoning_started_s": 8.375,
+  "first_answer_token_s": 202.421,
+  "output": "{\"extracted_records\":[{\"case_ids_potentially_relevant\":[\"C4_PHANTOM_TRANSACTIONS_111025\",\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\"complete_verbatim_span\":\"11/06/01 16:05 uk080100 HSHS Information: LINKED call E-0106060288 was updated as follows: call lined as instructed by Pat Carrol. FAD 111025 ROMEC attended site and have replaced the whole kit in the office. split ferret casbles have been fitted but PM informs that problem is getting worst.\",\"contradictions_or_unresolved_refs\":\"\"  ,\"dates\":[\"11/06/01\"],\"doc_id\":\"FUJ00086822\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[\"E-0106060288\",\"FAD 111025\"],\"monetary_amounts\":[],\"software_version\":\"\"},{\"case_ids_potentially_relevant\":[\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\"],\"complete_verbatim_span\":\"Andrew Wise and I both feel that the Horizon system is working properly and we are unable to help the PM any further\",\"contradictions_or_unresolved_refs\":\"The same document elsewhere records: \\\"There is no evidence whatsoever of any system problem.\\\"\",\"dates\":[\"20/04/2004\"],\"doc_id\":\"POL00071243\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[],\"monetary_amounts\":[],\"software_version\":\"\"},{\"case_ids_potentially_relevant\":[\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\"],\"complete_verbatim_span\":\"Evidence has been obtained from his retail line manager, auditor, area intervention manager and appeals manager which is robust in detailing with why his contract was terminated and the basis for it. The area which does remain to be clarified is his allegation that there was something wrong with HORIZON and on which precise dates it went wrong, as the totality of his evidence so far is that it went wrong between December 04 and 23/03/05.\",\"contradictions_or_unresolved_refs\":\"\",\"dates\":[\"17/03/2006\"],\"doc_id\":\"POL00071249\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[],\"monetary_amounts\":[],\"software_version\":\"\"},{\"case_ids_potentially_relevant\":[\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\"],\"complete_verbatim_span\":\"What he ultimately said was that he couldn't understand why there was a discrepancy surplus still showing in the cash account for week 6 of \u00a3103.11 and a \u00a3100 authorised cash shortage showing. He couldn't explain why the surplus was still showing the cash account after the transfer of \u00a3100 into the expense account. The cash account should reduce. Conversely, he couldn't explain why there was a shortage of \u00a3101.21 showing in the cash account week 7 after the \u00a3100 was transferred back out of the expense account. We discussed whether the \u00a3100 out of the \u00a3103.11 might be an additional surplus for that week, but if so, it should balance out the week later ie. there should be just a \u00a31.21 shortage showing a week later.\",\"contradictions_or_unresolved_refs\":\"\",\"dates\":[\"2 October 2006\"],\"doc_id\":\"POL00081700_160\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[],\"monetary_amounts\":[\"\u00a3103.11\",\"\u00a3100\",\"\u00a3101.21\",\"\u00a31.21\"],\"software_version\":\"\"},{\"case_ids_potentially_relevant\":[\"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\"complete_verbatim_span\":\"You will need to contact the NBSC helpline who having assessed your request will allocate a priority rating dependent upon when you are due to roll your branch trading. NBSC will then advise Product and Branch Accounting to ring you. If agreed you will then be asked to accept and settle centrally the amount of the discrepancy and be given a reference number (similar to the process for TC queries). The amount will then be held in your account whilst the issue of the appropriate TC is pursued.\",\"contradictions_or_unresolved_refs\":\"\",\"dates\":[\"15th Dec 2005\"],\"doc_id\":\"POL00083952\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[],\"monetary_amounts\":[],\"software_version\":\"\"},{\"case_ids_potentially_relevant\":[\"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\"complete_verbatim_span\":\"Your operational manager should then advise your multiple contact point in PBA who, if full details and evidence are available, will block the amount on your central account and provide a reference number whilst investigations take place and if appropriate the issue of a TC is pursued. Once the offset TC is issued your branch will use the Assign to nominee option. This will effectively remove the value of the discrepancy held on your central account.\",\"contradictions_or_unresolved_refs\":\"\",\"dates\":[\"15th Dec 2005\"],\"doc_id\":\"POL00083951\",\"evidence_relationship\":\"relevance_map_only\",\"incident_and_kel_ids\":[],\"monetary_amounts\":[],\"software_version\":\"\"} ]}",
+  "usage": {
+    "input_tokens": 175901,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 14685,
+    "output_tokens_details": {
+      "reasoning_tokens": 13381
+    },
+    "total_tokens": 190586
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 220.484
+}

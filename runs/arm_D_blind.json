@@ -1,0 +1,286 @@
+{
+  "arm": "D_blind_deterministic",
+  "elapsed_s": 3.515,
+  "certificates": [
+    {
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "claim_under_investigation": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by documented software defects.",
+      "entity_and_software_version_scope": "Branch 106129 / FAD138824 (Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010))",
+      "relevant_time_interval": "2008-2010",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00001313",
+        "POL00028898",
+        "POL00029356"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00001313",
+          "quote": "n. | YEARS: 2008 === POL00001313 POL00001313 Peak Incident Management System 01534! Business restric"
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "8 _ Peak Incident Management System Call Reference PC0204765 : Call Logger \u201cCustomer Call_-- EDSC Re"
+        },
+        {
+          "doc_id": "POL00029356",
+          "quote": "receipt mismatch] | YEARS: 2009 === POL00029356 POL00029356 Peak Incident Management System Call Ref"
+        }
+      ],
+      "final_epistemic_status": "CONTRADICTED"
+    },
+    {
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "claim_under_investigation": "Whether recurring discrepancies at Callendar Square (FAD 160868, 2005-2010) were isolated branch accounting errors or linked to a documented software defect and receipts/payments mismatch.",
+      "entity_and_software_version_scope": "Callendar Square (FAD 160868) (Legacy Horizon (2005-2010))",
+      "relevant_time_interval": "2005-2010",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00083721",
+        "FUJ00083722",
+        "POL00028984"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "ARS: 2006,2010 === FUJ00083721 FUJ00083721 To: Jenkins Gareth Gli From: Chambers Anne O[/O=EXCHANGE/"
+        },
+        {
+          "doc_id": "FUJ00083722",
+          "quote": "ARS: 2006,2009,2010 === FUJ00083722 FUJ00083722 To: Chambers Anne Of From: Jenkins Gareth GI ~~ Sent"
+        },
+        {
+          "doc_id": "POL00028984",
+          "quote": "ndra MacKay, Brian Trotter, Shaun Turner, Gary Blackburn, Stewart Mike, Ly | YEARS: 2006 === Brian T"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "claim_under_investigation": "Whether transaction discrepancies at Dalmellington Outreach Service (2248433, 2015, PC0246997/PC0247207) were properly dismissed as no-fault or reflected a documented Branch Outreach software defect requiring a fix.",
+      "entity_and_software_version_scope": "Dalmellington Outreach Service (2248433) (Horizon Online (HNG-X 12.88, 2010-2015))",
+      "relevant_time_interval": "2010-2015",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00085913",
+        "FUJ00085831",
+        "POL00028742"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "=== FUJ00085913 FUJ00085913 Peak Incident Management System Call Reference PC0246997 Call Logger Del"
+        },
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "1 eos hie a ee ee eS aS aS ae See Peak Incident Management System Call Reference PC0246949 Call Logg"
+        },
+        {
+          "doc_id": "POL00028742",
+          "quote": "rvice PC0246997, PC0246949. | YEARS: 2015 === POL00028742 POL00028742 ER Re Peak Incident Management"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "claim_under_investigation": "Whether continual phantom transactions at FAD111025 (2001, PC0068327) and related 2001 branches (PC0065021/PC0066391) are satisfactorily resolved by the 'Closed -- No fault in product' status and hardware swaps.",
+      "entity_and_software_version_scope": "FAD111025 / PC0068327 / PC0065021 / PC0066391 (Legacy Horizon (CI4S03R, 2001))",
+      "relevant_time_interval": "2001",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00086682",
+        "FUJ00086579",
+        "FUJ00086578"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "2001 === FUJ00086682 FUJ00086682 Peak Incident Management System Call Reference PC0066391 Call Logge"
+        },
+        {
+          "doc_id": "FUJ00086579",
+          "quote": "9 Peak Incident Management System Call Reference PC0062561 Call Logger POA Deleted User -- Deleted T"
+        },
+        {
+          "doc_id": "FUJ00086578",
+          "quote": "8 (EEE I a Peak Incident Management System Call Reference \u2014 PC0068327 Call Logger ( _ Customer Call_"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "claim_under_investigation": "Whether the \u00a3159 cash / -\u00a3155 cheque discrepancy in PC0052526 (Aug 2000, CSR-CI3_2R) after remming out \u00a3347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.",
+      "entity_and_software_version_scope": "PC0052526 (Legacy Horizon (CSR-CI3_2R, 2000))",
+      "relevant_time_interval": "2000",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00066821",
+        "FUJ00092139",
+        "FUJ00119319"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00066821",
+          "quote": "& minus 155 GBP in cheques on balance | YEARS: 2000 === FUJ00066821 FUJ00066821 Peak Incident Manage"
+        },
+        {
+          "doc_id": "FUJ00092139",
+          "quote": "092139 FUJ00092139 To: Holmes Alan[Alan.Holmes@ From: Hulme Jon[/o=Exchange/ou=AdminGroup1/cn=Recipi"
+        },
+        {
+          "doc_id": "FUJ00119319",
+          "quote": "00119319 ICL Pathway Release Note for CSR+ Ref: CS/REN/001 Version: 1 Date: 24/10/00 Document Title:"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "claim_under_investigation": "Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.",
+      "entity_and_software_version_scope": "EPOSS/TIP & APS Reconciliation Controls (Legacy Horizon (1999-2001))",
+      "relevant_time_interval": "1999-2001",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00033200",
+        "POL00028464",
+        "POL00029169"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00033200",
+          "quote": "ed Confidential Information Horizon Next Generation Release 1 End Programme Report POL00033200 POL00"
+        },
+        {
+          "doc_id": "POL00028464",
+          "quote": "0.5) | YEARS: 1999 === POL00028464 POL00028464 . & -ICL Pathway Acceptance Incident 298 \u2014 Resolution"
+        },
+        {
+          "doc_id": "POL00029169",
+          "quote": "S: 1999 === POL00029169 POL00029169 ICL Pathway Conducting Audit Data Extractions at CSR Ref:IA/PRO/"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "claim_under_investigation": "Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect.",
+      "entity_and_software_version_scope": "TPS Reconciliation & Transaction Corrections (Legacy Horizon / TPS (2005))",
+      "relevant_time_interval": "2005",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00001968",
+        "POL00033200",
+        "FUJ00001967"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001968",
+          "quote": "sion 4.0 | YEARS: 2005 === FUJ00001968 FUJ00001968 O APS Reconciliation & Incident Management Ref: C"
+        },
+        {
+          "doc_id": "POL00033200",
+          "quote": "ed Confidential Information Horizon Next Generation Release 1 End Programme Report POL00033200 POL00"
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "RS: 2005 === FUJ00001967 FUJ00001967 a TPS Reconciliation & Incident Management Ref: CS/PRO/I11 FUJI"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "claim_under_investigation": "Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.",
+      "entity_and_software_version_scope": "Marine Drive Branch (Lee Castleton) (Legacy Horizon (2004))",
+      "relevant_time_interval": "2004",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00071236",
+        "FUJ00001894",
+        "FUJ00001945"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Blind BM25+regex heuristic only; no semantic entailment"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00071236",
+          "quote": "for Post Office Marine Drive branch) with interview notes dated 10 May 20 | YEARS: 2004 === POL00071"
+        },
+        {
+          "doc_id": "FUJ00001894",
+          "quote": "=== Fujitsu Services Audit Trail Functional Specification Company in Confidence Ref: Version: Date: "
+        },
+        {
+          "doc_id": "FUJ00001945",
+          "quote": "ARS: 2004 === Fujitsu Services Audit Trail Functional Specification Company in Confidence Ref: Versi"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

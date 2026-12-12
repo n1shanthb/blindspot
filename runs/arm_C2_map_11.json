@@ -1,0 +1,29 @@
+{
+  "label": "arm_C2_map_11",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 287269,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxkg833v_vvzv4w",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26a6f328f71ae9baa1229cf7a61f9",
+  "reasoning_started_s": 1.547,
+  "first_answer_token_s": 28.344,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"doc_id\": \"FUJ00146142\",\n      \"case_ids_potentially_relevant\": [\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\"],\n      \"incident_and_kel_ids\": [\"Call E-0402130267\", \"h-13045120\", \"h-130451200 0\"],\n      \"monetary_amounts\": [],\n      \"software_version\": \"Product ID modified from 'Non Horizon Business' to 'EPOSS'\",\n      \"dates\": [\"13 February 2004\", \"16 February 2004\", \"11th\"],\n      \"evidence_relationship\": \"contemporaneous Fujitsu call log recording cheque/remming discrepancies reported by PostMaster Castleton at site 213337; bears on whether kit/remming problems were absent\"\n   ,      \"contradictions_or_unresolved_refs\": \"No PEAK reference or ARQ audit log ID appears in the document; the call was closed as a one-off cheque carry-over while contemporaneous notes record five weeks of remming losses.\"\n    ,      \"complete_verbatim_span\": \"Caller Details ... Castleton ... 213337 ... PostMaster ... Marie @ NBSC - PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day ... Problem has been happenign for 5 weeks ... Everytime stock has been remmed in they have had a loss that night. ... Snapshots and txn logs agree with PM's figures ... SU: AA Username: LCA001 Manifested: 5 weeks ago PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong ... Call Close by Tony Law: PM states his checques keep carrying over from the day before. advised pm to call back if happens again as only happened the once on the 11th and cannot chech event log to see if he cut off as pm rolled over since then. ref given to pm to call back.\"\n    }\n  ]  }",
+  "usage": {
+    "input_tokens": 70650,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3534,
+    "output_tokens_details": {
+      "reasoning_tokens": 3082
+    },
+    "total_tokens": 74184
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 31.891
+}

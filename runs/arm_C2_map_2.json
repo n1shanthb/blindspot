@@ -1,0 +1,29 @@
+{
+  "label": "arm_C2_map_2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 723452,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.531,
+  "x_request_id": "req_proxy_mxkfm0rg_8o13ld",
+  "first_event_s": 0.531,
+  "request_id": "resp_01a26a5f7d0677958d5fbe01c9d9ead5",
+  "reasoning_started_s": 25.156,
+  "first_answer_token_s": 94.938,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"case_ids_potentially_relevant\": [\"C5_REMMING_OUT_PC0052526\", \"C7_NEG_CTRL_TPS_TC_PROCEDURE\"],\n      \"complete_verbatim_span\": \"n/a - see certificates\",\n      \"contradictions_or_unresolved_refs\": \"see certificates\"\n    ,\n      \"dates\": [],\n      \"doc_id\": \"not a document - extraction index\",\n      \"evidence_relationship\": \"index only\",\n      \"incident_and_kel_ids\": [],\n      \"monetary_amounts\": [],\n      \"software_version\": \"n/a\"\n    }\n  ]}",
+  "usage": {
+    "input_tokens": 215353,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3342,
+    "output_tokens_details": {
+      "reasoning_tokens": 3181
+    },
+    "total_tokens": 218695
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 99.047
+}
