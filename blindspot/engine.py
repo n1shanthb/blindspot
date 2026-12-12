@@ -152,6 +152,7 @@ def load_recorded_investigation() -> dict:
             "frozen_fuj_count": manifest["frozen_fuj_count"],
             "frozen_pol_count": manifest["frozen_pol_count"],
             "frozen_o200k_tokens": manifest["frozen_o200k_tokens"],
+            "documents_all": manifest["documents"],
             "documents_sample": manifest["documents"][:120],
         },
         "run_usage": arm_a_raw.get("usage"),
@@ -163,6 +164,21 @@ def load_recorded_investigation() -> dict:
         "c1_flagship_audit": c1_audit,
         "v1_benchmark": v1_comp["summary"],
         "v2_benchmark": [{k: v for k, v in r.items() if k != "per_case"} for r in v2_rescore],
+        "v2_per_case_matrix": [
+            {
+                "arm": r["arm"],
+                "cases": {
+                    p["case_id"]: {
+                        "expected": p["expected_v2_status"],
+                        "predicted": p["predicted_status"],
+                        "ok": p["derived_status_ok"],
+                        "overclaim": p["causation_overclaim"],
+                    }
+                    for p in r["per_case"]
+                },
+            }
+            for r in v2_rescore
+        ],
         "heldout_results": heldout,
         "scaling_results": scaling,
     }
