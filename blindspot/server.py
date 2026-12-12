@@ -55,8 +55,21 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         parsed = urlparse(self.path)
-        if parsed.path in ("/", "/index.html"):
-            return self._send(200, UI_PATH.read_bytes(), "text/html; charset=utf-8")
+        static_map = {
+            "/": (UI_PATH, "text/html; charset=utf-8"),
+            "/index.html": (UI_PATH, "text/html; charset=utf-8"),
+            "/tokens.css": (UI_PATH.parent / "tokens.css", "text/css; charset=utf-8"),
+            "/style.css": (UI_PATH.parent / "style.css", "text/css; charset=utf-8"),
+            "/app.js": (UI_PATH.parent / "app.js", "application/javascript; charset=utf-8"),
+            "/assets/contours.svg": (UI_PATH.parent / "assets" / "contours.svg", "image/svg+xml"),
+            "/assets/grid.svg": (UI_PATH.parent / "assets" / "grid.svg", "image/svg+xml"),
+            "/assets/logo.svg": (UI_PATH.parent / "assets" / "logo.svg", "image/svg+xml"),
+        }
+        if parsed.path in static_map:
+            fpath, ctype = static_map[parsed.path]
+            if fpath.is_file():
+                return self._send(200, fpath.read_bytes(), ctype)
+            return self._send(404, b"Not found", "text/plain")
         if parsed.path == "/api/health":
             return self._send(200, json.dumps({"ok": True}).encode(), "application/json")
         if parsed.path == "/api/recorded":
