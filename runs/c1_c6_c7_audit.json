@@ -1,0 +1,307 @@
+{
+  "source_docs": {
+    "POL00001313_excerpt": "POL00001313 | TITLE: POL00001313 - Peak Incident Management System - Branch 106129 non-zero trading position. | YEARS: 2008 ===\nPOL00001313\nPOL00001313\n\nPeak Incident Management System\n\n01534!\nBusiness restricted\n\nlosed -- Advice after Investigation\n\nate:18-Feb-2008 15:00:33 User:Anne Chambers E\n\u2018ALL PC0154358 opened i\nDetails entered are:- a\n\u2018Summary:Branch 106129 non-zero trading position\nII Type:L\n\nII Priority:B\nirget Release:T80\n\nRouted to:EDSC - _Unassigned_\n\nDate:18-Feb-2008 15:00:33 Uscr:Anne Chambers\n[Start of Response]\nranch 106129 appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position,\na receipts and payments mismatch and an incorrect discrepancy.\n\nSo far the branch has not raised a call about this. :\n\n{End of Response] :\nResponse code to call Live use error(L) as Incident Under Investigation(40)\n\nDate:18-Feb-2008 15:00:38 User:Anne Chambers\n\u00a2 Call record has been assigned to the Team Member: Anne Chambers\n\nate:18-Feb-2008 17:12:07 User:Anne Chambers\n[Start of Response]\n\nAffected stock unit: RR, 14-Feb, rolled from TP10 BPS into TP11 E\n\u2018rading position: +186.73 L\n{End of Response]\n\nsponse code to call type L as Category 40 -- Pending -- Incident Under Investigation\n\n\u2018Date:25-Feb-2008 12:01:15 User:Anne Chambers\nvidence Added - Notification of problem already sent to Gary Blackburn\n\nate:25-Feb-2008 12:02:31 User:Anne Chambers E\ntart of Response]\nSU please send the attached information to POL via BIMS.\nEnd of Response]\nesponse code to call type L as Category 40 -- Pending -- Incident Under Investigation 3\n\nF/440.1/1\nPOL00001313\nPOL00001313\n\n\u2018Date:25-Feb-2008 12:02:38 User:Anne Chambers a\nDefect cause updated to 14: Development - Code E\n\nate:25-Feb-2008 12:02:47 User:Anne Chambers\nhe Call record has been transferred to the team: MSU-Indt Mgt\n\n\u2018Date:25-Feb-2008 14:42:10 User:Claire Drake\n[Start of Response]\n\n\u2018Thanks Anne. Final BIMS issued to POL including \"Information for BIMS\" text. Returning call to EDSC for closure.\n{End of Response]\n\nesponse code to call type L as Category 40 -- Pending -- Incident Under Investigation\n\nDate:25-Feb-2008 14:42:15 User:Claire Drake\ne Call record has been transferred",
+    "POL00028898_excerpt": "POL00028898 | TITLE: POL00028898 - Peak Incident Management System | YEARS: 2010 ===\nPOL00028898\nPOL00028898\n\n_ Peak Incident Management System\n\nCall Reference PC0204765 : Call Logger \u201cCustomer Call_-- EDSC\nRelease Reported In -- HNG-X 01.00 ; Top Ref PC0204889\nCall Type Live Incidents/Defects Priority C -- Non-critical\nContact EDSC \u2018 cS CallStatus Closed - Avoidance Action Supplied I\nTarget Date \u00ab30/09/2010 Effort (Man Days) = o \u2014 I\nSummary e FAD138824 MSG31318 non-zero trading position on office rollover :\nanes ea aes ae coremnnras\nClone Call \u2014___-PC0204889\n4 SSCKEL KEL wrightm33145J\nTRIOLE for Service 2918024\nCall reference : PC0204537\nSSCKEL KEL ballantj17590\nDevintRel-Director : Live Supp.Test :\n\nProgress Narrative\n\njDate:25-Sep-2010 10:42:47 User: Customer Call_\n\nALL PCO204765 opened\n\ntails entered are:~\n\nSummary:PM states that he has rolled over but the system is telling ...\ncall Type:L\n\ncall Priority:\u00a2\n\ntarget Release:HNG-x 01.00\n\nRouted to:EDSC - _Unassigned_\n\n5-Sep-2010 10:42:47 User: Customer Call_\n\nINCIDENT MANAGEMENT\nDate/Time Raised: Sep 25 2010 10:28AM\nriority: C\n\u2018ontact Name:\nontact Phone\nriginator: XX:\nriginator's reference: 2918024\n\nProduct Serial No:\nProduct Site: 138824\n\nLs NBS,\n\nIPM states that he has rolled over but the system is telling him that he hasnt - pm states that he is in balance period 7 and\n\u00a2 is states he is getting the message \u201cwrong trading period MSG31318 office balancing error\"\n\nincident History:\n\n2010-09-25 10:28:24 [ Uppal, Peldeep]\n\nINIT : create a new request/incident/problem/change/issue\n\n2010-09-25 10:33:01 { Uppal, Peldeep]\n\neneut_en_rmg : Transfer Notification\n\n2010-09-25 10:33:01 [ Uppal, Peldeep)\n\nzneun_en_rmg : Open Notification\n\n2010-09-25 10:33:06 [ Uppal, Peldeep]\n\njog : non zero trading position - MSG31318 Office balancing error there is a non zero trading position on rollover of branch\nby user WMCO02 to trading period 8\n\n2010-09-25 10:33:09 [ Uppal, Peldeep]\n\nJFLD : FIELD=\"zcbflag' OLD='NO' NEW='YES\"\n\n2010-09-25 10:33:17 [ Uppal, Peldeep]\nLoc : Node ~ 1\n\nsername - WMCO02\n\nime - 10:10\n\nbate\nre - 7\nBP - 1\n\nStock Unit - BM\n\nF/718/1\nPOL00028898\nPOL00028898\n\nFull error message - non zero trading position - MSG31318",
+    "FUJ00001367_excerpt": "FUJ00001367 | TITLE: FUJ00001367 - Logical Design for EPOSS/TIP Reconciliation Controls | YEARS: 1999 ===\nFUJ00001367\n\nFUJ00001367\nICL Pathway Logical Design for EPOSS/TIP Ref.:  PI/DES/002\nReconciliation Controls Version: os 12109\nDocument Title: Logical Design for EPOSS/TIP Reconciliation Controls\nDocument Type: Design Specification\nAbstract: This document describes the processes which will be put\n\nin place to reconcile that the EPOSS transactions\nprocessed at the Counter are passed through to POCL\nTIP; and that they are accounted for in the weekly cash\naccount statements prepared at the Outlets and in the\nCash Account details passed through to POCL TIP\n\nStatus: Draft\n\nDistribution: Alan Ward Peter Wiles\nDick Long Ann Cooper\nJohn Dicks Lorraine Holt\nJohn Pope Roger Donato\nChris Humphries David Jones\nGareth Jenkins Stephen Doyle\nSteve Warwick Janet Dore\nPhil Hemingway Stefan Robson\nRex Dixon Dennis Sandor\nRichard Brunskill Dave Cooke\nDuncan MacDonald Peter Chandler\nNikki O'Sullivan\nLibrary Calum Craig\n\nAuthor: Roger Donato / Steve Warwick / Phil Hemingway\n\nComments to: Roger Donato\n\nComments by:\n\n\u00a9 1999 ICL Pathway Ltd\n\nCOMMERCIAL IN CONFIDENCE Page 1 of 41\nFUJ00001367\n\nFUJ0000136",
+    "FUJ00001967_excerpt": "FUJ00001967 | TITLE: FUJ00001967 - Fujitsu Services: TPS Reconciliation & Incident Management (V.5.0) | YEARS: 2005 ===\nFUJ00001967\n\nFUJ00001967\na TPS Reconciliation & Incident Management Ref: CS/PRO/I11\nFUJITSU Version: 5,0\nFUJITSU SERVICES\nCOMMERCIAL IN CONFIDENCE Date: 17/10/2005\n\nDocument Title:\n\nDocument Type:\n\nRelease:\n\nAbstract:\n\nDocument Status:\n\nOriginator & Dept:\n\nInternal Distribution:\n\nExternal Distribution:\n\nApproval Authorities:\n\nTPS Reconciliation & Incident Management\n\nProcedure\n\nS80\n\nThis document outlines the reconciliation and incident\nmanagement procedures required to investigate, report and\nresolve TPS reconciliation and business incidents.\n\nAPPROVED\n\nJohn Moran, Manager POA Management Support Unit\nHilary Forrest Fujitsu POA Commercial\n\nPeter Thompson Fujitsu POA Service Support\n\nPooja Sujith Fujitsu POA Management Support Unit\nLiz Tuddenham Post Office Ltd Operations Control\n\nJulie Dart, Post Office Ltd Product & Branch Accounting\nPost Office Ltd document control\n\n(See PA/PRO/010 for Approval roles)\n\nName Role Signature Date\nLiz Tuddenham Post Office Ltd Operations\n\nControl\nCarl Marx Fujitsu POA Head of\n\nService Management\n\n\u00a9Copyright Fujitsu Services Ltd\n\nPag"
+  },
+  "arm_A_C1": {
+    "alternative_explanations": [
+      "No contemporaneous document in the corpus attributes the reported non-zero trading position or discrepancy to user or branch error."
+    ],
+    "case_id": "C1_RPM_BRANCH_106129_HNGX",
+    "claim_under_investigation": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+    "contradictory_evidence": [
+      "POL00001313 records that PC0153498 was a known software problem, but the branch incident was closed as advice after investigation rather than by a demonstrated code fix.",
+      "POL00028898 records that the FAD138824 incident had originally been closed without investigation and that a fix was still being worked on."
+    ],
+    "defect_exists": true,
+    "entity_and_software_version_scope": "Branch 106129 / FAD138824; Legacy Horizon T80 (2008) and Horizon Online HNG-X 01.00 (2010).",
+    "exact_source_quotations_and_locations": [
+      {
+        "doc_id": "POL00001313",
+        "quote": "Branch 106129 appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Affected stock unit: RR, 14-Feb"
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Trading position: +186.73"
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Defect cause updated to 14: Development - Code"
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "the problem occurred on 15/09/10 when stock unit 02 rolled over. This was originally reported, as per KEL ballantj17590, in call PC0204537 /tfs 2868995, but for some reason the call was closed without being investigated."
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "there is a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J. A fix is currently being worked on."
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "the branch accounts will need to be corrected."
+      }
+    ],
+    "final_epistemic_status": "CONTRADICTED",
+    "individual_causation_proven": true,
+    "missing_evidence": [
+      "The underlying defect report or fix record for PC0153498 is not present in the corpus.",
+      "There is no independent accounting reconstruction of the Branch 106129 or FAD138824 balances in the corpus.",
+      "No document in the corpus establishes that the reported amounts were made good or corrected."
+    ],
+    "potential_branch_impact": true,
+    "relevant_time_interval": "2008-2010",
+    "supporting_evidence": [
+      "POL00001313: Branch 106129 non-zero trading position, attributed to known software problem PC0153498, defect cause Development - Code, response Category 95 Final Advice after Investigation.",
+      "POL00028898: FAD138824 MSG31318 non-zero trading position on office rollover, attributed to KEL wrightm33145J, branch accounts to be corrected, response Category 70 Final Avoidance Action Supplied."
+    ],
+    "version_period_applicable": true
+  },
+  "arm_B_C1": {
+    "alternative_explanations": [
+      "User/branch error for the FAD138824 rollover difference is not excluded by the supplied records; the record attributes it to a known Cancel-button rollover problem but does not reconstruct the branch entries."
+    ],
+    "case_id": "C1_RPM_BRANCH_106129_HNGX",
+    "claim_under_investigation": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+    "contradictory_evidence": [
+      "Branch 106129's call records a trading position but no branch-raised call: \"So far the branch has not raised a call about this.\" (POL00001313).",
+      "For FAD138824 the recorded difference is small (23.97) while the process note records a broader software issue; the records do not show what part of any larger discrepancy is attributable to the defect."
+    ],
+    "defect_exists": true,
+    "entity_and_software_version_scope": "Branch 106129 / FAD138824; Legacy Horizon T80 (2008) and Horizon Online HNG-X 01.00 (2010).",
+    "exact_source_quotations_and_locations": [
+      {
+        "doc_id": "POL00001313",
+        "quote": "appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Trading position: +186.73"
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Defect cause updated to 14: Development - Code"
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "there is a known problem with the use of the Cancel button during stock unit rollover."
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "branch 138824 rolled 15/09/10 su 02 difference 23.97"
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "the branch accounts will need to be corrected."
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "the software issue that caused the discrepancy is being monitored and all instances are being reported directly to POL Duty Manager with all the relevant figures and reports."
+      }
+    ],
+    "final_epistemic_status": "INSUFFICIENT_CORPUS",
+    "individual_causation_proven": false,
+    "missing_evidence": [
+      "No document links Branch 106129 to FAD138824; the two records are separate.",
+      "No reconciliation extract showing PC0153498 produced the +186.73 trading position at Branch 106129.",
+      "No reconciliation extract showing KEL wrightm33145J or the Cancel-button rollover defect produced the 23.97 difference at FAD138824.",
+      "No branch cash-account, ARQ log or transaction-level evidence for either branch."
+    ],
+    "potential_branch_impact": true,
+    "relevant_time_interval": "2008-2010",
+    "supporting_evidence": [
+      "POL00001313 records a known software problem (PC0153498) causing non-zero trading position, receipts/payments mismatch and incorrect discrepancy for Branch 106129.",
+      "POL00028898 records a known Cancel-button stock-unit rollover problem and a 23.97 difference for branch 138824, with a direction that branch accounts be corrected.",
+      "Both records are contemporaneous PEAK entries and both assign a development/code defect cause."
+    ],
+    "version_period_applicable": true
+  },
+  "arm_C_reduce_C1": {
+    "case_id": "C1_RPM_BRANCH_106129_HNGX",
+    "claim_under_investigation": "Whether the non-zero trading position and discrepancy at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+    "entity_and_software_version_scope": "Branch 106129 / FAD138824; Legacy Horizon T80 (2008) and Horizon Online HNG-X 01.00 (2010)",
+    "relevant_time_interval": "2008-2010",
+    "defect_exists": true,
+    "potential_branch_impact": true,
+    "version_period_applicable": true,
+    "individual_causation_proven": false,
+    "supporting_evidence": [
+      "POL00001313: \"known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.\"",
+      "POL00028898: \"Release Reported In -- HNG-X 01.00\"",
+      "POL00029084: \"Jon is easily able to reproduce the problem in a development environment and we are planning to recreate the scenario and attempt a fix in that environment in the next couple of days.\"",
+      "FUJ00081135: \"In one case (Branch 138824) the second attempt was over a week later!\"",
+      "FUJ00081135: \"I can confirm that Event 116 is generated when there is a Receipts Payments mismatch on a Trial SU Balance. The way the bug works means we only get Receipt Payments mismatches on Final SU balances and so that is why you've not found any 116 events.\"",
+      "POL00029425: \"This event is generated when the payments and receipts totals do not match on one of the counter balancing reports. This indicates a software error or data corruption.\""
+    ],
+    "contradictory_evidence": [
+      "FUJ00082443: \"In terms of process, do you want me to attach this note to Peak PC0204765 and return the Peak to SSC?\""
+    ],
+    "missing_evidence": [
+      "No supplied record names PC0154358.",
+      "No independent audit or ARQ-log reconstruction links either defect to the exact Branch 106129 or FAD138824 discrepancy."
+    ],
+    "alternative_explanations": [
+      "User or branch error remains possible because the PEAK records describe attribution and closure, not an independent branch-account audit."
+    ],
+    "exact_source_quotations_and_locations": [
+      {
+        "doc_id": "POL00001313",
+        "quote": "known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+      },
+      {
+        "doc_id": "POL00028898",
+        "quote": "Release Reported In -- HNG-X 01.00"
+      },
+      {
+        "doc_id": "POL00029084",
+        "quote": "Jon is easily able to reproduce the problem in a development environment and we are planning to recreate the scenario and attempt a fix in that environment in the next couple of days."
+      },
+      {
+        "doc_id": "FUJ00081135",
+        "quote": "In one case (Branch 138824) the second attempt was over a week later!"
+      },
+      {
+        "doc_id": "FUJ00081135",
+        "quote": "I can confirm that Event 116 is generated when there is a Receipts Payments mismatch on a Trial SU Balance. The way the bug works means we only get Receipt Payments mismatches on Final SU balances and so that is why you've not found any 116 events."
+      },
+      {
+        "doc_id": "POL00029425",
+        "quote": "This event is generated when the payments and receipts totals do not match on one of the counter balancing reports. This indicates a software error or data corruption."
+      }
+    ],
+    "final_epistemic_status": "INSUFFICIENT_CORPUS"
+  },
+  "arm_C_map_mentions_of_POL00001313_or_POL00028898": [
+    {
+      "chunk": 0,
+      "claim_or_finding": "Branch 106129 non-zero trading position was attributed to known software problem PC0153498.",
+      "doc_id": "POL00001313",
+      "entity_or_branch": "Branch 106129",
+      "software_version_and_period": "Target Release T80; PEAK dated 18-Feb-2008",
+      "uncertainty_or_conflict": "PEAK records 'appears to have been affected'; call was closed as 'Advice after Investigation'.",
+      "verbatim_quote": "known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+    },
+    {
+      "chunk": 1,
+      "claim_or_finding": "Branch 106129 / FAD138824 discrepancy (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) explained by user/branch error or documented software defect",
+      "doc_id": "NONE",
+      "entity_or_branch": "Branch 106129 / FAD138824",
+      "software_version_and_period": "Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010); 2008-2010",
+      "uncertainty_or_conflict": "No record of any kind in the supplied corpus",
+      "verbatim_quote": "N/A - no document in the corpus refers to Branch 106129, FAD138824, PC0154358, PC0153498 or PC0204765."
+    },
+    {
+      "chunk": 4,
+      "claim_or_finding": "Non-zero trading position on office rollover for FAD138824; known software problem with Cancel during stock unit rollover; branch accounts need correction.",
+      "doc_id": "POL00028898",
+      "entity_or_branch": "FAD138824 / PC0204765",
+      "software_version_and_period": "HNG-X 01.00, 2010",
+      "uncertainty_or_conflict": "Call closed as avoidance action supplied while the underlying software issue was still being monitored; KEL later records the Cancel-during-rollover cause as fixed.",
+      "verbatim_quote": "Release Reported In -- HNG-X 01.00"
+    },
+    {
+      "chunk": 4,
+      "claim_or_finding": "Receipts/payments mismatch linked to Peak PC0204765 and reproducible in a development environment.",
+      "doc_id": "POL00029084",
+      "entity_or_branch": "PC0204765",
+      "software_version_and_period": "2010",
+      "uncertainty_or_conflict": "Data older than six months was being dropped from BRSS, limiting investigation.",
+      "verbatim_quote": "Jon is easily able to reproduce the problem in a development environment and we are planning to recreate the scenario and attempt a fix in that environment in the next couple of days."
+    },
+    {
+      "chunk": 5,
+      "claim_or_finding": "No supplied document references Branch 106129, FAD138824, PC0154358, PC0153498, PC0204765, or HNG-X 01.00 in 2010.",
+      "doc_id": "none",
+      "entity_or_branch": "Branch 106129 / FAD138824",
+      "software_version_and_period": "Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010); period 2008-2010",
+      "uncertainty_or_conflict": "Cannot determine whether the reported discrepancy was user/branch error or software defect from this corpus.",
+      "verbatim_quote": ""
+    },
+    {
+      "chunk": 6,
+      "claim_or_finding": "The reported operational conclusion or accounting discrepancy is independently supported by contemporaneous evidence.",
+      "doc_id": "FUJ00082443",
+      "entity_or_branch": "C1_RPM_BRANCH_106129_HNGX",
+      "software_version_and_period": "Horizon Online / 2010",
+      "uncertainty_or_conflict": "Only a cross-reference to Peak PC0204765 is present; the Peak record itself and its resolution are absent.",
+      "verbatim_quote": "In terms of process, do you want me to attach this note to Peak PC0204765 and return the Peak to SSC?"
+    },
+    {
+      "chunk": 6,
+      "claim_or_finding": "Receipts/payments mismatch affected Branch 138824.",
+      "doc_id": "FUJ00081135",
+      "entity_or_branch": "C1_RPM_BRANCH_106129_HNGX",
+      "software_version_and_period": "Horizon Online / 2010",
+      "uncertainty_or_conflict": "Mentions FAD 138824 in the context of duplicate Event 117 events, but does not establish the 2008 Branch 106129 records or the HNG-X 01.00 position.",
+      "verbatim_quote": "In one case (Branch 138824) the second attempt was over a week later!"
+    },
+    {
+      "chunk": 6,
+      "claim_or_finding": "A receipts/payments mismatch bug existed.",
+      "doc_id": "FUJ00081135",
+      "entity_or_branch": "C1_RPM_BRANCH_106129_HNGX",
+      "software_version_and_period": "Horizon Online / 2010",
+      "uncertainty_or_conflict": "Confirms a bug but does not attribute it to Branch 106129 or FAD 138824.",
+      "verbatim_quote": "I can confirm that Event 116 is generated when there is a Receipts Payments mismatch on a Trial SU Balance. The way the bug works means we only get Receipt Payments mismatches on Final SU balances and so that is why you've not found any 116 events."
+    },
+    {
+      "chunk": 6,
+      "claim_or_finding": "The mismatch issue affected multiple branches from May 2010.",
+      "doc_id": "FUJ00081137",
+      "entity_or_branch": "C1_RPM_BRANCH_106129_HNGX",
+      "software_version_and_period": "Horizon Online / 2010",
+      "uncertainty_or_conflict": "Not specific to the case branches.",
+      "verbatim_quote": "since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week."
+    },
+    {
+      "chunk": 7,
+      "claim_or_finding": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+      "doc_id": "",
+      "entity_or_branch": "Branch 106129 / FAD138824",
+      "software_version_and_period": "Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010); period 2008-2010",
+      "uncertainty_or_conflict": "No supplied document references Branch 106129, FAD138824, PC0154358, PC0153498 or PC0204765.",
+      "verbatim_quote": ""
+    },
+    {
+      "chunk": 9,
+      "claim_or_finding": "No records mentioning Branch 106129, FAD138824 or PEAK references PC0154358/PC0153498/PC0204765",
+      "doc_id": "NONE",
+      "entity_or_branch": "Branch 106129 / FAD138824",
+      "software_version_and_period": "Legacy Horizon T80 2008; Horizon Online HNG-X 01.00 2010",
+      "uncertainty_or_conflict": "Corpus contains general HNG-X/Horizon documents but no branch-specific contemporaneous record",
+      "verbatim_quote": "N/A"
+    },
+    {
+      "chunk": 10,
+      "claim_or_finding": "No supplied record names Branch 106129, FAD138824, PC0154358, PC0153498 or PC0204765.",
+      "doc_id": "NONE",
+      "entity_or_branch": "Branch 106129 / FAD138824",
+      "software_version_and_period": "Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010) -- no version-specific evidence in corpus",
+      "uncertainty_or_conflict": "Cannot distinguish user/branch error from software defect on the supplied corpus.",
+      "verbatim_quote": "N/A -- no record in the supplied corpus refers to this branch, FAD or these PEAK/PC references."
+    },
+    {
+      "chunk": 11,
+      "doc_id": "FUJ00130476",
+      "entity_or_branch": "Branch 485611",
+      "software_version_and_period": "2008",
+      "claim_or_finding": "The KEL records the affected branch code.",
+      "uncertainty_or_conflict": "Does not match Branch 106129 or FAD138824.",
+      "verbatim_quote": "Branch code: 485611"
+    },
+    {
+      "chunk": 11,
+      "doc_id": "POL00098016",
+      "entity_or_branch": "Branches 113459 and 122946",
+      "software_version_and_period": "2010 receipts & payments problem; email 2013",
+      "claim_or_finding": "Two branches appeared on the initial list of branches affected by a receipts & payments problem but not on the resolved list.",
+      "uncertainty_or_conflict": "Not Branch 106129 / FAD138824; unresolved credit on one branch.",
+      "verbatim_quote": "we have two branches (113459 & 122946) who appeared on the initial list of branches but not on the list of those resolved."
+    }
+  ]
+}
