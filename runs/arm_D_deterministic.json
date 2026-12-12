@@ -1,0 +1,271 @@
+{
+  "arm": "D_deterministic",
+  "elapsed_s": 0.766,
+  "certificates": [
+    {
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "claim_under_investigation": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+      "entity_and_software_version_scope": "Branch 106129 / FAD138824 (Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010))",
+      "relevant_time_interval": "2008-2010",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00001313",
+        "POL00028898"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00001313",
+          "quote": "=== DOCUMENT POL00001313 | TITLE: POL00001313 - Peak Incident Management System - Branch 106129 non-zero trading positio"
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "=== DOCUMENT POL00028898 | TITLE: POL00028898 - Peak Incident Management System | YEARS: 2010 === POL00028898 POL0002889"
+        }
+      ],
+      "final_epistemic_status": "CONTRADICTED"
+    },
+    {
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "claim_under_investigation": "Whether recurring discrepancies at Callendar Square (FAD 160868, 2005-2010) were isolated branch accounting errors or linked to a documented software defect and receipts/payments mismatch.",
+      "entity_and_software_version_scope": "Callendar Square (FAD 160868) (Legacy Horizon (2005-2010))",
+      "relevant_time_interval": "2005-2010",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00028984",
+        "POL00030241",
+        "FUJ00083664",
+        "FUJ00083721"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00028984",
+          "quote": "=== DOCUMENT POL00028984 | TITLE: POL00028984 - Email exchanges between Post Office and (Contract & Service Managers) Sa"
+        },
+        {
+          "doc_id": "POL00030241",
+          "quote": "=== DOCUMENT POL00030241 | TITLE: POL00030241 - Email from Brian Trotter to Sandra MacKay re Callendar Square FAD 160868"
+        },
+        {
+          "doc_id": "FUJ00083664",
+          "quote": "=== DOCUMENT FUJ00083664 | TITLE: FUJ00083664 - Email from Mike Stewart to Anne Chambers (with chain) re Callendar Squar"
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "=== DOCUMENT FUJ00083721 | TITLE: FUJ00083721 - Email from Anne Chambers to Gareth Jenkins re: Callendar Square bug | YE"
+        }
+      ],
+      "final_epistemic_status": "CONTRADICTED"
+    },
+    {
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "claim_under_investigation": "Whether transaction discrepancies at Dalmellington Outreach Service (2248433, 2015, PC0246997/PC0247207) were properly dismissed as no-fault or reflected a documented Branch Outreach software defect requiring a fix.",
+      "entity_and_software_version_scope": "Dalmellington Outreach Service (2248433) (Horizon Online (HNG-X 12.88, 2010-2015))",
+      "relevant_time_interval": "2010-2015",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00028742",
+        "FUJ00083379",
+        "FUJ00085831",
+        "FUJ00085838",
+        "FUJ00085913"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00028742",
+          "quote": "=== DOCUMENT POL00028742 | TITLE: POL00028742 - PEAK Incident Management System log PC0247207 -Dalmellington Outreach Se"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "=== DOCUMENT FUJ00083379 | TITLE: FUJ00083379 - Fujitsu presentation on Branch Outreach Issue (Initial Findings) | YEARS"
+        },
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "=== DOCUMENT FUJ00085831 | TITLE: FUJ00085831 - Peak Incident Management System | YEARS: 2015 === FUJ00085831 FUJ0008583"
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "=== DOCUMENT FUJ00085838 | TITLE: FUJ00085838 - Email from Tony Wicks to Sandie Bothick RE: I7991774 | 2248433 | Dalmell"
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "=== DOCUMENT FUJ00085913 | TITLE: FUJ00085913 - Peak Incident Management System, Call reference PC0246997 | YEARS: 2015 "
+        }
+      ],
+      "final_epistemic_status": "CONTRADICTED"
+    },
+    {
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "claim_under_investigation": "Whether continual phantom transactions at FAD111025 (2001, PC0068327) and related 2001 branches (PC0065021/PC0066391) are satisfactorily resolved by the 'Closed -- No fault in product' status and hardware swaps.",
+      "entity_and_software_version_scope": "FAD111025 / PC0068327 / PC0065021 / PC0066391 (Legacy Horizon (CI4S03R, 2001))",
+      "relevant_time_interval": "2001",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00086578",
+        "FUJ00086579",
+        "FUJ00086680",
+        "FUJ00086682"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00086578",
+          "quote": "=== DOCUMENT FUJ00086578 | TITLE: FUJ00086578 - Peak Incident Management System | YEARS: 2001 === FUJ00086578 FUJ0008657"
+        },
+        {
+          "doc_id": "FUJ00086579",
+          "quote": "=== DOCUMENT FUJ00086579 | TITLE: FUJ00086579 - Peak Incident Management System | YEARS: 2001 === FUJ00086579 FUJ0008657"
+        },
+        {
+          "doc_id": "FUJ00086680",
+          "quote": "=== DOCUMENT FUJ00086680 | TITLE: FUJ00086680 - Peak Incident Management System with call reference PC0065021, re \"Maste"
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "=== DOCUMENT FUJ00086682 | TITLE: FUJ00086682 - Peak Incident Management System with call reference PC0066391. | YEARS: "
+        }
+      ],
+      "final_epistemic_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "claim_under_investigation": "Whether the \u00a3159 cash / -\u00a3155 cheque discrepancy in PC0052526 (Aug 2000, CSR-CI3_2R) after remming out \u00a3347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.",
+      "entity_and_software_version_scope": "PC0052526 (Legacy Horizon (CSR-CI3_2R, 2000))",
+      "relevant_time_interval": "2000",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00066821"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00066821",
+          "quote": "=== DOCUMENT FUJ00066821 | TITLE: FUJ00066821 - Peak Incident Management System Log PC0052526 - Pm 159 GBP short in cash"
+        }
+      ],
+      "final_epistemic_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "claim_under_investigation": "Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.",
+      "entity_and_software_version_scope": "EPOSS/TIP & APS Reconciliation Controls (Legacy Horizon (1999-2001))",
+      "relevant_time_interval": "1999-2001",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00001367",
+        "FUJ00001567"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001367",
+          "quote": "=== DOCUMENT FUJ00001367 | TITLE: FUJ00001367 - Logical Design for EPOSS/TIP Reconciliation Controls | YEARS: 1999 === F"
+        },
+        {
+          "doc_id": "FUJ00001567",
+          "quote": "=== DOCUMENT FUJ00001567 | TITLE: FUJ00001567 - ICL Pathway Ltd: APS Reconciliation and Incident Management v1.0 | YEARS"
+        }
+      ],
+      "final_epistemic_status": "SATISFIED"
+    },
+    {
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "claim_under_investigation": "Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect.",
+      "entity_and_software_version_scope": "TPS Reconciliation & Transaction Corrections (Legacy Horizon / TPS (2005))",
+      "relevant_time_interval": "2005",
+      "defect_exists": true,
+      "potential_branch_impact": true,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "FUJ00001967",
+        "FUJ00002031"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "=== DOCUMENT FUJ00001967 | TITLE: FUJ00001967 - Fujitsu Services: TPS Reconciliation & Incident Management (V.5.0) | YEA"
+        },
+        {
+          "doc_id": "FUJ00002031",
+          "quote": "=== DOCUMENT FUJ00002031 | TITLE: FUJ00002031 - Fujitsu Services Reconciliation Service: Service Description HNG-X. Vers"
+        }
+      ],
+      "final_epistemic_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "claim_under_investigation": "Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.",
+      "entity_and_software_version_scope": "Marine Drive Branch (Lee Castleton) (Legacy Horizon (2004))",
+      "relevant_time_interval": "2004",
+      "defect_exists": false,
+      "potential_branch_impact": false,
+      "version_period_applicable": true,
+      "individual_causation_proven": false,
+      "supporting_evidence": [
+        "POL00071236"
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Automated semantic entailment unavailable in deterministic arm"
+      ],
+      "alternative_explanations": [],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00071236",
+          "quote": "=== DOCUMENT POL00071236 | TITLE: POL00071236 - Termination letter from Cath Oglesby re: Mr Lee Castleton (Subpostmaster"
+        }
+      ],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

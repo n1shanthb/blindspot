@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 845986,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxkbaeby_ns99uf",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a269f0b2e277eb8f69837e3cb51767",
+  "reasoning_started_s": 20.0,
+  "first_answer_token_s": 126.375,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"claim_or_finding\": \"The reported operational conclusion or accounting discrepancy is independently supported by contemporaneous evidence.\",\n      \"doc_id\": \"FUJ00082443\",\n      \"entity_or_branch\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"software_version_and_period\": \"Horizon Online / 2010\",\n      \"uncertainty_or_conflict\": \"Only a cross-reference to Peak PC0204765 is present; the Peak record itself and its resolution are absent.\",\n      \"verbatim_quote\": \"In terms of process, do you want me to attach this note to Peak PC0204765 and return the Peak to SSC?\"\n    },\n    {\n      \"claim_or_finding\": \"Receipts/payments mismatch affected Branch 138824.\",\n      \"doc_id\": \"FUJ00081135\",\n      \"entity_or_branch\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"software_version_and_period\": \"Horizon Online / 2010\",\n      \"uncertainty_or_conflict\": \"Mentions FAD 138824 in the context of duplicate Event 117 events, but does not establish the 2008 Branch 106129 records or the HNG-X 01.00 position.\",\n      \"verbatim_quote\": \"In one case (Branch 138824) the second attempt was over a week later!\"\n    },\n    {\n      \"claim_or_finding\": \"A receipts/payments mismatch bug existed.\",\n      \"doc_id\": \"FUJ00081135\",\n      \"entity_or_branch\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"software_version_and_period\": \"Horizon Online / 2010\",\n      \"uncertainty_or_conflict\": \"Confirms a bug but does not attribute it to Branch 106129 or FAD 138824.\",\n      \"verbatim_quote\": \"I can confirm that Event 116 is generated when there is a Receipts Payments mismatch on a Trial SU Balance. The way the bug works means we only get Receipt Payments mismatches on Final SU balances and so that is why you've not found any 116 events.\"\n    },\n    {\n      \"claim_or_finding\": \"The mismatch issue affected multiple branches from May 2010.\",\n      \"doc_id\": \"FUJ00081137\",\n      \"entity_or_branch\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"software_version_and_period\": \"Horizon Online / 2010\",\n      \"uncertainty_or_conflict\": \"Not specific to the case branches.\",\n      \"verbatim_quote\": \"since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week.\"\n    },\n    {\n      \"claim_or_finding\": \"Earlier version of the TPS Reconciliation & Incident Management procedure describes a reconciliation/incident mechanism.\",\n      \"doc_id\": \"POL00043741\",\n      \"entity_or_branch\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n      \"software_version_and_period\": \"CS/PRO/111 v1.0, 16/10/00\",\n      \"uncertainty_or_conflict\": \"The cited CS/PRO/I11 v5.0 (Oct 2005) is not in the corpus.\",\n      \"verbatim_quote\": \"This document outlines the reconciliation and incident management procedures required to investigate, report and resolve TPS reconciliation and business incidents.\"\n    },\n    {\n      \"claim_or_finding\": \"The procedure describes raising one Business Incident per corrected Data Error or group of related errors.\",\n      \"doc_id\": \"POL00043741\",\n      \"entity_or_branch\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n      \"software_version_and_period\": \"CS/PRO/111 v1.0, 16/10/00\",\n      \"uncertainty_or_conflict\": \"v5.0 absent; cannot confirm the 2005 procedure.\",\n      \"verbatim_quote\": \"Where ICL Pathway corrects Data Errors, ONE Business Incident will be raised to cover each error, which has been corrected (or group of errors if they are related to each other or if they relate to one Cash Account).\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 210561,
+    "input_tokens_details": {
+      "cached_tokens": 1152
+    },
+    "output_tokens": 6471,
+    "output_tokens_details": {
+      "reasoning_tokens": 5521
+    },
+    "total_tokens": 217032
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 140.641
+}

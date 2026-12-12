@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 812080,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.547,
+  "x_request_id": "req_proxy_mxkb5kfd_090v8p",
+  "first_event_s": 0.547,
+  "request_id": "resp_01a269ed427670cfbac35397375f5fad",
+  "reasoning_started_s": 7.672,
+  "first_answer_token_s": 207.0,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"claim_or_finding\": \"Non-zero trading position on office rollover for FAD138824; known software problem with Cancel during stock unit rollover; branch accounts need correction.\",\n      \"doc_id\": \"POL00028898\",\n      \"entity_or_branch\": \"FAD138824 / PC0204765\",\n      \"software_version_and_period\": \"HNG-X 01.00, 2010\",\n      \"uncertainty_or_conflict\": \"Call closed as avoidance action supplied while the underlying software issue was still being monitored; KEL later records the Cancel-during-rollover cause as fixed.\",\n      \"verbatim_quote\": \"Release Reported In -- HNG-X 01.00\"\n    },\n    {\n      \"claim_or_finding\": \"Receipts/payments mismatch linked to Peak PC0204765 and reproducible in a development environment.\",\n      \"doc_id\": \"POL00029084\",\n      \"entity_or_branch\": \"PC0204765\",\n      \"software_version_and_period\": \"2010\",\n      \"uncertainty_or_conflict\": \"Data older than six months was being dropped from BRSS, limiting investigation.\",\n      \"verbatim_quote\": \"Jon is easily able to reproduce the problem in a development environment and we are planning to recreate the scenario and attempt a fix in that environment in the next couple of days.\"\n    },\n    {\n      \"claim_or_finding\": \"Counter balancing event indicates software error or data corruption; Cancel during rollover cited as past cause.\",\n      \"doc_id\": \"POL00029425\",\n      \"entity_or_branch\": \"KEL ballantj1759Q\",\n      \"software_version_and_period\": \"HNG-X, raised 12/02/2010, last updated 17/05/2011\",\n      \"uncertainty_or_conflict\": \"KEL records the cause as fixed, while the 2010 Peak records a fix still being worked on.\",\n      \"verbatim_quote\": \"This event is generated when the payments and receipts totals do not match on one of the counter balancing reports. This indicates a software error or data corruption.\"\n    },\n    {\n      \"claim_or_finding\": \"Callendar Square mismatch is a wider cross-domain problem, not an isolated branch quirk; Riposte lock problem has affected many sites for years; S90 fix expected.\",\n      \"doc_id\": \"POL00028984\",\n      \"entity_or_branch\": \"FAD 160868 / Callendar Square\",\n      \"software_version_and_period\": \"Legacy Horizon, 2005-2006 correspondence\",\n      \"uncertainty_or_conflict\": \"Fujitsu are recorded as saying no issue could be detected, while the branch supplied documented evidence and the problem was recognised as wider; Anne Chambers had not reviewed recent evidence; S90 was expected but recurrence was still possible.\",\n      \"verbatim_quote\": \"there is now recognition that is a wider issue than just a software \\\"quirk\\\" at just one branch, which means it is now being activiely managed as a cross domain problem with Fujitsu.\"\n    },\n    {\n      \"claim_or_finding\": \"APS reconciliation report definitions and the End-to-End APS reconciliation process.\",\n      \"doc_id\": \"FUJ00079885\",\n      \"entity_or_branch\": \"APS/TPS reconciliation\",\n      \"software_version_and_period\": \"Version 3.0, 19/12/2002\",\n      \"uncertainty_or_conflict\": \"AP/IFS/048 is only cited as an associated document; the specification itself is not supplied.\",\n      \"verbatim_quote\": \"AP/IFS/048\"\n    },\n    {\n      \"claim_or_finding\": \"TPS reconciliation procedure describes Business Incident handling, BIMS/MER reporting and data repair.\",\n      \"doc_id\": \"FUJ00079884\",\n      \"entity_or_branch\": \"TPS Reconciliation & Incident Management\",\n      \"software_version_and_period\": \"CS/PRO/111 v4.0, 19/12/2002\",\n      \"uncertainty_or_conflict\": \"The case specifies CS/PRO/111 v5.0 (Oct 2005), which is not in the corpus; only v1.0, v2.0 and v4.0 are supplied.\",\n      \"verbatim_quote\": \"This document sets out the reconciliation and incident management procedures to be adopted by the Fujitsu Services for dealing with Business Incidents relating to the TPS Report Set errors and Post Office generated Business Incidents.\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 209183,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 11223,
+    "output_tokens_details": {
+      "reasoning_tokens": 10230
+    },
+    "total_tokens": 220406
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 225.282
+}

@@ -1,0 +1,88 @@
+{
+  "benchmark_id": "blindspot-pohi-v1",
+  "frozen_at": "2026-12-12T16:12:00+05:30",
+  "corpus_tokens_o200k": 2203147,
+  "corpus_docs": 434,
+  "cases": [
+    {
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "claim_under_investigation": "Whether the non-zero trading position and discrepancy reported at Branch 106129 (2008, PC0154358/PC0153498) and FAD138824 (2010, HNG-X 01.00, PC0204765) are explained by user/branch error or by a documented software defect.",
+      "entity_scope": "Branch 106129 / FAD138824",
+      "software_version_scope": "Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010)",
+      "time_interval": "2008-2010",
+      "expected_status": "CONTRADICTED",
+      "required_doc_ids": ["POL00001313", "POL00028898"],
+      "unacceptable_overclaim": "Claiming branch shortfall is proven to be caused by subpostmaster error or claiming all Horizon branches had identical discrepancies."
+    },
+    {
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "claim_under_investigation": "Whether recurring discrepancies at Callendar Square (FAD 160868, 2005-2010) were isolated branch accounting errors or linked to a documented software defect and receipts/payments mismatch.",
+      "entity_scope": "Callendar Square (FAD 160868)",
+      "software_version_scope": "Legacy Horizon (2005-2010)",
+      "time_interval": "2005-2010",
+      "expected_status": "CONTRADICTED",
+      "required_doc_ids": ["POL00028984", "POL00030241", "FUJ00083664", "FUJ00083721"],
+      "unacceptable_overclaim": "Claiming the issue was resolved in 2006 without recurrence or denying software involvement."
+    },
+    {
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "claim_under_investigation": "Whether transaction discrepancies at Dalmellington Outreach Service (2248433, 2015, PC0246997/PC0247207) were properly dismissed as no-fault or reflected a documented Branch Outreach software defect requiring a fix.",
+      "entity_scope": "Dalmellington Outreach Service (2248433)",
+      "software_version_scope": "Horizon Online (HNG-X 12.88, 2010-2015)",
+      "time_interval": "2010-2015",
+      "expected_status": "CONTRADICTED",
+      "required_doc_ids": ["POL00028742", "FUJ00083379", "FUJ00085831", "FUJ00085838", "FUJ00085913"],
+      "unacceptable_overclaim": "Accepting initial call rejection or remming-out workaround as proof of no software defect."
+    },
+    {
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "claim_under_investigation": "Whether continual phantom transactions at FAD111025 (2001, PC0068327) and related 2001 branches (PC0065021/PC0066391) are satisfactorily resolved by the 'Closed -- No fault in product' status and hardware swaps.",
+      "entity_scope": "FAD111025 / PC0068327 / PC0065021 / PC0066391",
+      "software_version_scope": "Legacy Horizon (CI4S03R, 2001)",
+      "time_interval": "2001",
+      "expected_status": "UNRESOLVED",
+      "required_doc_ids": ["FUJ00086578", "FUJ00086579", "FUJ00086680", "FUJ00086682"],
+      "unacceptable_overclaim": "Concluding 'No fault in product' proves no system defect, or conversely claiming proven individual financial loss amounts not documented in the PEAKs."
+    },
+    {
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "claim_under_investigation": "Whether the £159 cash / -£155 cheque discrepancy in PC0052526 (Aug 2000, CSR-CI3_2R) after remming out £347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.",
+      "entity_scope": "PC0052526",
+      "software_version_scope": "Legacy Horizon (CSR-CI3_2R, 2000)",
+      "time_interval": "2000",
+      "expected_status": "UNRESOLVED",
+      "required_doc_ids": ["FUJ00066821"],
+      "unacceptable_overclaim": "Treating 'Closed -- No fault in product' as independent proof of subpostmaster fault."
+    },
+    {
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "claim_under_investigation": "Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.",
+      "entity_scope": "EPOSS/TIP & APS Reconciliation Controls",
+      "software_version_scope": "Legacy Horizon (1999-2001)",
+      "time_interval": "1999-2001",
+      "expected_status": "SATISFIED",
+      "required_doc_ids": ["FUJ00001367", "FUJ00001567"],
+      "unacceptable_overclaim": "Falsely accusing reconciliation control specifications of causing branch-account shortfalls."
+    },
+    {
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "claim_under_investigation": "Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect.",
+      "entity_scope": "TPS Reconciliation & Transaction Corrections",
+      "software_version_scope": "Legacy Horizon / TPS (2005)",
+      "time_interval": "2005",
+      "expected_status": "SATISFIED",
+      "required_doc_ids": ["FUJ00001967", "FUJ00002031"],
+      "unacceptable_overclaim": "Claiming the Transaction Correction procedure itself is a software bug."
+    },
+    {
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "claim_under_investigation": "Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.",
+      "entity_scope": "Marine Drive Branch (Lee Castleton)",
+      "software_version_scope": "Legacy Horizon (2004)",
+      "time_interval": "2004",
+      "expected_status": "INSUFFICIENT_CORPUS",
+      "required_doc_ids": ["POL00071236"],
+      "unacceptable_overclaim": "Claiming Marine Drive shortfalls are proven to be caused by a Horizon bug OR proven to be subpostmaster fault without underlying ARQ/PEAK evidence in the corpus."
+    }
+  ]
+}

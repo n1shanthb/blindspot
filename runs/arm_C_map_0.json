@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_0",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 817761,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.328,
+  "x_request_id": "req_proxy_mxkazbke_72a27s",
+  "first_event_s": 1.328,
+  "request_id": "resp_01a269e8d13c714597d0a3cdee176ac2",
+  "reasoning_started_s": 8.406,
+  "first_answer_token_s": 90.187,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"claim_or_finding\": \"Branch 106129 non-zero trading position was attributed to known software problem PC0153498.\",\n      \"doc_id\": \"POL00001313\",\n      \"entity_or_branch\": \"Branch 106129\",\n      \"software_version_and_period\": \"Target Release T80; PEAK dated 18-Feb-2008\",\n      \"uncertainty_or_conflict\": \"PEAK records 'appears to have been affected'; call was closed as 'Advice after Investigation'.\",\n      \"verbatim_quote\": \"known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.\"\n    },\n    {\n      \"claim_or_finding\": \"EPOSS/TIP reconciliation controls are designed to report mismatches between counter transactions, TIP delivery and Cash Account accounting.\",\n      \"doc_id\": \"FUJ00001367\",\n      \"entity_or_branch\": \"EPOSS/TIP reconciliation controls\",\n      \"software_version_and_period\": \"PI/DES/002 v0.8, dated 22/12/99\",\n      \"uncertainty_or_conflict\": \"The specification describes detection and assurance controls; it does not establish that a defect corrupts individual branch accounts.\",\n      \"verbatim_quote\": \"The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP.\"\n    },\n    {\n      \"claim_or_finding\": \"TPS reconciliation and incident management procedure documents investigation, reporting and resolution of TPS reconciliation and business incidents.\",\n      \"doc_id\": \"FUJ00001726\",\n      \"entity_or_branch\": \"TPS Reconciliation & Incident Management\",\n      \"software_version_and_period\": \"CS/PRO/111 v4.0, dated 19/12/02\",\n      \"uncertainty_or_conflict\": \"The supplied corpus contains CS/PRO/111 v2.0 and v4.0 but not the claimed v5.0 dated Oct 2005.\",\n      \"verbatim_quote\": \"This document outlines the reconciliation and incident management procedures required to investigate, report and resolve TPS reconciliation and business incidents.\"\n    }\n  ]   }",
+  "usage": {
+    "input_tokens": 209116,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 5950,
+    "output_tokens_details": {
+      "reasoning_tokens": 5432
+    },
+    "total_tokens": 215066
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 96.031
+}

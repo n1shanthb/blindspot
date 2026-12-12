@@ -1,0 +1,297 @@
+{
+  "receipts_payments_mismatch": {
+    "doc_hits": 18,
+    "sample_hits": [
+      {
+        "id": "POL00001313",
+        "title": "POL00001313 - Peak Incident Management System - Branch 106129 non-zero trading p",
+        "snippet": " known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.  So far the branch has not raised a cal"
+      },
+      {
+        "id": "FUJ00065150",
+        "title": "FUJ00065150 - Error Log PC0051361",
+        "snippet": "rative Response (Target Date [02/08/2000 [Effort (Man Days) lo  Summary [070937 Receipts and Payments mismatch  Progress Narrative  Date :28-Jul-2000 15:35:00 User: _Customer Cal1_"
+      },
+      {
+        "id": "FUJ00066141",
+        "title": "FUJ00066141 - Error Log PC0052148",
+        "snippet": "ation - resolved (Target Date 18/08/2000. Effort (Man Days) 0 Summary AD005008 -Receipts and Payments mismatch [All References [Type Value  ISSCKEL IKEL PSteed5022P him  [Other Ic "
+      },
+      {
+        "id": "FUJ00072297",
+        "title": "FUJ00072297 - Peak Incident Management System",
+        "snippet": "ation - resolved Target Date 02/08/2000 Effort (Man Days) 0 Summary FAD182432 - Receipt and Payments mismatch All References Type Value  Other iC  PowerHelp E-0007280842  SSCKEL KE"
+      },
+      {
+        "id": "POL00028898",
+        "title": "POL00028898 - Peak Incident Management System",
+        "snippet": " === POL00028898 POL00028898  _ Peak Incident Management System  Call Reference PC0204765 : Call Logger \u201cCustomer Call_-- EDSC Release Reported In -- HNG-X 01.00 ; Top Ref PC020488"
+      }
+    ]
+  },
+  "callendar_square": {
+    "doc_hits": 10,
+    "sample_hits": [
+      {
+        "id": "POL00028984",
+        "title": "POL00028984 - Email exchanges between Post Office and (Contract & Service Manage",
+        "snippet": "Trotter  To:Sandra MacKay) Area Intervention Office 1@.  co:  Subject: UPDATE - Callendar Square - FAD 160868  06/03/2006 07:40  Sandra Can you please keep the branch advised.  Jen"
+      },
+      {
+        "id": "POL00029638",
+        "title": "POL00029638 - Email from Alwen Lyons to Lesley J Sewell and Susan Crichton and o",
+        "snippet": " - Email from Alwen Lyons to Lesley J Sewell and Susan Crichton and others, re: Callendar square | YEARS: 2005,2006,2013 === POL00029638 POL00029638  Message  From: Alwen Lyons},  "
+      },
+      {
+        "id": "POL00030241",
+        "title": "POL00030241 - Email from Brian Trotter to Sandra MacKay re Callendar Square FAD ",
+        "snippet": "POL00030241 | TITLE: POL00030241 - Email from Brian Trotter to Sandra MacKay re Callendar Square FAD 160868 | YEARS: 2006 === POL00030241 POL00030241  Brian Trotter . To:Sandra Mi "
+      },
+      {
+        "id": "FUJ00083664",
+        "title": "FUJ00083664 - Email from Mike Stewart to Anne Chambers (with chain) re Callendar",
+        "snippet": "| TITLE: FUJ00083664 - Email from Mike Stewart to Anne Chambers (with chain) re Callendar Square | YEARS: 2006 === FUJ00083664 FUJ00083664  To: Chambers Anne O[Anne.Chambers From: "
+      },
+      {
+        "id": "FUJ00083721",
+        "title": "FUJ00083721 - Email from Anne Chambers to Gareth Jenkins re: Callendar Square bu",
+        "snippet": "J00083721 | TITLE: FUJ00083721 - Email from Anne Chambers to Gareth Jenkins re: Callendar Square bug | YEARS: 2006,2010 === FUJ00083721 FUJ00083721  To: Jenkins Gareth Gli From: Ch"
+      }
+    ]
+  },
+  "suspense_account": {
+    "doc_hits": 51,
+    "sample_hits": [
+      {
+        "id": "POL00000758",
+        "title": "POL00000758 - EPOSS End-to-End Reconciliation Process for Release NR2 - Incident",
+        "snippet": "o Next BP} 25.8 - Produce I__yp ISnapshot Office Bqalance 25.9 - Produce Weekly Suspense Account Report 25.11 - Transfer 25.10 - Manually %<\u2014 to Incoming Post- j\u2014\u2014\u2014IComplete Final "
+      },
+      {
+        "id": "FUJ00001367",
+        "title": "FUJ00001367 - Logical Design for EPOSS/TIP Reconciliation Controls",
+        "snippet": "tities) - 40 Payments (Quantities)  - 50 Stock in Hand Breakdown (Table 5b) and Suspense Account Tables (Values)  - 60 Remittances from other Offices (Values) - 61 Receipt of stock"
+      },
+      {
+        "id": "FUJ00001450",
+        "title": "FUJ00001450 - Audit trail Functional Specification",
+        "snippet": "te Transactions  Daily summaries  Cash on hand  Stock on hand  Rems in and out  Suspense account  History of losses and gains  Stock unit asset verification  Counter balances  Inte"
+      },
+      {
+        "id": "FUJ00001620",
+        "title": "FUJ00001620 - Audit trail Functional Specification",
+        "snippet": "te Transactions  Daily summaries  Cash on hand  Stock on hand  Rems in and out  Suspense account  History of losses and gains  Stock unit asset verification  Counter balances  Inte"
+      },
+      {
+        "id": "FUJ00001679",
+        "title": "FUJ00001679 - Fujitsu Services: Audit Trail Functional Specification (v7.0)",
+        "snippet": "MMERCIAL-IN-CONFIDENCE Date: 17/09/02  2.1.3.2  Stock on hand  Rems in and out  Suspense account  History of losses and gains  Stock unit asset verification Counter balances  Inter"
+      }
+    ]
+  },
+  "dalmellington": {
+    "doc_hits": 5,
+    "sample_hits": [
+      {
+        "id": "POL00028742",
+        "title": "POL00028742 - PEAK Incident Management System log PC0247207 -Dalmellington Outre",
+        "snippet": "L00028742 | TITLE: POL00028742 - PEAK Incident Management System log PC0247207 -Dalmellington Outreach Service PC0246997, PC0246949. | YEARS: 2015 === POL00028742 POL00028742  ER R"
+      },
+      {
+        "id": "FUJ00083379",
+        "title": "FUJ00083379 - Fujitsu presentation on Branch Outreach Issue (Initial Findings)",
+        "snippet": "=== DOCUMENT FUJ00083379 | TITLE: FUJ00083379 - Fujitsu presentation on Branch Outreach Issue (Initial Findings) | YEARS: 2010,2011,2015 === FUJ00083379 FUJ00083379  foe) FUJITSU  "
+      },
+      {
+        "id": "FUJ00085831",
+        "title": "FUJ00085831 - Peak Incident Management System",
+        "snippet": "[ POA-HDI] ]#DToutaDD : From ATOSSDM12: ~ lemail from Rane  Attachement 2248433 Dalmellington Outreach Service ~ horizon transaction discrepancies .msg  2015-10-12 17:14:29 [ POA-H"
+      },
+      {
+        "id": "FUJ00085838",
+        "title": "FUJ00085838 - Email from Tony Wicks to Sandie Bothick RE: I7991774 | 2248433 | D",
+        "snippet": " FUJ00085838 - Email from Tony Wicks to Sandie Bothick RE: I7991774 | 2248433 | Dalmellington Outreach Service - horizon | transaction discrepancies # 1358666 | YEARS: 2015 === FUJ"
+      },
+      {
+        "id": "FUJ00085913",
+        "title": "FUJ00085913 - Peak Incident Management System, Call reference PC0246997",
+        "snippet": "f Fujitsu reject this call. thanks,  atie  email attached  \u201cAttachement 2248433 Dalmellington Outreach Service - horizon transaction discrepancies .msg  Attachement RE 2248433 Dalm"
+      }
+    ]
+  },
+  "remming_in_out": {
+    "doc_hits": 4,
+    "sample_hits": [
+      {
+        "id": "FUJ00066821",
+        "title": "FUJ00066821 - Peak Incident Management System Log PC0052526 - Pm 159 GBP short i",
+        "snippet": "e of \u00a3155 in chqs in adj stock on wed before any transactions where taken after remming out \u00a3347 on tue night, pm called and jas told to zero this, pm did this and now showing \u00a3159"
+      },
+      {
+        "id": "FUJ00085913",
+        "title": "FUJ00085913 - Peak Incident Management System, Call reference PC0246997",
+        "snippet": "ranches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess. Since these were all branch-to-branch rems and there is no cross- branch acc"
+      },
+      {
+        "id": "POL00071236",
+        "title": "POL00071236 - Termination letter from Cath Oglesby re: Mr Lee Castleton (Subpost",
+        "snippet": "t allowed to change the kit under the circumstances. No problems occurred while remming in or with Lottery.  When RS finished Greg was appointed as temp Postmaster, again no proble"
+      },
+      {
+        "id": "FUJ00092139",
+        "title": "FUJ00092139 - Email chain on Making Good discrepancy by Cheque",
+        "snippet": "que option remains valid:- 1. Branch goes through mandatory processes including remming out cheque holdings. Proceeds to roll and chooses to make good loss by cheque. Branch has ch"
+      }
+    ]
+  },
+  "phantom_transactions": {
+    "doc_hits": 5,
+    "sample_hits": [
+      {
+        "id": "FUJ00086578",
+        "title": "FUJ00086578 - Peak Incident Management System",
+        "snippet": "uct Target Date 30/07/2001 : Effort (Man Days) 0  Summary FAD111025 - Continual phantom transactions  Progress Narrative  EDSC  foate:25-gul-2001 09:39:00 User: Customer Call_  ALL"
+      },
+      {
+        "id": "FUJ00086579",
+        "title": "FUJ00086579 - Peak Incident Management System",
+        "snippet": "cided to replace all kit16/05/01 to eliminate any problems. PM jis experiencing phantom transactions  jate:25-May-2001 10:47:00 User:Julie Welsh ealls May to date = 19 await update"
+      },
+      {
+        "id": "FUJ00086680",
+        "title": "FUJ00086680 - Peak Incident Management System with call reference PC0065021, re ",
+        "snippet": "704701 14:40 uk079931 HSHS Information: pm has had ongoing problems lat PO with phantom transactions  I he has had k/byd & monitors swapped but problems persist - 18/04/01 14:41 lu"
+      },
+      {
+        "id": "FUJ00086682",
+        "title": "FUJ00086682 - Peak Incident Management System with call reference PC0066391.",
+        "snippet": "leted Contact Call Status Target Date 30/10/2001 Effort (Man Days) Summary PM - Phantom Transactions AllReferences Type : : Value Customer reference P10000498  Other E-0104140863 P"
+      },
+      {
+        "id": "FUJ00086822",
+        "title": "FUJ00086822 - Peak Incident Management System",
+        "snippet": "/04/01 14:40 uk079831 HSHS Information: pm has had ongoing problems Jat PO with phantom transactions  I he has had k/byd & monitors swapped but problems persist - 18/04/01 14:41 ju"
+      }
+    ]
+  },
+  "reconciliation_issue_neg_ctrl": {
+    "doc_hits": 45,
+    "sample_hits": [
+      {
+        "id": "FUJ00001367",
+        "title": "FUJ00001367 - Logical Design for EPOSS/TIP Reconciliation Controls",
+        "snippet": "ed by Counters,  4.1.4  4.1.5  Weekly Cash Account Control Totals. Cash Account Reconciliation Errors.  42 Changes to Counters. 4.2.1 End of Day Architecture. 4.2.2 Normal End of D"
+      },
+      {
+        "id": "POL00000776",
+        "title": "POL00000776 - Automated Payment End-to-End Reconciliation Process for Release NR",
+        "snippet": "nsion of process 15 - reconcile and settle (Chesterfield)  To process I and 17  Reconciliation report from Famborough, A shows volume and value of transactions Settlement collected"
+      },
+      {
+        "id": "FUJ00001450",
+        "title": "FUJ00001450 - Audit trail Functional Specification",
+        "snippet": "holdings and a cash account, daily AP Client summaries and daily BA transaction reconciliation reports.  The stock and cash account files are also produced within each office on pa"
+      },
+      {
+        "id": "FUJ00001567",
+        "title": "FUJ00001567 - ICL Pathway Ltd: APS Reconciliation and Incident Management v1.0",
+        "snippet": "eement Sch GOI Agreement 6. AP/IFS/048 4.0 10/04/00 IAPS Host Operational PVCS [Reconciliation Reports for ICSR+  \u00a9 2001 ICL Pathway Ltd  COMMERCIAL IN CONFIDENCE  Page 2 of 23 ICL"
+      },
+      {
+        "id": "FUJ00001620",
+        "title": "FUJ00001620 - Audit trail Functional Specification",
+        "snippet": "holdings and a cash account, daily AP Client summaries and daily BA transaction reconciliation reports.  The stock and cash account files are also produced within each office on pa"
+      }
+    ]
+  },
+  "transaction_correction": {
+    "doc_hits": 63,
+    "sample_hits": [
+      {
+        "id": "POL00001197",
+        "title": "POL00001197 - PEAK incident management system with call reference PC0130275.",
+        "snippet": " \u2018Final Balance for BB, to enable POL to make the correction perhaps by using a Transaction Correction.  POL need to make a decision on whether they are able to correct the problem"
+      },
+      {
+        "id": "POL00001264",
+        "title": "POL00001264 - PEAK - PC0129767 - reversals of foreign currency transactions",
+        "snippet": "). Hence he had a loss to the value of the margin.  \u2018an this be corrected via a Transaction Correction?  he Bureau de Change On Demand section of the Operations Manual (dated 20 Ap"
+      },
+      {
+        "id": "FUJ00001967",
+        "title": "FUJ00001967 - Fujitsu Services: TPS Reconciliation & Incident Management (V.5.0)",
+        "snippet": "IDENCE Date: 17/10/2005  0.7 Table of Contents 1.0 INTRODUCTIO)  2.0 SCOPE. 2.1 TRANSACTION CORRECTIONS DELIVERED TO FUJI 3.0 RECONCILIATION AND INCIDENT HANDLING  U FROM Post OFFI"
+      },
+      {
+        "id": "FUJ00002031",
+        "title": "FUJ00002031 - Fujitsu Services Reconciliation Service: Service Description HNG-X",
+        "snippet": "s no value attached. In addition, the Reconciliation Service is responsible for Transaction Corrections received from Post Office for distribution to the Branches.  In addition to "
+      },
+      {
+        "id": "POL00002194",
+        "title": "POL00002194 - Branch Support Programme - Terms of Reference",
+        "snippet": " branch performance against conformance standards, provided including volume of transaction corrections  Kendata (?) feedback on support provided at training  Consistency of contra"
+      }
+    ]
+  },
+  "arq_audit_data": {
+    "doc_hits": 47,
+    "sample_hits": [
+      {
+        "id": "FUJ00000394",
+        "title": "FUJ00000394 - ICL PATHWAY CHANGE CONTROL NOTE (CCN) - Audit Trail (A2A Ref Id:R6",
+        "snippet": "MENT FUJ00000394 | TITLE: FUJ00000394 - ICL PATHWAY CHANGE CONTROL NOTE (CCN) - Audit Trail (A2A Ref Id:R699,S699-1, S699-2,S699-3) | YEARS: 1999 === ICL PATHWAY CHANGE CCN NO: 423"
+      },
+      {
+        "id": "POL00000758",
+        "title": "POL00000758 - EPOSS End-to-End Reconciliation Process for Release NR2 - Incident",
+        "snippet": "t processes and detailed POCL client processes are excluded from this document. Audit trail for changes to principles removed because the principles are now stable.  COMMERCIAL IN "
+      },
+      {
+        "id": "FUJ00001450",
+        "title": "FUJ00001450 - Audit trail Functional Specification",
+        "snippet": "=== DOCUMENT FUJ00001450 | TITLE: FUJ00001450 - Audit trail Functional Specification | YEARS: 2001 === ICL Pathway  AUDIT TRAIL FUNCTIONAL SPECIFICATION  FUJ00001450 FUJ00001450  "
+      },
+      {
+        "id": "FUJ00001620",
+        "title": "FUJ00001620 - Audit trail Functional Specification",
+        "snippet": "=== DOCUMENT FUJ00001620 | TITLE: FUJ00001620 - Audit trail Functional Specification | YEARS: 2001 === FUJ00001620  FUJ00001620 ICL Pathway Ltd Audit Trail Functional Specificatio"
+      },
+      {
+        "id": "FUJ00001679",
+        "title": "FUJ00001679 - Fujitsu Services: Audit Trail Functional Specification (v7.0)",
+        "snippet": "=== DOCUMENT FUJ00001679 | TITLE: FUJ00001679 - Fujitsu Services: Audit Trail Functional Specification (v7.0) | YEARS: 2001 === FUJ00001679  FUJ00001679 Fujitsu Services Audit Trai"
+      }
+    ]
+  },
+  "recovery_issues": {
+    "doc_hits": 5,
+    "sample_hits": [
+      {
+        "id": "POL00002493",
+        "title": "POL00002493 - Peak Incident Management System Health Lottery Recovery Failure on",
+        "snippet": "o rollover or balance correctly.  E  vhis appears to be saying that the banking transaction recovery has worked correctly without any impact to branch or customer. \u2018he recovery of "
+      },
+      {
+        "id": "FUJ00081214",
+        "title": "FUJ00081214 - Email from Mike Woolgar to Mark Wright, Gareth Jenkins and John Si",
+        "snippet": " issues out there that afect the branches, although of course we still have the recovery issues and duplicate JSNs in the Audit trail.  Regards, Mark.  From: Jenkins Gareth GI  Sen"
+      },
+      {
+        "id": "FUJ00086828",
+        "title": "FUJ00086828 - Peak Incident Management System",
+        "snippet": "N pad can be reset by subsequent actions.  {However it is not clear whether the transaction recovery is really adequate in this circumstance. This could be investigated under the j"
+      },
+      {
+        "id": "FUJ00091411",
+        "title": "FUJ00091411 - HNG-X Architecture- Branch Database",
+        "snippet": "vide the Counter with the next JSN for it to use\u201d.  On-line transactions need a Transaction Recovery Identifier. To support this, the Branch Database holds a sequence number, known"
+      },
+      {
+        "id": "FUJ00120885",
+        "title": "FUJ00120885 - Email chain between Anne Allaker, Ian Humphries and Rebecca Barker",
+        "snippet": "t to the Data Center  Sharon & lan,  This appears to be saying that the banking transaction recovery has worked correctly without any impact to branch or customer. The recovery of "
+      }
+    ]
+  }
+}

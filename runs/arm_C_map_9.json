@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_9",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 845169,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.688,
+  "x_request_id": "req_proxy_mxkbisqn_1i1z9c",
+  "first_event_s": 0.688,
+  "request_id": "resp_01a269f6adeb7691b77b52acd09c772f",
+  "reasoning_started_s": 14.016,
+  "first_answer_token_s": 111.157,
+  "output": "{\n  \"extracted_records\":  [\n    {\n      \"claim_or_finding\": \"No records mentioning Branch 106129, FAD138824 or PEAK references PC0154358/PC0153498/PC0204765\",\n      \"doc_id\":  \"NONE\",\n      \"entity_or_branch\": \"Branch 106129 / FAD138824\",\n      \"software_version_and_period\": \"Legacy Horizon T80 2008; Horizon Online HNG-X 01.00 2010\",\n      \"uncertainty_or_conflict\": \"Corpus contains general HNG-X/Horizon documents but no branch-specific contemporaneous record\",\n      \"verbatim_quote\": \"N/A\"\n    }\n  ] \n}",
+  "usage": {
+    "input_tokens": 205774,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7229,
+    "output_tokens_details": {
+      "reasoning_tokens": 7060
+    },
+    "total_tokens": 213003
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 113.36
+}

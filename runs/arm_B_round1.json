@@ -1,0 +1,29 @@
+{
+  "label": "arm_B_round1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 564131,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.641,
+  "x_request_id": "req_proxy_mxkargbw_jgv3o6",
+  "first_event_s": 0.641,
+  "request_id": "resp_01a269e3364c7befaac555e427fd7fc4",
+  "reasoning_started_s": 9.688,
+  "first_answer_token_s": 102.485,
+  "output": "{\n  \"followup_entities_or_peaks\": [\n    \"PC0153498\",\n    \"FAD138824 / PC0204765 / PC0204889\",\n    \"KEL wrightm33145J\",\n    \"MSG31318\",\n    \"PC0204537 / KEL ballantj17590 / TFS 2868995\",\n    \"FAD160868 / KEL CObeng2025L\",\n    \"PC0126376\",\n    \"KEL acha621P\",\n    \"PC0246997 / PC0248024 / CTR_APP_X1288_V646\",\n    \"FAD111025 / PC0068327\",\n    \"PC0066391 / PC0062561 / phantom-transactions master spreadsheet\",\n    \"PC0052526\",\n    \"Lee Castleton / Marine Drive / ARQ audit logs\",\n    \"BRDB_RX_BTS_DATA / BRDB_SU_OPENING_BALANCE\",\n    \"PI/DES/002 and AP/IFS/048\",\n    \"PC0224126 / PC0223870\"\n  ],\n  \"preliminary_notes\": \"The supplied set contains 23 records. Several claims in the question rest on identifiers that appear only as cross-references inside these records (e.g. PC0153498, KEL CObeng2025L, KEL wrightm33145J) and whose own documents are not in the corpus. Two audit-trail specifications (FUJ00001894, FUJ00001945) are functional specifications of audit data retention/access, not records of branch discrepancies; they establish that TMS journal and systems-management data are retained (7 years / 18 months) and are retrievable via Request For Information (POL00029169), which is relevant to whether missing branch-level evidence could exist at all, not to whether a defect occurred.\"\n  }",
+  "usage": {
+    "input_tokens": 145364,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 4555,
+    "output_tokens_details": {
+      "reasoning_tokens": 4157
+    },
+    "total_tokens": 149919
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 113.922
+}

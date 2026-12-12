@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 830159,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.687,
+  "x_request_id": "req_proxy_mxkb8gmq_kusy3q",
+  "first_event_s": 0.687,
+  "request_id": "resp_01a269ef521f7078b54ceb93d60e6511",
+  "reasoning_started_s": 11.515,
+  "first_answer_token_s": 118.437,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"claim_or_finding\": \"No supplied document references Branch 106129, FAD138824, PC0154358, PC0153498, PC0204765, or HNG-X 01.00 in 2010.\",\n      \"doc_id\": \"none\",\n      \"entity_or_branch\": \"Branch 106129 / FAD138824\",\n      \"software_version_and_period\": \"Legacy Horizon (T80, 2008) & Horizon Online (HNG-X 01.00, 2010); period 2008-2010\",\n      \"uncertainty_or_conflict\": \"Cannot determine whether the reported discrepancy was user/branch error or software defect from this corpus.\",\n      \"verbatim_quote\": \"\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 204752,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 5687,
+    "output_tokens_details": {
+      "reasoning_tokens": 5507
+    },
+    "total_tokens": 210439
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 122.14
+}

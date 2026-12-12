@@ -1,0 +1,29 @@
+{
+  "label": "arm_C_map_2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 723219,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.547,
+  "x_request_id": "req_proxy_mxkb0ey2_2e8rwn",
+  "first_event_s": 0.547,
+  "request_id": "resp_01a269e997547558b1ecb924051bed09",
+  "reasoning_started_s": 15.031,
+  "first_answer_token_s": 221.39,
+  "output": "{\n  \"extracted_records\": [\n    {\n      \"claim_or_finding\": \"A remittance/stock-adjustment mismatch was recorded at PC0052526 and closed as user knowledge rather than a software defect.\",\n      \"doc_id\": \"FUJ00066821\",\n      \"entity_or_branch\": \"PC0052526\",\n      \"software_version_and_period\": \"CSR-CI3_2R; opened 16-Aug-2000, closed 04-Sep-2000\",\n      \"uncertainty_or_conflict\": \"The 'No fault in product' outcome is a contemporaneous service-desk conclusion. No independent audit or software-defect analysis is supplied.\",\n      \"verbatim_quote\": \"Root Cause General - User Knowledge\"\n    },\n    {\n      \"claim_or_finding\": \"Contemporaneous error logs show reconciliation mismatches attributed to multiple causes, including DataServer failure, missing reference data, and migration issues.\",\n      \"doc_id\": \"FUJ00067416\",\n      \"entity_or_branch\": \"FAD 169207 / PC0045061\",\n      \"software_version_and_period\": \"CSR-CI4L1; 2000\",\n      \"uncertainty_or_conflict\": \"These records concern other branches and do not address the specific control specifications PI/DES/002 or AP/IFS/048.\",\n      \"verbatim_quote\": \"DataServer not tree building & populating correctly.\"\n    },\n    {\n      \"claim_or_finding\": \"A receipts/payments mismatch was attributed to non-delivery of non-core reference data.\",\n      \"doc_id\": \"FUJ00064777\",\n      \"entity_or_branch\": \"Office 91008 / PC0051382\",\n      \"software_version_and_period\": \"CSR-CI3_2R; 2000\",\n      \"uncertainty_or_conflict\": \"This is a general reconciliation cause at another office, not evidence that the specified EPOSS/TIP/APS controls establish a defect corrupting individual branch accounts.\",\n      \"verbatim_quote\": \"this difference in the receipt and Payment totals was caused by the fact that non-core reference data was not delivered to this office in time.\"\n    },\n    {\n      \"claim_or_finding\": \"A cash-account misbalance was attributed to a migration issue and quantified.\",\n      \"doc_id\": \"FUJ00066141\",\n      \"entity_or_branch\": \"FAD 005008 / PC0052148\",\n      \"software_version_and_period\": \"CSR-CI3_2R / M1; 2000\",\n      \"uncertainty_or_conflict\": \"It does not establish the contents or effect of PI/DES/002 or AP/IFS/048.\",\n      \"verbatim_quote\": \"this caused the Cash account to misbalance by 2 * \u00a3200.00 = \u00a3400.00\"\n    },\n    {\n      \"claim_or_finding\": \"The corpus contains a 2000 reference to a draft TPS reconciliation procedure, but not CS/PRO/I11 v5.0 dated October 2005.\",\n      \"doc_id\": \"FUJ00058474\",\n      \"entity_or_branch\": \"TPS Reconciliation & Business Incident Management\",\n      \"software_version_and_period\": \"June 2000 incident review\",\n      \"uncertainty_or_conflict\": \"The document number appears as CS/PRO/11 in the document history and CS/PRO/111 in the glossary; the claimed v5.0/Oct-2005 procedure is absent.\",\n      \"verbatim_quote\": \"Please refer to CS/PRO/111 - TPS Reconciliation and Business Incident Management.\"\n    },\n    {\n      \"claim_or_finding\": \"A documented Horizon archiving error affected stock-unit loss/gain values when a stock unit was deleted at a particular time.\",\n      \"doc_id\": \"POL00002213\",\n      \"entity_or_branch\": \"Multiple branches named in the letters; not one of the eight case entities\",\n      \"software_version_and_period\": \"2010-2013; letters dated 5 July 2013\",\n      \"uncertainty_or_conflict\": \"This is a genuine documented software/archiving defect, but the letters concern other branches and do not link it to the eight specific cases.\",\n      \"verbatim_quote\": \"Our investigations have determined that there was an isolated error in the data archiving process in Horizon.\"\n    },\n    {\n      \"claim_or_finding\": \"HNG-X recovery and settlement can be interrupted, but the exception-handling strategy does not prove a specific branch accounting corruption.\",\n      \"doc_id\": \"FUJ00002273\",\n      \"entity_or_branch\": \"HNG-X Branch Exception Handling\",\n      \"software_version_and_period\": \"REQ/CUS/STG/0002 v2.0, 18-Nov-2010\",\n      \"uncertainty_or_conflict\": \"The document states potential impacts and interlocks, not individual branch causation.\",\n      \"verbatim_quote\": \"The HNG-X system does not support offline trading.\"\n    },\n    {\n      \"claim_or_finding\": \"A Health Lottery session recovery failed and required manual deletion; the record notes a POL-provided recovery script failure.\",\n      \"doc_id\": \"POL00002493\",\n      \"entity_or_branch\": \"Lydd / FAD 145925 / PC0241528\",\n      \"software_version_and_period\": \"HNG-X 10.00; Feb-Mar 2015\",\n      \"uncertainty_or_conflict\": \"This concerns another branch and PEAK reference; it does not address Dalmellington 2248433 or PC0246997/PC0247207.\",\n      \"verbatim_quote\": \"we believe the failure lie in POL provided \\\"ADCScript .ADCScript-THL Recoveryl\\\" recovery script.\"\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 215287,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 11194,
+    "output_tokens_details": {
+      "reasoning_tokens": 9921
+    },
+    "total_tokens": 226481
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 240.437
+}
