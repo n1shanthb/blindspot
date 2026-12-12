@@ -106,6 +106,12 @@
 
 <main>
   <div class="stats-bar" id="stats-bar"></div>
+  <div class="disclaimer" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:11.5px">
+    <span><strong style="color:var(--green)">1. Source Verification:</strong> Deterministic SHA-256 + exact character offset</span>
+    <span><strong style="color:var(--accent)">2. Model Interpretation:</strong> Stage A Global Discovery</span>
+    <span><strong style="color:var(--amber)">3. Adversarial Review:</strong> Stage C Challenges &amp; Stage D Rules</span>
+    <span><strong style="color:var(--purple)">4. Independent Corroboration / Human Review:</strong> Held-out adjudication or manual ledger audit required</span>
+  </div>
 
   <!-- TAB 1: CLAIM & CERTIFICATE EXPLORER -->
   <section id="tab-explorer">
@@ -161,11 +167,11 @@
 
   <!-- TAB 4: BENCHMARK COMPARISON -->
   <section id="tab-benchmark" class="hidden">
-    <div class="panel" style="margin-bottom:16px">
+    <div class="panel" style="margin-bottom:16px;overflow-x:auto">
       <h2>v2 Epistemic Rescore (7 Dimensions + Exact Verbatim Span Verification)</h2>
       <div id="bench-v2"></div>
     </div>
-    <div class="panel">
+    <div class="panel" style="overflow-x:auto">
       <h2>v1 Original Benchmark (Frozen Prior to v2 Audit)</h2>
       <div id="bench-v1"></div>
     </div>
@@ -191,7 +197,8 @@
           <textarea id="live-paste" rows="5" placeholder="Optional: paste raw operational record text here if not uploading files..."></textarea>
         </div>
         <div>
-          <button class="btn" onclick="runLive()">Run Live Savant Investigation</button>
+          <button class="btn" id="live-run-btn" onclick="runLive()">Run Live Savant Investigation</button>
+          <button class="btn btn-outline" id="live-cancel-btn" onclick="cancelLive()" style="margin-left:8px;display:none">Cancel</button>
           <span id="live-status" style="margin-left:12px;font-size:12.5px;color:var(--muted)"></span>
         </div>
       </div>
@@ -246,22 +253,32 @@ function selectCase(idx) {
   const gt = c.v2_ground_truth || {};
   const dims = gt.dimensions || {};
   const aud = c.v2_audit || {};
-  const quotes = aud.quotations_audit || c.exact_source_quotations_and_locations || [];
+  const scd = c.stage_cd_review || null;
+  const quotes = (scd && scd.quotations_audit && scd.quotations_audit.length) ? scd.quotations_audit : (aud.quotations_audit || c.exact_source_quotations_and_locations || []);
 
   document.getElementById('cert-detail').innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
       <h2 style="margin:0">${esc(c.case_id)}</h2>
       <div>
-        <span class="badge b-${esc(c.final_epistemic_status)}">Model: ${esc(c.final_epistemic_status)}</span>
+        <span class="badge b-${esc(c.final_epistemic_status)}">Stage A: ${esc(c.final_epistemic_status)}</span>
+        ${scd ? `<span class="badge b-${esc(scd.derived_status)}" style="margin-left:6px">Stage C/D: ${esc(scd.derived_status)}</span>` : ''}
         ${gt.derived_status ? `<span class="badge b-${esc(gt.derived_status)}" style="margin-left:6px">v2 GT: ${esc(gt.derived_status)}</span>` : ''}
       </div>
     </div>
     <p style="font-size:13.5px;margin:0 0 10px"><strong>Claim:</strong> ${esc(c.claim_under_investigation)}</p>
     <p style="font-size:12.5px;color:var(--muted);margin:0 0 12px"><strong>Scope:</strong> ${esc(c.entity_and_software_version_scope)} · <strong>Interval:</strong> ${esc(c.relevant_time_interval)}</p>
 
-    <h3 style="margin-top:12px">v2 Epistemic Dimensions (Ground Truth)</h3>
+    ${scd ? `
+      <div class="quote-card" style="border-color:rgba(251,191,36,.4)">
+        <strong style="color:var(--amber)">Stage C Adversarial Review &amp; Stage D Adjudication</strong>
+        <div style="font-size:12px;margin-top:4px">${esc(scd.revised_or_rejected_notes)}</div>
+        <ul class="ev-list" style="margin-top:6px">${(scd.adversarial_challenges||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+      </div>
+    ` : ''}
+
+    <h3 style="margin-top:12px">7-Dimension Epistemic Certificate (${scd ? 'Stage C/D Adjudicated' : 'v2 Ground Truth'})</h3>
     <div class="dim-grid">
-      ${Object.entries(dims).map(([k, v]) => `
+      ${Object.entries((scd && scd.dimensions) ? scd.dimensions : dims).map(([k, v]) => `
         <div class="dim-box">
           <div class="dim-name">${esc(k.replace(/_/g, ' '))}</div>
           <div style="margin-top:4px"><span class="badge b-${esc(v)}">${esc(v)}</span></div>
@@ -391,12 +408,17 @@ function renderBenchmarks(d) {
   document.getElementById('bench-v1').innerHTML = mkTable(d.v1_benchmark, ['arm','calls','input_tokens','output_tokens','elapsed_s','status_exact_match','positive_finding_recall','false_accusations','quote_verified']);
 }
 
+let LIVE_CTRL = null;
+function cancelLive() {
+  if (LIVE_CTRL) { LIVE_CTRL.abort(); LIVE_CTRL = null; }
+}
 async function runLive() {
   const api_key = document.getElementById('live-key').value.trim();
   const objective = document.getElementById('live-obj').value.trim();
   const files = document.getElementById('live-files').files;
   const paste = document.getElementById('live-paste').value.trim();
   const st = document.getElementById('live-status');
+  const cancelBtn = document.getElementById('live-cancel-btn');
   if (!api_key || !objective) { st.textContent = 'API key and objective required.'; return; }
 
   const docs = [];
@@ -406,15 +428,26 @@ async function runLive() {
   if (paste) docs.push({ id: 'PASTED_RECORD_01', title: 'Pasted Operational Record', text: paste });
   if (!docs.length) { st.textContent = 'Upload at least one file or paste text.'; return; }
 
-  st.textContent = 'Streaming investigation from Savant...';
-  const resp = await fetch('/api/investigate/live', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ api_key, objective, documents: docs })
-  });
-  const out = await resp.json();
-  st.textContent = `Completed (${out.status}) in ${out.elapsed_s}s`;
-  document.getElementById('live-results').innerHTML = `<pre class="doc-viewer">${esc(JSON.stringify(out, null, 2))}</pre>`;
+  LIVE_CTRL = new AbortController();
+  cancelBtn.style.display = 'inline-block';
+  st.textContent = 'Running Stage A-D Savant investigation...';
+  try {
+    const resp = await fetch('/api/investigate/live', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ api_key, objective, documents: docs }),
+      signal: LIVE_CTRL.signal
+    });
+    const out = await resp.json();
+    if (!resp.ok) { st.textContent = `Error: ${out.error || resp.status}`; return; }
+    st.textContent = `Completed (${out.status}) · Stage A: ${out.elapsed_s}s · Stage C/D: ${out.stage_cd_elapsed_s}s`;
+    document.getElementById('live-results').innerHTML = `<pre class="doc-viewer">${esc(JSON.stringify(out, null, 2))}</pre>`;
+  } catch (err) {
+    st.textContent = err.name === 'AbortError' ? 'Cancelled by user.' : `Request failed: ${err.message}`;
+  } finally {
+    cancelBtn.style.display = 'none';
+    LIVE_CTRL = null;
+  }
 }
 
 (async () => {

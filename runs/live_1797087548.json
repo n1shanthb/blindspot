@@ -1,0 +1,29 @@
+{
+  "label": "live_1797087548",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 1083,
+  "max_output_tokens": 48000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.468,
+  "x_request_id": "req_proxy_mxkjiy7v_fh5sp2",
+  "first_event_s": 0.468,
+  "request_id": "resp_01a26ac3d0c5714faafbe19dba99404a",
+  "reasoning_started_s": 0.781,
+  "first_answer_token_s": 14.984,
+  "output": "{\"certificates\":[{\"case_id\":\"LIVE_01\",\"claim_under_investigation\":\"Whether Branch 106129 (PC0153498, 2008) was caused by user error or a documented software defect, and whether independent ledger causation is proven.\",\"entity_and_software_version_scope\":\"Branch 106129; software problem PC0153498; 2008; document POL00001313 dated 18-Feb-2008 (T80).\",\"relevant_time_interval\":\"2008, with the only supplied record dated 18-Feb-2008.\",\"defect_exists\":true,\"potential_branch_impact\":true,\"version_period_applicable\":true,\"individual_causation_proven\":false,\"supporting_evidence\":[\"POL00001313: \\\"Branch 106129 appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position (+186.73), a receipts and payments mismatch and an incorrect discrepancy.\\\"\",\"POL00001313: \\\"Defect cause updated to 14: Development - Code.\\\"\"],\"contradictory_evidence\":[],\"missing_evidence\":[\"No independent ledger extract, reconciliation record, control test, reproduction log, or user-action record is supplied in the corpus.\",\"No document establishes actual causation at Branch 106129 beyond the hedged statement that it \\\"appears to have been affected\\\".\"],\"alternative_explanations\":[\"User error is not supported by the corpus. The only supplied record attributes the matter to a known software problem and records the defect cause as development/code.\",\"The reported trading position, receipts/payments mismatch, and discrepancy could be consequences of the software defect, but the corpus does not independently verify each effect or exclude other causes.\"],\"exact_source_quotations_and_locations\":[],\"final_epistemic_status\":\"UNRESOLVED\"}]}",
+  "usage": {
+    "input_tokens": 342,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1507,
+    "output_tokens_details": {
+      "reasoning_tokens": 1075
+    },
+    "total_tokens": 1849
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 21.156
+}

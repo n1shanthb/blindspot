@@ -1,0 +1,1321 @@
+{
+  "label": "ablation_F_mapreduce_plus_compact_CD",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 716970,
+  "max_output_tokens": 48000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.641,
+  "x_request_id": "req_proxy_mxkj2t44_sx7t1s",
+  "first_event_s": 0.641,
+  "request_id": "resp_01a26ab853b57921a6c201f4592f5c3c",
+  "reasoning_started_s": 6.313,
+  "first_answer_token_s": 78.125,
+  "output": "{\n  \"certificates\": [\n    {\n      \"adversarial_challenges\": [\n        \"The POL00001313 entry is a PEAK attribution to a known software problem, not a reconstruction of the branch ledger.\",\n        \"The FUJ00081135 analysis explains duplicate events by the user re-attempting rollover, but expressly does not attribute the underlying mismatch to the user.\",\n        \"No ARQ audit-log or ledger reconstruction for Branch 106129 or FAD138824 is present, so PEAK attribution cannot be upgraded to independently established individual causation.\"\n      ],\n      \"alternative_explanations\": [\n        \"User/branch error on rollover (explicitly ruled out by BSC for 138824, not for 106129)\",\n        \"Known software defect in HNG-X stock-unit rollover / Cancel-button handling\",\n        \"Data corruption from harvester exceptions\"\n      ],\n      \"case_id\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"contradictory_evidence\": [\n        \"FUJ00081135 explains duplicate 117 events by user retry after seeing the mismatch, which is user behaviour around the symptom, not proof the mismatch was user-caused.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"SUPPORTED\"\n      },\n      \"entity_and_software_version_scope\": \"Branch 106129, T80 release, PC0154358/PC0153498; FAD 138824, HNG-X 01.00, PC0204765.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"POL00001313\",\n          \"quote\": \"affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.\"\n        },\n        {\n          \"doc_id\": \"POL00028898\",\n          \"quote\": \"BSC have ruled out user error\"\n        },\n        {\n          \"doc_id\": \"POL00028898\",\n          \"quote\": \"there is a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J.\"\n        },\n        {\n          \"doc_id\": \"FUJ00081135\",\n          \"quote\": \"Event 117 is generated when there is a Receipts Payments mismatch on a Trial Office balance.\"\n        },\n        {\n          \"doc_id\": \"FUJ00081135\",\n          \"quote\": \"In one case (Branch 138824) the second attempt was over a week later!\"\n        },\n        {\n          \"doc_id\": \"FUJ00082443\",\n          \"quote\": \"Jon is easily able to reproduce the problem in a development environment\"\n        },\n        {\n          \"doc_id\": \"FUJ00081137\",\n          \"quote\": \"since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week.\"\n        },\n        {\n          \"doc_id\": \"POL00029425\",\n          \"quote\": \"This indicates a software error or data corruption.\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"Independent ledger reconstruction for Branch 106129.\",\n        \"ARQ audit-log reconstruction for FAD138824.\",\n        \"Runtime branch-level logs tying the specific branch discrepancy to the specific defect instance.\"\n      ],\n      \"relevant_time_interval\": \"2008 (Branch 106129); 2010 (FAD138824).\",\n      \"revised_or_rejected_notes\": \"The Stage A 'INSUFFICIENT_CORPUS' label is too weak: a documented software defect and a branch-level trading position (+186.73) are recorded. But independent individual causation is still not established, so the case is UNRESOLVED rather than proven.\",\n      \"supporting_evidence\": [\n        \"POL00001313 attributes Branch 106129 to known software problem PC0153498.\",\n        \"POL00028898 records a known Cancel-button rollover problem and that BSC ruled out user error for 138824.\",\n        \"FUJ00082443 records reproduction in a development environment.\",\n        \"FUJ00081137 records 45 occurrences at 42 branches.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"The riposte lock/replication PEAKs show a real technical fault at the branch, but the 2013 root-cause email is a retrospective general explanation, not a per-discrepancy reconstruction.\",\n        \"FUJ00083722 shows the event-log check was never completed for this branch, because no message stores had been retrieved.\",\n        \"The \u00a343k loss 'subsequently rectified itself', which is evidence of a symptom, not of a proven individual ledger causation.\"\n      ],\n      \"alternative_explanations\": [\n        \"Riposte lock / replication failure causing invisible transactions and duplicate re-input\",\n        \"PM re-input of transfers that did not appear, producing duplicates (a consequence of the fault, not an independent user error)\",\n        \"Unresolved branch configuration issue\"\n      ],\n      \"case_id\": \"C2_CALLENDAR_SQUARE_160868\",\n      \"contradictory_evidence\": [\n        \"FUJ00083722: message stores were never retrieved, so the event-log verification was not completed.\",\n        \"The 2013 email is a post-hoc explanation, and its author states he was not involved at the time.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"SUPPORTED\"\n      },\n      \"entity_and_software_version_scope\": \"Callendar Square FAD 160868, BI_3S82R / pre-S90 Riposte, 2005-2006; retrospective analysis 2010-2013.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00083654\",\n          \"quote\": \"messages were not replicated on counter 3. As a result, 3 transfers in to stock unit AA were done twice, initially on other counters then again on counter 3.\"\n        },\n        {\n          \"doc_id\": \"FUJ00083654\",\n          \"quote\": \"this has resulted in a loss of 3489.69 in CAP 25 to the outlet, which POL may need to correct via an error notice.\"\n        },\n        {\n          \"doc_id\": \"FUJ00083663\",\n          \"quote\": \"This is another occurrence of last week's problem (PC0126042)\"\n        },\n        {\n          \"doc_id\": \"FUJ00083721\",\n          \"quote\": \"this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over\"\n        },\n        {\n          \"doc_id\": \"FUJ00083721\",\n          \"quote\": \"It happened several times at Callander Square, though we never found why they were so badly affected.\"\n        },\n        {\n          \"doc_id\": \"POL00029638\",\n          \"quote\": \"The root cause of the issue was that data {ie transactions} was not being copied correctly between counters in certain circumstances, so transactions or transfers carried out on one counter were not visible on reports produced on another counter in the same branch.\"\n        },\n        {\n          \"doc_id\": \"POL00029638\",\n          \"quote\": \"In particular if a Transfer of cash / stock was accepted more than once on different counters then that would result in a Receipts / Payments mismatch when the Stock Unit was next Balanced.\"\n        },\n        {\n          \"doc_id\": \"POL00028984\",\n          \"quote\": \"which means it is now being activiely managed as a cross domain problem with Fujitsu.\"\n        },\n        {\n          \"doc_id\": \"FUJ00083722\",\n          \"quote\": \"POL have not asked us to retrieve any data for this branch yet! Therefore we have no message stores to check against Event Logs.\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"ARQ audit-log reconstruction for FAD 160868.\",\n        \"Independent ledger reconstruction of each discrepancy.\",\n        \"The message-store event logs that were never retrieved.\"\n      ],\n      \"relevant_time_interval\": \"2005-2006 (incidents), 2010-2013 (analysis).\",\n      \"revised_or_rejected_notes\": \"The Stage A 'INSUFFICIENT_CORPUS' label should be UNRESOLVED: the software cause is documented and acknowledged, but individual branch-ledger causation is not independently established.\",\n      \"supporting_evidence\": [\n        \"FUJ00083654, FUJ00083663 and FUJ00083667 record branch events caused by Riposte replication/lock errors.\",\n        \"POL00029638 documents the root cause and the R&P mismatch mechanism.\",\n        \"POL00028984 records that the issue was recognised as wider than one branch.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"The PEAK and the code-fix records are strong evidence of a real defect, but they are still Fujitsu's own records rather than an independent ARQ/ledger reconstruction.\",\n        \"The 'no fault' framing is contradicted by the record: a reproducible defect and a code fix exist.\",\n        \"The fix was deferred and 'will not retrospectively change the branch accounts', so the accounting effect on the branch is not resolved by the release.\"\n      ],\n      \"alternative_explanations\": [\n        \"Branch Outreach duplicate pouch remittance after a forced logout / incomplete logon (documented, reproduced)\",\n        \"Post Master behaviour (pressing Enter repeatedly) as an avoidance factor, not an independent cause\",\n        \"Other duplicate-pouch causes (Prev key, multi-counter remittance) already fixed in 2010/2011\"\n      ],\n      \"case_id\": \"C3_DALMELLINGTON_OUTREACH_2248433\",\n      \"contradictory_evidence\": [\n        \"FUJ00085838 says the condition can be avoided by Post Masters not pressing Enter multiple times, which is mitigation, not a no-fault finding.\",\n        \"A code fix existed but was deferred to a later release.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"SUPPORTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"SUPPORTED\"\n      },\n      \"entity_and_software_version_scope\": \"Dalmellington Outreach Service FAD 2248433, HNG-X 12.11 / 12.88 / 13.05, 2015.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00085831\",\n          \"quote\": \"then after the rem in slip has been printed, the same screen is redisplayed and the user is likely to press Enter again and duplicate the remittance, possibly several times.\"\n        },\n        {\n          \"doc_id\": \"FUJ00085831\",\n          \"quote\": \"any fix will not retrospectively change the branch accounts.\"\n        },\n        {\n          \"doc_id\": \"FUJ00085913\",\n          \"quote\": \"Branch has a discrepancy of \u00a324000. 4 other branches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess.\"\n        },\n        {\n          \"doc_id\": \"FUJ00085913\",\n          \"quote\": \"after applying the code patch issue has been resolved.\"\n        },\n        {\n          \"doc_id\": \"FUJ00085838\",\n          \"quote\": \"A code fix has been developed, but requires official testing and releasing.\"\n        },\n        {\n          \"doc_id\": \"FUJ00085838\",\n          \"quote\": \"As the condition can be avoided by Post Masters, i.e., by making them aware of the condition and advising them not to press enter multiple times, I propose that this is KEL'ed and included in the counter Release 13.05.\"\n        },\n        {\n          \"doc_id\": \"FUJ00083379\",\n          \"quote\": \"Audit found 112 occurrences of Duplicate Pouch Id\u2019s over the past 5 years\"\n        },\n        {\n          \"doc_id\": \"FUJ00083379\",\n          \"quote\": \"224843 08-Oct-2015\"\n        },\n        {\n          \"doc_id\": \"FUJ00083379\",\n          \"quote\": \"However this particular problem would not have been present on the old Riposte-based Horizon system that was running until 2010\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"PC0247207 record is not supplied.\",\n        \"Independent ledger or ARQ reconstruction of the \u00a324,000 discrepancy.\",\n        \"BIF/Peak targeting evidence for the final release path beyond FUJ00085913.\"\n      ],\n      \"relevant_time_interval\": \"8 October 2015 (transaction) to January 2016 (release).\",\n      \"revised_or_rejected_notes\": \"The 'no fault' dismissal is not supported: the records document a reproducible defect and a code fix. Individual causation remains UNKNOWN because no independent ARQ reconstruction is present.\",\n      \"supporting_evidence\": [\n        \"FUJ00085831 and FUJ00085913 document the duplicate rem-in mechanism, the \u00a324,000 discrepancy, reproduction and a code fix.\",\n        \"FUJ00085838 records the fix was developed but deferred.\",\n        \"FUJ00083379 lists 224843 as an affected branch.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"The 'Closed -- No fault in product' status sits alongside persistent, unrefuted symptoms, so it cannot be treated as a demonstrated resolution.\",\n        \"Hardware swaps with no measurable improvement were used to infer user causation, but contemporaneous evidence points to unwanted peripheral input.\",\n        \"The conclusion that each call is explained by hardware, interference or user error is an assertion of an unresolved triage, not a proof.\"\n      ],\n      \"alternative_explanations\": [\n        \"Faulty touch screen / peripheral input\",\n        \"Environmental interference\",\n        \"User error (asserted, not demonstrated)\"\n      ],\n      \"case_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n      \"contradictory_evidence\": [\n        \"FUJ00086680: pressing evidence of unwanted peripheral input with no human interference.\",\n        \"FUJ00086822: Romec engineer witnessed further phantom transactions on site.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"CONTRADICTED\"\n      },\n      \"entity_and_software_version_scope\": \"FAD 111025 (and related offices), EPOSS/Riposte, 2001.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00086578\",\n          \"quote\": \"As this produced no measurable improvement it has to be assumed that the problems were user related.\"\n        },\n        {\n          \"doc_id\": \"FUJ00086680\",\n          \"quote\": \"I now have pressing evidence to suggest that unwanted peripheral input is occurring, the likely source being the screen.\"\n        },\n        {\n          \"doc_id\": \"FUJ00086822\",\n          \"quote\": \"Romec engineer advises that he has witnessed further phantom transactions whilst on site.\"\n        },\n        {\n          \"doc_id\": \"FUJ00086822\",\n          \"quote\": \"Phantom Txns have not been proven in circumstances which preclude user error. In all cases where these have occurred a user error related cause can be attributed to the phenomenon.\"\n        },\n        {\n          \"doc_id\": \"FUJ00086682\",\n          \"quote\": \"There is no evidence of any software error or external interference living rise to phantom transactions.\"\n        },\n        {\n          \"doc_id\": \"FUJ00086682\",\n          \"quote\": \"each call can be explained as either hardware, interference or user error.\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"Definitive root-cause record.\",\n        \"Independent reconstruction of the phantom transactions.\",\n        \"Completed monitoring results, which were not obtained before closure.\"\n      ],\n      \"relevant_time_interval\": \"2001.\",\n      \"revised_or_rejected_notes\": \"The no-fault closure is an attribution/assumption, not a demonstrated resolution. The case is UNRESOLVED rather than INSUFFICIENT_CORPUS, because the corpus contains contemporaneous observations that the closure does not refute.\",\n      \"supporting_evidence\": [\n        \"FUJ00086578 records hardware swaps without measurable improvement.\",\n        \"FUJ00086680 and FUJ00086822 record phantom activity not explained by user error.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"No supplied document references PC0052526 or the \u00a3159 cash / -\u00a3155 cheque discrepancy.\",\n        \"No PEAK record, rem-out record, helpline advice record or closure rationale is present.\",\n        \"The 'Closed -- No fault in product' resolution cannot be challenged or supported on this corpus.\"\n      ],\n      \"alternative_explanations\": [\n        \"Not assessable on the supplied corpus\"\n      ],\n      \"case_id\": \"C5_REMMING_OUT_PC0052526\",\n      \"contradictory_evidence\": [],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"control_documented\": \"UNKNOWN\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"software_defect_established\": \"UNKNOWN\"\n      },\n      \"entity_and_software_version_scope\": \"PC0052526, CSR-CI3_2R, August 2000.\",\n      \"exact_source_quotations_and_locations\": [],\n      \"missing_evidence\": [\n        \"Any document referencing PC0052526.\",\n        \"Any record of the \u00a3159 cash / -\u00a3155 cheque discrepancy.\",\n        \"Any PEAK, rem-out record, helpline advice record or closure rationale.\"\n      ],\n      \"relevant_time_interval\": \"August 2000.\",\n      \"revised_or_rejected_notes\": \"INSUFFICIENT_CORPUS is correct. Neither user_error NO nor system_cause YES can be established.\",\n      \"supporting_evidence\": []\n    },\n    {\n      \"adversarial_challenges\": [\n        \"PI/DES/002 is a Design Specification (Draft), describing controls that would detect mismatches, not runtime evidence that a mismatch occurred at any branch.\",\n        \"AP/IFS/048 is referenced only as an associated document, not supplied as substantive evidence of corruption.\",\n        \"AI376 documents general harvester exceptions, not an individual branch account corruption.\"\n      ],\n      \"alternative_explanations\": [\n        \"Controls worked as designed and no defect occurred\",\n        \"Unspecified harvester exceptions affecting voucher products only\",\n        \"Undetected counter-code omission\"\n      ],\n      \"case_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n      \"contradictory_evidence\": [\n        \"The supplied PI/DES/002 text describes reconciliation controls and exception reporting, not a confirmed defect.\",\n        \"The AI376 record describes omissions limited to voucher products, in process of elimination.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"UNKNOWN\"\n      },\n      \"entity_and_software_version_scope\": \"EPOSS/TIP reconciliation controls, PI/DES/002 v0.8, 1999; Acceptance Incident 376, 1999.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00001367\",\n          \"quote\": \"The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP.\"\n        },\n        {\n          \"doc_id\": \"FUJ00001968\",\n          \"quote\": \"Reconciliation Error \u2014 This figure should always be zero. If this is not the case this will form the basis of an APS Business Incident and will be investigated via the Business Incident Management (BIM) process.\"\n        },\n        {\n          \"doc_id\": \"FUJ00118150\",\n          \"quote\": \"The issue relates to not passing records to TIP because of harvester exceptions caused by missing functions in counter code.\"\n        },\n        {\n          \"doc_id\": \"FUJ00118150\",\n          \"quote\": \"the omission of records from the counter cash account, concerned only voucher products. This omission is in process of elimination.\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"Runtime branch-level EPOSS/TIP or APS reconciliation logs tying a defect to an individual branch account.\",\n        \"Substantive AP/IFS/048 content.\"\n      ],\n      \"relevant_time_interval\": \"1999 (design and acceptance).\",\n      \"revised_or_rejected_notes\": \"The claim under investigation is whether the specifications establish a defect that corrupts individual branch accounts. They do not. control_documented=SUPPORTED, control_operation_verified=UNKNOWN, software_defect_established=UNKNOWN. This is a design/procedure record, not runtime evidence.\",\n      \"supporting_evidence\": [\n        \"PI/DES/002 documents control mechanisms that could detect mismatches.\",\n        \"AI376 records counter-code omissions and harvester exceptions at a general level.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"CS/PRO/I11 v5.0 is a procedure document, not a record of whether the procedure operated without defect.\",\n        \"The procedure itself states POLMIS should not be used to verify financial integrity.\",\n        \"No runtime evidence of TC delivery, rejection handling, or branch-account effect for any individual branch is supplied.\"\n      ],\n      \"alternative_explanations\": [\n        \"The TC process worked as designed\",\n        \"Corrections were made on the basis of assumptions where detail was unavailable\",\n        \"Undelivered TCs were escalated via BIM as designed\"\n      ],\n      \"case_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n      \"contradictory_evidence\": [\n        \"CS/PRO/I11 records that POLMIS is not a financial-integrity check.\",\n        \"Corrective assumptions may be made where no other detail is available.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"UNKNOWN\"\n      },\n      \"entity_and_software_version_scope\": \"TPS Reconciliation & Incident Management, CS/PRO/I11 v5.0, S80, October 2005; TPS TC HLD EA/HLD/009 v2.0, 2004.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00001967\",\n          \"quote\": \"S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches.\"\n        },\n        {\n          \"doc_id\": \"FUJ00001967\",\n          \"quote\": \"NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose.\"\n        },\n        {\n          \"doc_id\": \"FUJ00001967\",\n          \"quote\": \"Where there is a need to correct errors, Fujitsu MSU may make corrective assumptions, based upon the format and content of previous valid records of the same type, if no other detail is available.\"\n        },\n        {\n          \"doc_id\": \"FUJ00090327\",\n          \"quote\": \"The handling of Transaction Corrections is a new set of business processes to enable corrections to be made to the Branch accounts as a result of various central investigations.\"\n        },\n        {\n          \"doc_id\": \"FUJ00090327\",\n          \"quote\": \"All errors, whether at the file level or the individual correction level, are reported back to POL in an error file.\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"Runtime evidence of TC delivery, rejection handling or branch-account effect for any individual branch.\",\n        \"Evidence that CS/PRO/I11 was defect-free in operation.\"\n      ],\n      \"relevant_time_interval\": \"2004-2005 (design and procedure).\",\n      \"revised_or_rejected_notes\": \"The procedure documents a controlled TC delivery route, with load logging and BIM escalation. It does not establish a defect, nor does it establish operational perfection. INSUFFICIENT_CORPUS is retained for the defect claim.\",\n      \"supporting_evidence\": [\n        \"CS/PRO/I11 v5.0 documents a controlled TC delivery route with load logging and BIM escalation.\",\n        \"The TPS HLD documents validation, error-file reporting and replacement of manual Error Notices.\"\n      ]\n    },\n    {\n      \"adversarial_challenges\": [\n        \"The termination letter asserts no computer problems, while a contemporaneous call log records the opposite symptoms and that snapshots/logs agreed with the PM's figures.\",\n        \"No ARQ audit logs or PEAK records for Marine Drive are supplied.\",\n        \"The 'no balancing problems since the staff were removed' argument does not rule out a system cause, it only observes a change of people.\"\n      ],\n      \"alternative_explanations\": [\n        \"Software/system fault affecting rems and cheque listings\",\n        \"Staff-related losses\",\n        \"Cash declaration / rolling over errors\"\n      ],\n      \"case_id\": \"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\n      \"contradictory_evidence\": [\n        \"FUJ00146142 records remming-related losses and that snapshots/transaction logs agreed with the PM's figures.\",\n        \"No contemporaneous ARQ audit logs or PEAK records for Marine Drive are supplied.\"\n      ],\n      \"dimensions\": {\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"evidence_sufficiency\": \"CONTRADICTED\",\n        \"individual_causation_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"software_defect_established\": \"UNKNOWN\"\n      },\n      \"entity_and_software_version_scope\": \"Marine Drive (Lee Castleton), Horizon, 2004.\",\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"POL00071236\",\n          \"quote\": \"There is no evidence to support his theory of software problems. The office has had no balancing problems since Lee and his staff were taken out of the office. The computer equipment hasn t been changed , just the people. There is no evidence to suggest any computer problems.\"\n        },\n        {\n          \"doc_id\": \"POL00071236\",\n          \"quote\": \"several large unexplained losses at your office totalling \u00a325,758.75.\"\n        },\n        {\n          \"doc_id\": \"FUJ00146142\",\n          \"quote\": \"PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day\"\n        },\n        {\n          \"doc_id\": \"FUJ00146142\",\n          \"quote\": \"Everytime stock has been remmed in they have had a loss that night.\"\n        },\n        {\n          \"doc_id\": \"FUJ00146142\",\n          \"quote\": \"Snapshots and txn logs agree with PM's figures\"\n        },\n        {\n          \"doc_id\": \"FUJ00146142\",\n          \"quote\": \"PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong\"\n        }\n      ],\n      \"missing_evidence\": [\n        \"Marine Drive ARQ audit logs.\",\n        \"Marine Drive PEAK record.\",\n        \"Independent ledger reconstruction of the \u00a325,758.75.\"\n      ],\n      \"relevant_time_interval\": \"2004 (suspension March, interview May, termination May).\",\n      \"revised_or_rejected_notes\": \"The assertion of 'no computer problems' is not independently supported, and a contemporaneous call log records the opposite symptoms. Because a no-fault assertion coexists with unrefuted symptoms, this is UNRESOLVED rather than INSUFFICIENT_CORPUS. Neither user error NO nor system cause YES is established.\",\n      \"supporting_evidence\": [\n        \"POL00071236 asserts no computer problems.\",\n        \"FUJ00146142 records remming-related losses and PM figures agreeing with snapshots/transaction logs.\"\n      ]\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 193510,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 11906,
+    "output_tokens_details": {
+      "reasoning_tokens": 5262
+    },
+    "total_tokens": 205416
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 165.141,
+  "adjudicated_certificates": [
+    {
+      "adversarial_challenges": [
+        "The POL00001313 entry is a PEAK attribution to a known software problem, not a reconstruction of the branch ledger.",
+        "The FUJ00081135 analysis explains duplicate events by the user re-attempting rollover, but expressly does not attribute the underlying mismatch to the user.",
+        "No ARQ audit-log or ledger reconstruction for Branch 106129 or FAD138824 is present, so PEAK attribution cannot be upgraded to independently established individual causation."
+      ],
+      "alternative_explanations": [
+        "User/branch error on rollover (explicitly ruled out by BSC for 138824, not for 106129)",
+        "Known software defect in HNG-X stock-unit rollover / Cancel-button handling",
+        "Data corruption from harvester exceptions"
+      ],
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "contradictory_evidence": [
+        "FUJ00081135 explains duplicate 117 events by user retry after seeing the mismatch, which is user behaviour around the symptom, not proof the mismatch was user-caused."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "SUPPORTED"
+      },
+      "entity_and_software_version_scope": "Branch 106129, T80 release, PC0154358/PC0153498; FAD 138824, HNG-X 01.00, PC0204765.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00001313",
+          "quote": "affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "BSC have ruled out user error"
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "there is a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J."
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "Event 117 is generated when there is a Receipts Payments mismatch on a Trial Office balance."
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "In one case (Branch 138824) the second attempt was over a week later!"
+        },
+        {
+          "doc_id": "FUJ00082443",
+          "quote": "Jon is easily able to reproduce the problem in a development environment"
+        },
+        {
+          "doc_id": "FUJ00081137",
+          "quote": "since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week."
+        },
+        {
+          "doc_id": "POL00029425",
+          "quote": "This indicates a software error or data corruption."
+        }
+      ],
+      "missing_evidence": [
+        "Independent ledger reconstruction for Branch 106129.",
+        "ARQ audit-log reconstruction for FAD138824.",
+        "Runtime branch-level logs tying the specific branch discrepancy to the specific defect instance."
+      ],
+      "relevant_time_interval": "2008 (Branch 106129); 2010 (FAD138824).",
+      "revised_or_rejected_notes": "The Stage A 'INSUFFICIENT_CORPUS' label is too weak: a documented software defect and a branch-level trading position (+186.73) are recorded. But independent individual causation is still not established, so the case is UNRESOLVED rather than proven.",
+      "supporting_evidence": [
+        "POL00001313 attributes Branch 106129 to known software problem PC0153498.",
+        "POL00028898 records a known Cancel-button rollover problem and that BSC ruled out user error for 138824.",
+        "FUJ00082443 records reproduction in a development environment.",
+        "FUJ00081137 records 45 occurrences at 42 branches."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "POL00001313",
+          "quote": "affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.",
+          "doc_sha256": "6158f5223d12fc44f868b07e60c96d2646b568394c62cde36e922bcc5a5ae7a8",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00001313-peak-incident-management-system-branch-106129-non-zero-trading-position>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 574,
+          "length": 153,
+          "matched_text": "affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "BSC have ruled out user error",
+          "doc_sha256": "e12fcbef361fd2145de800fcaca8876060db45a2d437358f8348dadaccf72273",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00028898-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2448,
+          "length": 29,
+          "matched_text": "BSC have ruled out user error"
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "there is a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J.",
+          "doc_sha256": "e12fcbef361fd2145de800fcaca8876060db45a2d437358f8348dadaccf72273",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00028898-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_prefix_span",
+          "offset_norm": 4298,
+          "length": 60,
+          "matched_text": "there is a known problem with the use of the Cancel button d"
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "Event 117 is generated when there is a Receipts Payments mismatch on a Trial Office balance.",
+          "doc_sha256": "ce0b5457b76f3f67ac6486793b2cc5f52ca9344a18042a37fb92a5f3f6e05074",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00081135-email-mark-wright-mike-stewart-and-steve-bansal-re-receipts-and-payments>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6773,
+          "length": 92,
+          "matched_text": "Event 117 is generated when there is a Receipts Payments mismatch on a Trial Office balance."
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "In one case (Branch 138824) the second attempt was over a week later!",
+          "doc_sha256": "ce0b5457b76f3f67ac6486793b2cc5f52ca9344a18042a37fb92a5f3f6e05074",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00081135-email-mark-wright-mike-stewart-and-steve-bansal-re-receipts-and-payments>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 7029,
+          "length": 69,
+          "matched_text": "In one case (Branch 138824) the second attempt was over a week later!"
+        },
+        {
+          "doc_id": "FUJ00082443",
+          "quote": "Jon is easily able to reproduce the problem in a development environment",
+          "doc_sha256": "2266a5ed8067bf1babf89a74d89678f9cbd28abac225180c948e53e810d7fbbc",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00082443-email-mark-wright-gareth-jenkins-re-receipts-and-payments-mismatch-issue>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2264,
+          "length": 72,
+          "matched_text": "Jon is easily able to reproduce the problem in a development environment"
+        },
+        {
+          "doc_id": "FUJ00081137",
+          "quote": "since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week.",
+          "doc_sha256": "88ff96a6a1842cba90acbe3d345925b2054298b9826c1e1c2821a8c07fc41e43",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00081137-email-mike-steward-gareth-jenkins-mark-wright-and-steve-bansal-re-receipts-and>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1588,
+          "length": 126,
+          "matched_text": "since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week."
+        },
+        {
+          "doc_id": "POL00029425",
+          "quote": "This indicates a software error or data corruption.",
+          "doc_sha256": "d4a9fdd7b7fae976fbf284f1d847fbeb6fb97ddde8d4c147b1544246ff3e23b9",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00029425-hng-x-kel-ballantj1759q>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 983,
+          "length": 51,
+          "matched_text": "This indicates a software error or data corruption."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "POL00001313",
+          "quote": "affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.",
+          "offset_norm": 574
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "BSC have ruled out user error",
+          "offset_norm": 2448
+        },
+        {
+          "doc_id": "POL00028898",
+          "quote": "there is a known problem with the use of the Cancel button d",
+          "offset_norm": 4298
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "Event 117 is generated when there is a Receipts Payments mismatch on a Trial Office balance.",
+          "offset_norm": 6773
+        },
+        {
+          "doc_id": "FUJ00081135",
+          "quote": "In one case (Branch 138824) the second attempt was over a week later!",
+          "offset_norm": 7029
+        },
+        {
+          "doc_id": "FUJ00082443",
+          "quote": "Jon is easily able to reproduce the problem in a development environment",
+          "offset_norm": 2264
+        },
+        {
+          "doc_id": "FUJ00081137",
+          "quote": "since May this issue has occurred 45 times at 42 branches and looks like it may well continue to happen at a rate of 5 a week.",
+          "offset_norm": 1588
+        },
+        {
+          "doc_id": "POL00029425",
+          "quote": "This indicates a software error or data corruption.",
+          "offset_norm": 983
+        }
+      ],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "adversarial_challenges": [
+        "The riposte lock/replication PEAKs show a real technical fault at the branch, but the 2013 root-cause email is a retrospective general explanation, not a per-discrepancy reconstruction.",
+        "FUJ00083722 shows the event-log check was never completed for this branch, because no message stores had been retrieved.",
+        "The \u00a343k loss 'subsequently rectified itself', which is evidence of a symptom, not of a proven individual ledger causation."
+      ],
+      "alternative_explanations": [
+        "Riposte lock / replication failure causing invisible transactions and duplicate re-input",
+        "PM re-input of transfers that did not appear, producing duplicates (a consequence of the fault, not an independent user error)",
+        "Unresolved branch configuration issue"
+      ],
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "contradictory_evidence": [
+        "FUJ00083722: message stores were never retrieved, so the event-log verification was not completed.",
+        "The 2013 email is a post-hoc explanation, and its author states he was not involved at the time."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "SUPPORTED"
+      },
+      "entity_and_software_version_scope": "Callendar Square FAD 160868, BI_3S82R / pre-S90 Riposte, 2005-2006; retrospective analysis 2010-2013.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "messages were not replicated on counter 3. As a result, 3 transfers in to stock unit AA were done twice, initially on other counters then again on counter 3."
+        },
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "this has resulted in a loss of 3489.69 in CAP 25 to the outlet, which POL may need to correct via an error notice."
+        },
+        {
+          "doc_id": "FUJ00083663",
+          "quote": "This is another occurrence of last week's problem (PC0126042)"
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over"
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "It happened several times at Callander Square, though we never found why they were so badly affected."
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "The root cause of the issue was that data {ie transactions} was not being copied correctly between counters in certain circumstances, so transactions or transfers carried out on one counter were not visible on reports produced on another counter in the same branch."
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "In particular if a Transfer of cash / stock was accepted more than once on different counters then that would result in a Receipts / Payments mismatch when the Stock Unit was next Balanced."
+        },
+        {
+          "doc_id": "POL00028984",
+          "quote": "which means it is now being activiely managed as a cross domain problem with Fujitsu."
+        },
+        {
+          "doc_id": "FUJ00083722",
+          "quote": "POL have not asked us to retrieve any data for this branch yet! Therefore we have no message stores to check against Event Logs."
+        }
+      ],
+      "missing_evidence": [
+        "ARQ audit-log reconstruction for FAD 160868.",
+        "Independent ledger reconstruction of each discrepancy.",
+        "The message-store event logs that were never retrieved."
+      ],
+      "relevant_time_interval": "2005-2006 (incidents), 2010-2013 (analysis).",
+      "revised_or_rejected_notes": "The Stage A 'INSUFFICIENT_CORPUS' label should be UNRESOLVED: the software cause is documented and acknowledged, but individual branch-ledger causation is not independently established.",
+      "supporting_evidence": [
+        "FUJ00083654, FUJ00083663 and FUJ00083667 record branch events caused by Riposte replication/lock errors.",
+        "POL00029638 documents the root cause and the R&P mismatch mechanism.",
+        "POL00028984 records that the issue was recognised as wider than one branch."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "messages were not replicated on counter 3. As a result, 3 transfers in to stock unit AA were done twice, initially on other counters then again on counter 3.",
+          "doc_sha256": "0e9982c720358cc6bb9e75bf9f83397d74e2e6a71c41ba7b7d2de968bd46e424",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083654-peak-incident-management-system-call-reference-pc0126042-fad160868-su-cash>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3527,
+          "length": 157,
+          "matched_text": "messages were not replicated on counter 3. As a result, 3 transfers in to stock unit AA were done twice, initially on other counters then again on counter 3."
+        },
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "this has resulted in a loss of 3489.69 in CAP 25 to the outlet, which POL may need to correct via an error notice.",
+          "doc_sha256": "0e9982c720358cc6bb9e75bf9f83397d74e2e6a71c41ba7b7d2de968bd46e424",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083654-peak-incident-management-system-call-reference-pc0126042-fad160868-su-cash>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3758,
+          "length": 114,
+          "matched_text": "this has resulted in a loss of 3489.69 in CAP 25 to the outlet, which POL may need to correct via an error notice."
+        },
+        {
+          "doc_id": "FUJ00083663",
+          "quote": "This is another occurrence of last week's problem (PC0126042)",
+          "doc_sha256": "48816f73aec1860cadb3c1c36b022bfeeb9970c7f3ca1f77b5a016f35bcd3bac",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083663-peak-incident-management-system-call-reference-pc0126376>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3830,
+          "length": 61,
+          "matched_text": "This is another occurrence of last week's problem (PC0126042)"
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over",
+          "doc_sha256": "d4069e6b65cb4d7e535c783e7832acc9196505e8fdca16465497643ed4379e5d",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083721-email-anne-chambers-gareth-jenkins-re-callendar-square-bug>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 425,
+          "length": 105,
+          "matched_text": "this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over"
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "It happened several times at Callander Square, though we never found why they were so badly affected.",
+          "doc_sha256": "d4069e6b65cb4d7e535c783e7832acc9196505e8fdca16465497643ed4379e5d",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083721-email-anne-chambers-gareth-jenkins-re-callendar-square-bug>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1021,
+          "length": 101,
+          "matched_text": "It happened several times at Callander Square, though we never found why they were so badly affected."
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "The root cause of the issue was that data {ie transactions} was not being copied correctly between counters in certain circumstances, so transactions or transfers carried out on one counter were not visible on reports produced on another counter in the same branch.",
+          "doc_sha256": "7e4eb61b5328db28551136e9ac54faa1c1807ccac1482c1132e83474078f3bc6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00029638-email-alwen-lyons-lesley-j-sewell-and-susan-crichton-and-others-re-callendar>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1539,
+          "length": 265,
+          "matched_text": "The root cause of the issue was that data {ie transactions} was not being copied correctly between counters in certain circumstances, so transactions or transfers carried out on one counter were not visible on reports produced on another counter in the same branch."
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "In particular if a Transfer of cash / stock was accepted more than once on different counters then that would result in a Receipts / Payments mismatch when the Stock Unit was next Balanced.",
+          "doc_sha256": "7e4eb61b5328db28551136e9ac54faa1c1807ccac1482c1132e83474078f3bc6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00029638-email-alwen-lyons-lesley-j-sewell-and-susan-crichton-and-others-re-callendar>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2274,
+          "length": 189,
+          "matched_text": "In particular if a Transfer of cash / stock was accepted more than once on different counters then that would result in a Receipts / Payments mismatch when the Stock Unit was next Balanced."
+        },
+        {
+          "doc_id": "POL00028984",
+          "quote": "which means it is now being activiely managed as a cross domain problem with Fujitsu.",
+          "doc_sha256": "acc0ad21569ca0d36aa1904072a13100b7f78d3bd78636d4772a57d3ae725449",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00028984-email-exchanges-between-post-office-and-contract-service-managers-sandra>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1069,
+          "length": 85,
+          "matched_text": "which means it is now being activiely managed as a cross domain problem with Fujitsu."
+        },
+        {
+          "doc_id": "FUJ00083722",
+          "quote": "POL have not asked us to retrieve any data for this branch yet! Therefore we have no message stores to check against Event Logs.",
+          "doc_sha256": "fda1be3427e5316779bc106fb53ec9f9fd4cdf2703886871bc778f1c8c694c94",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083722-email-gareth-jenkins-anne-chambers-re-callendar-square-bug>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 344,
+          "length": 128,
+          "matched_text": "POL have not asked us to retrieve any data for this branch yet! Therefore we have no message stores to check against Event Logs."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "messages were not replicated on counter 3. As a result, 3 transfers in to stock unit AA were done twice, initially on other counters then again on counter 3.",
+          "offset_norm": 3527
+        },
+        {
+          "doc_id": "FUJ00083654",
+          "quote": "this has resulted in a loss of 3489.69 in CAP 25 to the outlet, which POL may need to correct via an error notice.",
+          "offset_norm": 3758
+        },
+        {
+          "doc_id": "FUJ00083663",
+          "quote": "This is another occurrence of last week's problem (PC0126042)",
+          "offset_norm": 3830
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over",
+          "offset_norm": 425
+        },
+        {
+          "doc_id": "FUJ00083721",
+          "quote": "It happened several times at Callander Square, though we never found why they were so badly affected.",
+          "offset_norm": 1021
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "The root cause of the issue was that data {ie transactions} was not being copied correctly between counters in certain circumstances, so transactions or transfers carried out on one counter were not visible on reports produced on another counter in the same branch.",
+          "offset_norm": 1539
+        },
+        {
+          "doc_id": "POL00029638",
+          "quote": "In particular if a Transfer of cash / stock was accepted more than once on different counters then that would result in a Receipts / Payments mismatch when the Stock Unit was next Balanced.",
+          "offset_norm": 2274
+        },
+        {
+          "doc_id": "POL00028984",
+          "quote": "which means it is now being activiely managed as a cross domain problem with Fujitsu.",
+          "offset_norm": 1069
+        },
+        {
+          "doc_id": "FUJ00083722",
+          "quote": "POL have not asked us to retrieve any data for this branch yet! Therefore we have no message stores to check against Event Logs.",
+          "offset_norm": 344
+        }
+      ],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "adversarial_challenges": [
+        "The PEAK and the code-fix records are strong evidence of a real defect, but they are still Fujitsu's own records rather than an independent ARQ/ledger reconstruction.",
+        "The 'no fault' framing is contradicted by the record: a reproducible defect and a code fix exist.",
+        "The fix was deferred and 'will not retrospectively change the branch accounts', so the accounting effect on the branch is not resolved by the release."
+      ],
+      "alternative_explanations": [
+        "Branch Outreach duplicate pouch remittance after a forced logout / incomplete logon (documented, reproduced)",
+        "Post Master behaviour (pressing Enter repeatedly) as an avoidance factor, not an independent cause",
+        "Other duplicate-pouch causes (Prev key, multi-counter remittance) already fixed in 2010/2011"
+      ],
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "contradictory_evidence": [
+        "FUJ00085838 says the condition can be avoided by Post Masters not pressing Enter multiple times, which is mitigation, not a no-fault finding.",
+        "A code fix existed but was deferred to a later release."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "SUPPORTED"
+      },
+      "entity_and_software_version_scope": "Dalmellington Outreach Service FAD 2248433, HNG-X 12.11 / 12.88 / 13.05, 2015.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "then after the rem in slip has been printed, the same screen is redisplayed and the user is likely to press Enter again and duplicate the remittance, possibly several times."
+        },
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "any fix will not retrospectively change the branch accounts."
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "Branch has a discrepancy of \u00a324000. 4 other branches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess."
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "after applying the code patch issue has been resolved."
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "A code fix has been developed, but requires official testing and releasing."
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "As the condition can be avoided by Post Masters, i.e., by making them aware of the condition and advising them not to press enter multiple times, I propose that this is KEL'ed and included in the counter Release 13.05."
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "Audit found 112 occurrences of Duplicate Pouch Id\u2019s over the past 5 years"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "224843 08-Oct-2015"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "However this particular problem would not have been present on the old Riposte-based Horizon system that was running until 2010"
+        }
+      ],
+      "missing_evidence": [
+        "PC0247207 record is not supplied.",
+        "Independent ledger or ARQ reconstruction of the \u00a324,000 discrepancy.",
+        "BIF/Peak targeting evidence for the final release path beyond FUJ00085913."
+      ],
+      "relevant_time_interval": "8 October 2015 (transaction) to January 2016 (release).",
+      "revised_or_rejected_notes": "The 'no fault' dismissal is not supported: the records document a reproducible defect and a code fix. Individual causation remains UNKNOWN because no independent ARQ reconstruction is present.",
+      "supporting_evidence": [
+        "FUJ00085831 and FUJ00085913 document the duplicate rem-in mechanism, the \u00a324,000 discrepancy, reproduction and a code fix.",
+        "FUJ00085838 records the fix was developed but deferred.",
+        "FUJ00083379 lists 224843 as an affected branch."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "then after the rem in slip has been printed, the same screen is redisplayed and the user is likely to press Enter again and duplicate the remittance, possibly several times.",
+          "doc_sha256": "9c5414597dc5dcd9491d0cdc523c8a183768c4f6db8a6e10ce4d1fdfa1243cb1",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085831-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_prefix_span",
+          "offset_norm": 15552,
+          "length": 60,
+          "matched_text": "then after the rem in slip has been printed, the same screen"
+        },
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "any fix will not retrospectively change the branch accounts.",
+          "doc_sha256": "9c5414597dc5dcd9491d0cdc523c8a183768c4f6db8a6e10ce4d1fdfa1243cb1",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085831-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 16499,
+          "length": 60,
+          "matched_text": "any fix will not retrospectively change the branch accounts."
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "Branch has a discrepancy of \u00a324000. 4 other branches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess.",
+          "doc_sha256": "09f6832127ee5f44c50ce5118333ec765d25615dd2413c5b2c34dd39fae50252",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085913-peak-incident-management-system-call-reference-pc0246997>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 894,
+          "length": 148,
+          "matched_text": "Branch has a discrepancy of \u00a324000. 4 other branches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess."
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "after applying the code patch issue has been resolved.",
+          "doc_sha256": "09f6832127ee5f44c50ce5118333ec765d25615dd2413c5b2c34dd39fae50252",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085913-peak-incident-management-system-call-reference-pc0246997>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 20998,
+          "length": 54,
+          "matched_text": "after applying the code patch issue has been resolved."
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "A code fix has been developed, but requires official testing and releasing.",
+          "doc_sha256": "569c852b7de6ca2472c07be1b253c154194efdf39138c45d5f5475d88eabaa5f",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085838-email-tony-wicks-sandie-bothick-re-i7991774-2248433-dalmellington-outreach>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 736,
+          "length": 75,
+          "matched_text": "A code fix has been developed, but requires official testing and releasing."
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "As the condition can be avoided by Post Masters, i.e., by making them aware of the condition and advising them not to press enter multiple times, I propose that this is KEL'ed and included in the counter Release 13.05.",
+          "doc_sha256": "569c852b7de6ca2472c07be1b253c154194efdf39138c45d5f5475d88eabaa5f",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00085838-email-tony-wicks-sandie-bothick-re-i7991774-2248433-dalmellington-outreach>`_",
+          "verified": true,
+          "kind": "exact_prefix_span",
+          "offset_norm": 963,
+          "length": 60,
+          "matched_text": "As the condition can be avoided by Post Masters, i.e., by ma"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "Audit found 112 occurrences of Duplicate Pouch Id\u2019s over the past 5 years",
+          "doc_sha256": "8aa81b1502c8363011117c22c21e62f75b6e39b833c8014123fbbae880ed1caf",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083379-fujitsu-presentation-branch-outreach-issue-initial-findings>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1666,
+          "length": 73,
+          "matched_text": "Audit found 112 occurrences of Duplicate Pouch Id\u2019s over the past 5 years"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "224843 08-Oct-2015",
+          "doc_sha256": "8aa81b1502c8363011117c22c21e62f75b6e39b833c8014123fbbae880ed1caf",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083379-fujitsu-presentation-branch-outreach-issue-initial-findings>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 7515,
+          "length": 18,
+          "matched_text": "224843 08-Oct-2015"
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "However this particular problem would not have been present on the old Riposte-based Horizon system that was running until 2010",
+          "doc_sha256": "8aa81b1502c8363011117c22c21e62f75b6e39b833c8014123fbbae880ed1caf",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00083379-fujitsu-presentation-branch-outreach-issue-initial-findings>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2863,
+          "length": 127,
+          "matched_text": "However this particular problem would not have been present on the old Riposte-based Horizon system that was running until 2010"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "then after the rem in slip has been printed, the same screen",
+          "offset_norm": 15552
+        },
+        {
+          "doc_id": "FUJ00085831",
+          "quote": "any fix will not retrospectively change the branch accounts.",
+          "offset_norm": 16499
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "Branch has a discrepancy of \u00a324000. 4 other branches have had a similar problem in the last 2 months. 3 of these resolved by remming out the excess.",
+          "offset_norm": 894
+        },
+        {
+          "doc_id": "FUJ00085913",
+          "quote": "after applying the code patch issue has been resolved.",
+          "offset_norm": 20998
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "A code fix has been developed, but requires official testing and releasing.",
+          "offset_norm": 736
+        },
+        {
+          "doc_id": "FUJ00085838",
+          "quote": "As the condition can be avoided by Post Masters, i.e., by ma",
+          "offset_norm": 963
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "Audit found 112 occurrences of Duplicate Pouch Id\u2019s over the past 5 years",
+          "offset_norm": 1666
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "224843 08-Oct-2015",
+          "offset_norm": 7515
+        },
+        {
+          "doc_id": "FUJ00083379",
+          "quote": "However this particular problem would not have been present on the old Riposte-based Horizon system that was running until 2010",
+          "offset_norm": 2863
+        }
+      ],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "adversarial_challenges": [
+        "The 'Closed -- No fault in product' status sits alongside persistent, unrefuted symptoms, so it cannot be treated as a demonstrated resolution.",
+        "Hardware swaps with no measurable improvement were used to infer user causation, but contemporaneous evidence points to unwanted peripheral input.",
+        "The conclusion that each call is explained by hardware, interference or user error is an assertion of an unresolved triage, not a proof."
+      ],
+      "alternative_explanations": [
+        "Faulty touch screen / peripheral input",
+        "Environmental interference",
+        "User error (asserted, not demonstrated)"
+      ],
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "contradictory_evidence": [
+        "FUJ00086680: pressing evidence of unwanted peripheral input with no human interference.",
+        "FUJ00086822: Romec engineer witnessed further phantom transactions on site."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "CONTRADICTED"
+      },
+      "entity_and_software_version_scope": "FAD 111025 (and related offices), EPOSS/Riposte, 2001.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00086578",
+          "quote": "As this produced no measurable improvement it has to be assumed that the problems were user related."
+        },
+        {
+          "doc_id": "FUJ00086680",
+          "quote": "I now have pressing evidence to suggest that unwanted peripheral input is occurring, the likely source being the screen."
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Romec engineer advises that he has witnessed further phantom transactions whilst on site."
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Phantom Txns have not been proven in circumstances which preclude user error. In all cases where these have occurred a user error related cause can be attributed to the phenomenon."
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "There is no evidence of any software error or external interference living rise to phantom transactions."
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "each call can be explained as either hardware, interference or user error."
+        }
+      ],
+      "missing_evidence": [
+        "Definitive root-cause record.",
+        "Independent reconstruction of the phantom transactions.",
+        "Completed monitoring results, which were not obtained before closure."
+      ],
+      "relevant_time_interval": "2001.",
+      "revised_or_rejected_notes": "The no-fault closure is an attribution/assumption, not a demonstrated resolution. The case is UNRESOLVED rather than INSUFFICIENT_CORPUS, because the corpus contains contemporaneous observations that the closure does not refute.",
+      "supporting_evidence": [
+        "FUJ00086578 records hardware swaps without measurable improvement.",
+        "FUJ00086680 and FUJ00086822 record phantom activity not explained by user error."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00086578",
+          "quote": "As this produced no measurable improvement it has to be assumed that the problems were user related.",
+          "doc_sha256": "69ce291d5868f6d63f3c107503d2a52f55d519c5fc4f1d4bdef26bbe3e9783da",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086578-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 4188,
+          "length": 100,
+          "matched_text": "As this produced no measurable improvement it has to be assumed that the problems were user related."
+        },
+        {
+          "doc_id": "FUJ00086680",
+          "quote": "I now have pressing evidence to suggest that unwanted peripheral input is occurring, the likely source being the screen.",
+          "doc_sha256": "055965caaa7db280d5a16f23c907f01b1b433871082526b6580e7f90e66f3dfe",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086680-peak-incident-management-system-call-reference-pc0065021-re-master-call>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 24068,
+          "length": 120,
+          "matched_text": "I now have pressing evidence to suggest that unwanted peripheral input is occurring, the likely source being the screen."
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Romec engineer advises that he has witnessed further phantom transactions whilst on site.",
+          "doc_sha256": "a018980a632d8dde7c2ecce15097192eb440ba09554af254edf01eead507d9bb",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086822-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 16042,
+          "length": 89,
+          "matched_text": "Romec engineer advises that he has witnessed further phantom transactions whilst on site."
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Phantom Txns have not been proven in circumstances which preclude user error. In all cases where these have occurred a user error related cause can be attributed to the phenomenon.",
+          "doc_sha256": "a018980a632d8dde7c2ecce15097192eb440ba09554af254edf01eead507d9bb",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086822-peak-incident-management-system>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 31925,
+          "length": 180,
+          "matched_text": "Phantom Txns have not been proven in circumstances which preclude user error. In all cases where these have occurred a user error related cause can be attributed to the phenomenon."
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "There is no evidence of any software error or external interference living rise to phantom transactions.",
+          "doc_sha256": "984cecc37c925ce8fd639a576a3a7b35d5d120236dcc27226c07a78fe86d4fdb",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086682-peak-incident-management-system-call-reference-pc0066391>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 5410,
+          "length": 104,
+          "matched_text": "There is no evidence of any software error or external interference living rise to phantom transactions."
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "each call can be explained as either hardware, interference or user error.",
+          "doc_sha256": "984cecc37c925ce8fd639a576a3a7b35d5d120236dcc27226c07a78fe86d4fdb",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00086682-peak-incident-management-system-call-reference-pc0066391>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6272,
+          "length": 74,
+          "matched_text": "each call can be explained as either hardware, interference or user error."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00086578",
+          "quote": "As this produced no measurable improvement it has to be assumed that the problems were user related.",
+          "offset_norm": 4188
+        },
+        {
+          "doc_id": "FUJ00086680",
+          "quote": "I now have pressing evidence to suggest that unwanted peripheral input is occurring, the likely source being the screen.",
+          "offset_norm": 24068
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Romec engineer advises that he has witnessed further phantom transactions whilst on site.",
+          "offset_norm": 16042
+        },
+        {
+          "doc_id": "FUJ00086822",
+          "quote": "Phantom Txns have not been proven in circumstances which preclude user error. In all cases where these have occurred a user error related cause can be attributed to the phenomenon.",
+          "offset_norm": 31925
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "There is no evidence of any software error or external interference living rise to phantom transactions.",
+          "offset_norm": 5410
+        },
+        {
+          "doc_id": "FUJ00086682",
+          "quote": "each call can be explained as either hardware, interference or user error.",
+          "offset_norm": 6272
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "adversarial_challenges": [
+        "No supplied document references PC0052526 or the \u00a3159 cash / -\u00a3155 cheque discrepancy.",
+        "No PEAK record, rem-out record, helpline advice record or closure rationale is present.",
+        "The 'Closed -- No fault in product' resolution cannot be challenged or supported on this corpus."
+      ],
+      "alternative_explanations": [
+        "Not assessable on the supplied corpus"
+      ],
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "contradictory_evidence": [],
+      "dimensions": {
+        "actual_accounting_impact": "UNKNOWN",
+        "control_documented": "UNKNOWN",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "UNKNOWN",
+        "software_defect_established": "UNKNOWN"
+      },
+      "entity_and_software_version_scope": "PC0052526, CSR-CI3_2R, August 2000.",
+      "exact_source_quotations_and_locations": [],
+      "missing_evidence": [
+        "Any document referencing PC0052526.",
+        "Any record of the \u00a3159 cash / -\u00a3155 cheque discrepancy.",
+        "Any PEAK, rem-out record, helpline advice record or closure rationale."
+      ],
+      "relevant_time_interval": "August 2000.",
+      "revised_or_rejected_notes": "INSUFFICIENT_CORPUS is correct. Neither user_error NO nor system_cause YES can be established.",
+      "supporting_evidence": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "adversarial_challenges": [
+        "PI/DES/002 is a Design Specification (Draft), describing controls that would detect mismatches, not runtime evidence that a mismatch occurred at any branch.",
+        "AP/IFS/048 is referenced only as an associated document, not supplied as substantive evidence of corruption.",
+        "AI376 documents general harvester exceptions, not an individual branch account corruption."
+      ],
+      "alternative_explanations": [
+        "Controls worked as designed and no defect occurred",
+        "Unspecified harvester exceptions affecting voucher products only",
+        "Undetected counter-code omission"
+      ],
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "contradictory_evidence": [
+        "The supplied PI/DES/002 text describes reconciliation controls and exception reporting, not a confirmed defect.",
+        "The AI376 record describes omissions limited to voucher products, in process of elimination."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "UNKNOWN"
+      },
+      "entity_and_software_version_scope": "EPOSS/TIP reconciliation controls, PI/DES/002 v0.8, 1999; Acceptance Incident 376, 1999.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001367",
+          "quote": "The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP."
+        },
+        {
+          "doc_id": "FUJ00001968",
+          "quote": "Reconciliation Error \u2014 This figure should always be zero. If this is not the case this will form the basis of an APS Business Incident and will be investigated via the Business Incident Management (BIM) process."
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "The issue relates to not passing records to TIP because of harvester exceptions caused by missing functions in counter code."
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "the omission of records from the counter cash account, concerned only voucher products. This omission is in process of elimination."
+        }
+      ],
+      "missing_evidence": [
+        "Runtime branch-level EPOSS/TIP or APS reconciliation logs tying a defect to an individual branch account.",
+        "Substantive AP/IFS/048 content."
+      ],
+      "relevant_time_interval": "1999 (design and acceptance).",
+      "revised_or_rejected_notes": "The claim under investigation is whether the specifications establish a defect that corrupts individual branch accounts. They do not. control_documented=SUPPORTED, control_operation_verified=UNKNOWN, software_defect_established=UNKNOWN. This is a design/procedure record, not runtime evidence.",
+      "supporting_evidence": [
+        "PI/DES/002 documents control mechanisms that could detect mismatches.",
+        "AI376 records counter-code omissions and harvester exceptions at a general level."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00001367",
+          "quote": "The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP.",
+          "doc_sha256": "97c1b6d8ee57d9a64a75de63b21d386a1cf6561206a3ca8cce262ae7d406373b",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00001367-logical-design-eposstip-reconciliation-controls>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6242,
+          "length": 353,
+          "matched_text": "The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP."
+        },
+        {
+          "doc_id": "FUJ00001968",
+          "quote": "Reconciliation Error \u2014 This figure should always be zero. If this is not the case this will form the basis of an APS Business Incident and will be investigated via the Business Incident Management (BIM) process.",
+          "doc_sha256": "322bd90f2bf400e6d2696375dc6d3dbc06dddf7ae3353497879d6c0db67c4462",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00001968-fujitsu-services-aps-reconciliation-incident-management-procedure-version-40>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 15689,
+          "length": 211,
+          "matched_text": "Reconciliation Error \u2014 This figure should always be zero. If this is not the case this will form the basis of an APS Business Incident and will be investigated via the Business Incident Management (BIM) process."
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "The issue relates to not passing records to TIP because of harvester exceptions caused by missing functions in counter code.",
+          "doc_sha256": "3a314f1e0b457b2f95f1ab8050b27c6193b568f853e442a5e6e8ad80f63ffe3e",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00118150-icl-pathway-acceptance-resolution-plan-acceptance-incident-376-v09-23999>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3994,
+          "length": 124,
+          "matched_text": "The issue relates to not passing records to TIP because of harvester exceptions caused by missing functions in counter code."
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "the omission of records from the counter cash account, concerned only voucher products. This omission is in process of elimination.",
+          "doc_sha256": "3a314f1e0b457b2f95f1ab8050b27c6193b568f853e442a5e6e8ad80f63ffe3e",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00118150-icl-pathway-acceptance-resolution-plan-acceptance-incident-376-v09-23999>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 4379,
+          "length": 131,
+          "matched_text": "the omission of records from the counter cash account, concerned only voucher products. This omission is in process of elimination."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00001367",
+          "quote": "The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP.",
+          "offset_norm": 6242
+        },
+        {
+          "doc_id": "FUJ00001968",
+          "quote": "Reconciliation Error \u2014 This figure should always be zero. If this is not the case this will form the basis of an APS Business Incident and will be investigated via the Business Incident Management (BIM) process.",
+          "offset_norm": 15689
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "The issue relates to not passing records to TIP because of harvester exceptions caused by missing functions in counter code.",
+          "offset_norm": 3994
+        },
+        {
+          "doc_id": "FUJ00118150",
+          "quote": "the omission of records from the counter cash account, concerned only voucher products. This omission is in process of elimination.",
+          "offset_norm": 4379
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "adversarial_challenges": [
+        "CS/PRO/I11 v5.0 is a procedure document, not a record of whether the procedure operated without defect.",
+        "The procedure itself states POLMIS should not be used to verify financial integrity.",
+        "No runtime evidence of TC delivery, rejection handling, or branch-account effect for any individual branch is supplied."
+      ],
+      "alternative_explanations": [
+        "The TC process worked as designed",
+        "Corrections were made on the basis of assumptions where detail was unavailable",
+        "Undelivered TCs were escalated via BIM as designed"
+      ],
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "contradictory_evidence": [
+        "CS/PRO/I11 records that POLMIS is not a financial-integrity check.",
+        "Corrective assumptions may be made where no other detail is available."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "UNKNOWN"
+      },
+      "entity_and_software_version_scope": "TPS Reconciliation & Incident Management, CS/PRO/I11 v5.0, S80, October 2005; TPS TC HLD EA/HLD/009 v2.0, 2004.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches."
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose."
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "Where there is a need to correct errors, Fujitsu MSU may make corrective assumptions, based upon the format and content of previous valid records of the same type, if no other detail is available."
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "The handling of Transaction Corrections is a new set of business processes to enable corrections to be made to the Branch accounts as a result of various central investigations."
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "All errors, whether at the file level or the individual correction level, are reported back to POL in an error file."
+        }
+      ],
+      "missing_evidence": [
+        "Runtime evidence of TC delivery, rejection handling or branch-account effect for any individual branch.",
+        "Evidence that CS/PRO/I11 was defect-free in operation."
+      ],
+      "relevant_time_interval": "2004-2005 (design and procedure).",
+      "revised_or_rejected_notes": "The procedure documents a controlled TC delivery route, with load logging and BIM escalation. It does not establish a defect, nor does it establish operational perfection. INSUFFICIENT_CORPUS is retained for the defect claim.",
+      "supporting_evidence": [
+        "CS/PRO/I11 v5.0 documents a controlled TC delivery route with load logging and BIM escalation.",
+        "The TPS HLD documents validation, error-file reporting and replacement of manual Error Notices."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches.",
+          "doc_sha256": "b2b1a8c3bffdfa08144ec49bc11444faee683afa2724d42e050d4840e3505a80",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00001967-fujitsu-services-tps-reconciliation-incident-management-v50>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 8937,
+          "length": 164,
+          "matched_text": "S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches."
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose.",
+          "doc_sha256": "b2b1a8c3bffdfa08144ec49bc11444faee683afa2724d42e050d4840e3505a80",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00001967-fujitsu-services-tps-reconciliation-incident-management-v50>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 7597,
+          "length": 309,
+          "matched_text": "NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose."
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "Where there is a need to correct errors, Fujitsu MSU may make corrective assumptions, based upon the format and content of previous valid records of the same type, if no other detail is available.",
+          "doc_sha256": "b2b1a8c3bffdfa08144ec49bc11444faee683afa2724d42e050d4840e3505a80",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00001967-fujitsu-services-tps-reconciliation-incident-management-v50>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 26942,
+          "length": 196,
+          "matched_text": "Where there is a need to correct errors, Fujitsu MSU may make corrective assumptions, based upon the format and content of previous valid records of the same type, if no other detail is available."
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "The handling of Transaction Corrections is a new set of business processes to enable corrections to be made to the Branch accounts as a result of various central investigations.",
+          "doc_sha256": "3e60c83c8f1f2d73f78298675ed132376b5a1cb66d412489ef0d5a98353aff58",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00090327-fujitsu-services-tps-hr-sap-summarisation-transaction-corrections-high-level>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 63724,
+          "length": 177,
+          "matched_text": "The handling of Transaction Corrections is a new set of business processes to enable corrections to be made to the Branch accounts as a result of various central investigations."
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "All errors, whether at the file level or the individual correction level, are reported back to POL in an error file.",
+          "doc_sha256": "3e60c83c8f1f2d73f78298675ed132376b5a1cb66d412489ef0d5a98353aff58",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00090327-fujitsu-services-tps-hr-sap-summarisation-transaction-corrections-high-level>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 68403,
+          "length": 116,
+          "matched_text": "All errors, whether at the file level or the individual correction level, are reported back to POL in an error file."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches.",
+          "offset_norm": 8937
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose.",
+          "offset_norm": 7597
+        },
+        {
+          "doc_id": "FUJ00001967",
+          "quote": "Where there is a need to correct errors, Fujitsu MSU may make corrective assumptions, based upon the format and content of previous valid records of the same type, if no other detail is available.",
+          "offset_norm": 26942
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "The handling of Transaction Corrections is a new set of business processes to enable corrections to be made to the Branch accounts as a result of various central investigations.",
+          "offset_norm": 63724
+        },
+        {
+          "doc_id": "FUJ00090327",
+          "quote": "All errors, whether at the file level or the individual correction level, are reported back to POL in an error file.",
+          "offset_norm": 68403
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "adversarial_challenges": [
+        "The termination letter asserts no computer problems, while a contemporaneous call log records the opposite symptoms and that snapshots/logs agreed with the PM's figures.",
+        "No ARQ audit logs or PEAK records for Marine Drive are supplied.",
+        "The 'no balancing problems since the staff were removed' argument does not rule out a system cause, it only observes a change of people."
+      ],
+      "alternative_explanations": [
+        "Software/system fault affecting rems and cheque listings",
+        "Staff-related losses",
+        "Cash declaration / rolling over errors"
+      ],
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "contradictory_evidence": [
+        "FUJ00146142 records remming-related losses and that snapshots/transaction logs agreed with the PM's figures.",
+        "No contemporaneous ARQ audit logs or PEAK records for Marine Drive are supplied."
+      ],
+      "dimensions": {
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "evidence_sufficiency": "CONTRADICTED",
+        "individual_causation_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "software_defect_established": "UNKNOWN"
+      },
+      "entity_and_software_version_scope": "Marine Drive (Lee Castleton), Horizon, 2004.",
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "POL00071236",
+          "quote": "There is no evidence to support his theory of software problems. The office has had no balancing problems since Lee and his staff were taken out of the office. The computer equipment hasn t been changed , just the people. There is no evidence to suggest any computer problems."
+        },
+        {
+          "doc_id": "POL00071236",
+          "quote": "several large unexplained losses at your office totalling \u00a325,758.75."
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day"
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Everytime stock has been remmed in they have had a loss that night."
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Snapshots and txn logs agree with PM's figures"
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong"
+        }
+      ],
+      "missing_evidence": [
+        "Marine Drive ARQ audit logs.",
+        "Marine Drive PEAK record.",
+        "Independent ledger reconstruction of the \u00a325,758.75."
+      ],
+      "relevant_time_interval": "2004 (suspension March, interview May, termination May).",
+      "revised_or_rejected_notes": "The assertion of 'no computer problems' is not independently supported, and a contemporaneous call log records the opposite symptoms. Because a no-fault assertion coexists with unrefuted symptoms, this is UNRESOLVED rather than INSUFFICIENT_CORPUS. Neither user error NO nor system cause YES is established.",
+      "supporting_evidence": [
+        "POL00071236 asserts no computer problems.",
+        "FUJ00146142 records remming-related losses and PM figures agreeing with snapshots/transaction logs."
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "POL00071236",
+          "quote": "There is no evidence to support his theory of software problems. The office has had no balancing problems since Lee and his staff were taken out of the office. The computer equipment hasn t been changed , just the people. There is no evidence to suggest any computer problems.",
+          "doc_sha256": "ca5009b8c46490ad2dbb3046fefc16a00c8867f4e127547945fd61e1d5582f2b",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00071236-termination-letter-cath-oglesby-re-mr-lee-castleton-subpostmaster-post-office>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 12132,
+          "length": 276,
+          "matched_text": "There is no evidence to support his theory of software problems. The office has had no balancing problems since Lee and his staff were taken out of the office. The computer equipment hasn t been changed , just the people. There is no evidence to suggest any computer problems."
+        },
+        {
+          "doc_id": "POL00071236",
+          "quote": "several large unexplained losses at your office totalling \u00a325,758.75.",
+          "doc_sha256": "ca5009b8c46490ad2dbb3046fefc16a00c8867f4e127547945fd61e1d5582f2b",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/pol00071236-termination-letter-cath-oglesby-re-mr-lee-castleton-subpostmaster-post-office>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 13076,
+          "length": 69,
+          "matched_text": "several large unexplained losses at your office totalling \u00a325,758.75."
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day",
+          "doc_sha256": "9387a87a04c3798dfe436cffe62cbe362c556d5065b41a31a46117c27f2d81a6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00146142-fujitsu-call-log-re-cheques-issue-call-e-0402130267>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 510,
+          "length": 105,
+          "matched_text": "PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day"
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Everytime stock has been remmed in they have had a loss that night.",
+          "doc_sha256": "9387a87a04c3798dfe436cffe62cbe362c556d5065b41a31a46117c27f2d81a6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00146142-fujitsu-call-log-re-cheques-issue-call-e-0402130267>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1967,
+          "length": 67,
+          "matched_text": "Everytime stock has been remmed in they have had a loss that night."
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Snapshots and txn logs agree with PM's figures",
+          "doc_sha256": "9387a87a04c3798dfe436cffe62cbe362c556d5065b41a31a46117c27f2d81a6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00146142-fujitsu-call-log-re-cheques-issue-call-e-0402130267>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2108,
+          "length": 46,
+          "matched_text": "Snapshots and txn logs agree with PM's figures"
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong",
+          "doc_sha256": "9387a87a04c3798dfe436cffe62cbe362c556d5065b41a31a46117c27f2d81a6",
+          "source_url": "https://www.postofficehorizoninquiry.org.uk/evidence/fuj00146142-fujitsu-call-log-re-cheques-issue-call-e-0402130267>`_",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2590,
+          "length": 125,
+          "matched_text": "PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "POL00071236",
+          "quote": "There is no evidence to support his theory of software problems. The office has had no balancing problems since Lee and his staff were taken out of the office. The computer equipment hasn t been changed , just the people. There is no evidence to suggest any computer problems.",
+          "offset_norm": 12132
+        },
+        {
+          "doc_id": "POL00071236",
+          "quote": "several large unexplained losses at your office totalling \u00a325,758.75.",
+          "offset_norm": 13076
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv his system is doubling up cash declarations and cutting off cheques they still appear the next day",
+          "offset_norm": 510
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Everytime stock has been remmed in they have had a loss that night.",
+          "offset_norm": 1967
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "Snapshots and txn logs agree with PM's figures",
+          "offset_norm": 2108
+        },
+        {
+          "doc_id": "FUJ00146142",
+          "quote": "PM adv he did not rem in any stock last week and balanced perfectly, every week hat he does rem stock in the balance is wrong",
+          "offset_norm": 2590
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

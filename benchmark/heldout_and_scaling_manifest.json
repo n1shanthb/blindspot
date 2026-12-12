@@ -1,0 +1,23 @@
+{
+  "total_screened_docs": 705,
+  "heldout_docs": 439,
+  "heldout_o200k_tokens": 2102020,
+  "scaling_corpora": {
+    "500k": {
+      "docs": 79,
+      "o200k_tokens": 499998
+    },
+    "1m": {
+      "docs": 136,
+      "o200k_tokens": 999907
+    },
+    "2m": {
+      "docs": 371,
+      "o200k_tokens": 1999968
+    },
+    "3m": {
+      "docs": 705,
+      "o200k_tokens": 2999850
+    }
+  }
+}

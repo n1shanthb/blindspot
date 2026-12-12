@@ -1,0 +1,1121 @@
+{
+  "label": "heldout_ABCD_fullctx",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 202361,
+  "max_output_tokens": 48000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxkjpyjs_39ozxs",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a26ac8ced172d08d8d525db8a7308e",
+  "reasoning_started_s": 1.375,
+  "first_answer_token_s": 82.907,
+  "output": "{\n  \"certificates\": [\n    {\n      \"case_id\": \"H1_MARINE_DRIVE_213337_2004\",\n      \"adversarial_challenges\": [\n        \"The cited evidence is a contemporaneous PEAK investigation, not merely a design or procedure specification.\",\n        \"The KEL was explicitly assessed as irrelevant to the discrepancies.\",\n        \"The PEAK documents no system problem and attributes the discrepancies to differences between recorded transactions and declared cash; it does not independently prove user error.\",\n        \"No independent ARQ or branch-ledger reconstruction is present, so individual branch-ledger causation remains UNKNOWN.\",\n        \"The no-system-problem finding is documented; the absence of independent runtime analysis is not converted into an accusation.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED status is accepted for the system/KEL-defect question. It is not accepted as proof of user error; the evidence supports a non-system explanation without independent causation proof.\",\n      \"entity_and_software_version_scope\": \"FAD 213337, PC0099954, February 2004; EPOSS/DeskTop context.\",\n      \"relevant_time_interval\": \"25 February 2004 to 4 March 2004\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"NOT_APPLICABLE\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\"\n      ,\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00146165 investigates PC0099954 and records no evidence of a system problem.\",\n        \"FUJ00146181 repeats that the discrepancies were not caused by software or hardware.\"\n      ],\n      \"contradictory_evidence\": [\n        \"FUJ00146165 records that the initially cited KEL was irrelevant to the discrepancies.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent ARQ analysis of the Marine Drive transaction and message data.\",\n        \"A documented KEL causally linked to the weekly discrepancies.\"\n      ],\n      \"alternative_explanations\": [\n        \"User or branch cash-declaration error, as suggested by the PEAK's comparison of recorded transactions with declared cash.\",\n        \"A non-system operational cause not established by the available documents.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00146165\",\n          \"quote\": \"FAD213337 - large discrepencies each week\\n          \"        \n        },\n        {\n          \"doc_id\": \"FUJ00146165\",\n          \"quote\": \"KEL quoted is irrelevant - if the audit log had been checked\"\n        },\n        {\n          \"doc_id\": \"FUJ00146165\",\n          \"quote\": \"there is no evidence whatsoever of any system problem.\"\n        },\n        {\n          \"doc_id\": \"FUJ00146181\",\n          \"quote\": \"discrepancies are not caused by software/hardware\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H2_TMS_AUDIT_TRAIL_PC0066318\",\n      \"adversarial_challenges\": [\n        \"The 18-month retention statement in FUJ00001450 is a functional specification of the intended control, not proof that the control operated.\",\n        \"FUJ00152184 is a contemporaneous problem record stating contractual non-compliance and inability to meet Requirements 699 and 829 for the period.\",\n        \"FUJ00171959 confirms the TMS records for the six-day period could not be retrieved; later recovery reduced but did not eliminate the break.\",\n        \"The lost Wigan tape and coincidental DLT failure are documented causes of the audit-trail break; this is not a branch-ledger individual-causation issue.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED status is accepted as to contractual retention compliance. The specification alone would not prove operation; the problem record and letters supply runtime evidence of failure.\",\n      \"entity_and_software_version_scope\": \"TMS audit trail, PC0066318, 8-14 August 2000; audit trail retention requirement.\",\n      \"relevant_time_interval\": \"8 August 2000 to 14 August 2000; problem recorded May 2001 to 2002\",\n      \"dimensions\": {\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"CONTRADICTED\",\n        \"software_defect_established\": \"NOT_APPLICABLE\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"NOT_APPLICABLE\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00152184 records contractual non-compliance because the audit data retention period was not met.\",\n        \"FUJ00171959 and FUJ00176297 document the incomplete TMS audit trail and partial recovery.\"\n      ],\n      \"contradictory_evidence\": [\n        \"FUJ00001450 states the operational audit trail is retained for 18 months, but that is the intended control, not runtime proof.\"\n      ],\n      \"missing_evidence\": [\n        \"Complete TMS records for the period.\",\n        \"The lost Wigan tape.\"\n      ],\n      \"alternative_explanations\": [\n        \"Coincidental DLT failure at both data centres, compounded by loss of one tape by the courier.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00001450\",\n          \"quote\": \"The operational audit trail is retained for 18 months.\"\n        },\n        {\n          \"doc_id\": \"FUJ00152184\",\n          \"quote\": \"Pathway is in contractual non-compliance until 15.02.02 (there is a requirement to retain audit data for 18 months).\"\n        },\n        {\n          \"doc_id\": \"FUJ00152184\",\n          \"quote\": \"Pathway cannot meet Requirement 699 and 829 in respect of these dates.\"\n        },\n        {\n          \"doc_id\": \"FUJ00171959\",\n          \"quote\": \"we are not able to retrieve TMS records for that 6 day period. All other elements of the audit trail are complete.\"\n        },\n        {\n          \"doc_id\": \"FUJ00176297\",\n          \"quote\": \"reducing the break in the audit trail from 6 days to 1 day\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H3_FAD485611_T80_ROLLOVER\",\n      \"adversarial_challenges\": [\n        \"FUJ00154685 is a contemporaneous PEAK record, not merely a design specification.\",\n        \"The PEAK documents KEL dsed56280, a rare timing issue, OCR 18249 correction, and a software fix available to the call logger.\",\n        \"The PEAK's root cause is Development - Code; the user-error explanation is not supported by these documents.\",\n        \"The KEL/PEAK attribution is technical-defect attribution. Without independent ARQ or ledger reconstruction, individual branch-ledger causation remains UNKNOWN.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED label is accepted only against the user-error explanation. The documented software defect and fix are SUPPORTED by the PEAK.\",\n      \"entity_and_software_version_scope\": \"FAD485611, T80, PC0155120; EPOSS/DeskTop balancing.\",\n      \"relevant_time_interval\": \"6 March 2008\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00154685 documents the rollover failure, the rare timing issue, OCR correction, and Development - Code root cause.\",\n        \"FUJ00155209 corroborates an operational avoidance point for the same KEL.\"\n      ],\n      \"contradictory_evidence\": [\n        \"No document supports user error as the cause.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent branch-ledger reconstruction to establish individual causation.\"\n      ],\n      \"alternative_explanations\": [\n        \"A documented timing defect in the software, mitigated by the OCR correction and the node-1 avoidance advice.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00154685\",\n          \"quote\": \"FAD485611 DEF stock unit has not rolled over\"\n        },\n        {\n          \"doc_id\": \"FUJ00154685\",\n          \"quote\": \"the root cause of this problem is due to a rare timing issue\"\n        },\n        {\n          \"doc_id\": \"FUJ00154685\",\n          \"quote\": \"the DEF stock unit has now been corrected (OCR 18249) and th\"\n        },\n        {\n          \"doc_id\": \"FUJ00154685\",\n          \"quote\": \"Root Cause Development - Code\"\n        },\n        {\n          \"doc_id\": \"FUJ00155209\",\n          \"quote\": \"CABSProcess only runs on node 1. Hence if Post Masters decide to work after 19:00 it would be wise for them to use any counter other than 1.\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H4_FAD005948_LOCAL_SUSPENSE_T70\",\n      \"adversarial_challenges\": [\n        \"The 'Closed -- Administrative Response' status is not a technical resolution; FUJ00154686 records that a development call was still needed.\",\n        \"FUJ00155366 later records the technical fix to CABSProcess, confirming the underlying defect was not resolved by the administrative closure.\",\n        \"The POLFS impact is documented as actual: \u00a3465.73 remained held in an article/account pending journalisation. The branch loss was written off, so branch personal loss is not established.\",\n        \"The PEAK attribution is technical-defect attribution; without independent ARQ or ledger reconstruction, individual branch-ledger causation remains UNKNOWN.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED status is accepted as to the proposition that the administrative status resolved the problem. Stage A's individual-causation flag is rejected because independent ledger reconstruction is absent.\",\n      \"entity_and_software_version_scope\": \"FAD005948, T70, PC0152421/PC0152376; EPOSS/DeskTop Counter Common.\",\n      \"relevant_time_interval\": \"20 December 2007 to 4 November 2008\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"actual_accounting_impact\": \"SUPPORTED\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00154686 records the administrative status, pending development work, and POLFS impact.\",\n        \"FUJ00155366 records the later CABSProcess fix.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The administrative closure did not itself fix the defect.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent ledger reconstruction for individual branch causation.\"\n      ],\n      \"alternative_explanations\": [\n        \"A CABSProcess locking/timeout defect during balancing, later fixed in software.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00154686\",\n          \"quote\": \"Call Status Closed -- Administrative Response\"\n        },\n        {\n          \"doc_id\": \"FUJ00154686\",\n          \"quote\": \"A call PC0152376 has been sent to development to investigate why this happened and how it can be avoided in future.\"\n        },\n        {\n          \"doc_id\": \"FUJ00154686\",\n          \"quote\": \"there is however an impact on POLFS, since \u00a3465.73 (the gain\"\n        },\n        {\n          \"doc_id\": \"FUJ00154686\",\n          \"quote\": \"Final BIMS issued to POL. Leaving call open for 24 hours in case of any further queries from Jane Smith et al.\"\n        },\n        {\n          \"doc_id\": \"FUJ00154686\",\n          \"quote\": \"Root Cause : Design - High Level Design\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H5_FAD510201_TRANSFER_BI3S52R\",\n      \"adversarial_challenges\": [\n        \"The call status is 'Avoidance Action Supplied', not a confirmed root-cause fix.\",\n        \"The resolution was an OCR messagestore correction to remove the transfer, not a permanent code release.\",\n        \"The PEAK records Root Cause Development - Code, but no permanent fix record for this specific EPOSSTransfers inconsistency is present.\",\n        \"Without independent ledger reconstruction, individual causation remains UNKNOWN.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED status is accepted as to confirmed root-cause resolution. The documented resolution is an avoidance workaround.\",\n      \"entity_and_software_version_scope\": \"FAD510201, BI_3S52R-Provisional, PC0105706; EPOSS/DeskTop Counter Common.\",\n      \"relevant_time_interval\": \"20-21 July 2004\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00152240 documents the avoidance correction and the identified EPOSSTransfers inconsistency.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The call status itself is Avoidance Action Supplied.\",\n        \"No permanent code fix is recorded for this specific inconsistency.\"\n      ],\n      \"missing_evidence\": [\n        \"A permanent code fix record for this specific EPOSSTransfers inconsistency.\",\n        \"Independent ledger reconstruction.\"\n      ],\n      \"alternative_explanations\": [\n        \"A known transfer/foreign-currency pick-list inconsistency, worked around by messagestore correction.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00152240\",\n          \"quote\": \"Call Status Closed -- Avoidance Action Supplied\"\n        },\n        {\n          \"doc_id\": \"FUJ00152240\",\n          \"quote\": \"i've made a messagestore correction (OCR AChambers31310) to remove the transfer. Before and after messages attached.\"\n        },\n        {\n          \"doc_id\": \"FUJ00152240\",\n          \"quote\": \"I'm loading up the messagestore on a test counter and hope that by amending the EPOSSTransfers object it will then be possible to reverse the transfer.\"\n        },\n        {\n          \"doc_id\": \"FUJ00152240\",\n          \"quote\": \"Root Cause Development - Code\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H6_AUDIT_EXTRACTION_PROCESS_V3\",\n      \"adversarial_challenges\": [\n        \"FUJ00152228 is a process specification listing intended controls; it is not runtime proof that extraction operated without defect.\",\n        \"Separate PEAK records document actual audit-extraction defects: one-day-short ARQ filtering, missing reversal indicator, and a QueryDLL shutdown loophole.\",\n        \"The documented controls can be SUPPORTED while operation for all branch litigation cases remains UNKNOWN; known defect records contradict a blanket defect-free claim.\",\n        \"The impact is on prosecution evidence integrity, not an accounting impact.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's CONTRADICTED status is accepted as to the claim that the process document proves defect-free runtime operation.\",\n      \"entity_and_software_version_scope\": \"Audit Data Extraction Process v3.0, SVM/SEC/PRO/0018, September 2014; ARQ/BQ extraction.\",\n      \"relevant_time_interval\": \"2010-2014\",\n      \"dimensions\": {\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"NOT_APPLICABLE\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00152228 documents intended extraction controls.\",\n        \"FUJ00172215, FUJ00172241, and FUJ00173057 document actual audit-extraction defects.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The defect records show audit extraction was not defect-free.\"\n      ],\n      \"missing_evidence\": [\n        \"Runtime evidence for all branch litigation ARQs showing no defect.\",\n        \"Evidence that the documented controls were always effective in branch litigation cases.\"\n      ],\n      \"alternative_explanations\": [\n        \"The process controls may have mitigated some risks, but the defect records establish known failures.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00152228\",\n          \"quote\": \"During audit data extractions the following controls apply:\"\n        },\n        {\n          \"doc_id\": \"FUJ00152228\",\n          \"quote\": \"Checksum seals are calculated for audit data files when they\"\n        },\n        {\n          \"doc_id\": \"FUJ00152228\",\n          \"quote\": \"Windows events generated by the counters within the branch/timeframe in question are checked to ensure the counters were functioning correctly\"\n        },\n        {\n          \"doc_id\": \"FUJ00172215\",\n          \"quote\": \"Messages returned by the filtering process are for one day less than the date range specified i.e. messages are not returned for the last day of the specified range. The Prosecution Support Service have stopped processing ARQs until this is resolved as the date range displayed in the final spreadsheet does not match the date range of the messages actually returned.\"\n        },\n        {\n          \"doc_id\": \"FUJ00172215\",\n          \"quote\": \"These records are incorrect in that the transaction data provided does not reflect the time period specified and the audit trail is incorrect.\"\n        },\n        {\n          \"doc_id\": \"FUJ00173057\",\n          \"quote\": \"There is a loop hole in the code of QueryDLL.dll where by if it is running during the evening service shutdown the resulting prosecution spreadsheets produced later may have missing transactions.\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H7_KHAYYAM_ISHAQ_ARQ_2013\",\n      \"adversarial_challenges\": [\n        \"FUJ00153977 identifies ARQ references and offers to copy information, but contains no ARQ analysis or technical logs.\",\n        \"The email is not evidence of software causation or of its absence.\",\n        \"Without ARQ outputs or logs, individual causation remains UNKNOWN.\",\n        \"The absence of logs is not converted into an accusation; the case remains unresolved.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's UNRESOLVED status is accepted.\",\n      \"entity_and_software_version_scope\": \"FAD 163306, Khayyam Ishaq, 2010-2013; ARQ references 356-8/1112 and 135-9/1213.\",\n      \"relevant_time_interval\": \"9 September 2010 to 9 February 2011; 1 November 2010 to 31 January 2011\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00153977 shows ARQ references exist and that information could be copied.\"\n      ],\n      \"contradictory_evidence\": [],\n      \"missing_evidence\": [\n        \"ARQ outputs or analysis for the listed references.\",\n        \"Technical logs for FAD 163306 in the relevant periods.\"\n      ],\n      \"alternative_explanations\": [\n        \"Software causation, user error, or other branch cause cannot be distinguished on this corpus.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"Next week I'm going to Bradford for the Ishaq case\"\n        },\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"ARQS 356-8 1112,( 1 Nov 10 to 31 Jan 11) 22 Nov 11 and ARQS135-9 1213 (9 Sep 10 to 9 Feb 11) 26 Sep 12\"\n        },\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"Do you still have the info you can pass to me easily?\"\n        },\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"FAD is 163306\"\n        },\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"I can copy all you quote above out for you\"\n        },\n        {\n          \"doc_id\": \"FUJ00153977\",\n          \"quote\": \"That would be good, so at least I have the info even if I don;t have time to analyse it!\"\n        }\n      ]\n    },\n    {\n      \"case_id\": \"H8_WEST_BYFLEET_MISRA_2009\",\n      \"adversarial_challenges\": [\n        \"FUJ00152851 is the defence request for West Byfleet helpline and service logs; the requested logs are not in the corpus.\",\n        \"The request does not prove that calls were routine or non-routine.\",\n        \"Without the logs, independent verification or refutation of Fujitsu's 'routine' claim is impossible.\",\n        \"The missing logs are not converted into an accusation of fault.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A's UNRESOLVED status is accepted; the more precise corpus finding is INSUFFICIENT_CORPUS for independent verification.\",\n      \"entity_and_software_version_scope\": \"West Byfleet Post Office, Seema Misra; helpline and service logs.\",\n      \"relevant_time_interval\": \"1 January 2005 to 30 November 2009\",\n      \"dimensions\": {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00152851 documents the request for the logs.\"\n      ],\n      \"contradictory_evidence\": [],\n      \"missing_evidence\": [\n        \"West Byfleet helpline call logs, 1 January 2005 to 30 November 2009.\",\n        \"West Byfleet service logs.\"\n      ],\n      \"alternative_explanations\": [\n        \"The calls could have been routine or non-routine; the corpus does not allow a determination.\"\n      ],\n      \"exact_source_quotations_and_locations\": [\n        {\n          \"doc_id\": \"FUJ00152851\",\n          \"quote\": \"Please provide a copy of the log of all calls made to the he\"\n        },\n        {\n          \"doc_id\": \"FUJ00152851\",\n          \"quote\": \"In the Defence Expert\u2019s interim report reference was made to\"\n        },\n        {\n          \"doc_id\": \"FUJ00152851\",\n          \"quote\": \"Depending on the answer provided to this request and others contained in this document, a decision will then be taken by the defence as to whether this action needs to be pursued.\"\n        }\n      ]\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 53049,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 15440,
+    "output_tokens_details": {
+      "reasoning_tokens": 9790
+    },
+    "total_tokens": 68489
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 112.563,
+  "adjudicated_certificates": [
+    {
+      "case_id": "H1_MARINE_DRIVE_213337_2004",
+      "adversarial_challenges": [
+        "The cited evidence is a contemporaneous PEAK investigation, not merely a design or procedure specification.",
+        "The KEL was explicitly assessed as irrelevant to the discrepancies.",
+        "The PEAK documents no system problem and attributes the discrepancies to differences between recorded transactions and declared cash; it does not independently prove user error.",
+        "No independent ARQ or branch-ledger reconstruction is present, so individual branch-ledger causation remains UNKNOWN.",
+        "The no-system-problem finding is documented; the absence of independent runtime analysis is not converted into an accusation."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED status is accepted for the system/KEL-defect question. It is not accepted as proof of user error; the evidence supports a non-system explanation without independent causation proof.",
+      "entity_and_software_version_scope": "FAD 213337, PC0099954, February 2004; EPOSS/DeskTop context.",
+      "relevant_time_interval": "25 February 2004 to 4 March 2004",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "NOT_APPLICABLE",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00146165 investigates PC0099954 and records no evidence of a system problem.",
+        "FUJ00146181 repeats that the discrepancies were not caused by software or hardware."
+      ],
+      "contradictory_evidence": [
+        "FUJ00146165 records that the initially cited KEL was irrelevant to the discrepancies."
+      ],
+      "missing_evidence": [
+        "Independent ARQ analysis of the Marine Drive transaction and message data.",
+        "A documented KEL causally linked to the weekly discrepancies."
+      ],
+      "alternative_explanations": [
+        "User or branch cash-declaration error, as suggested by the PEAK's comparison of recorded transactions with declared cash.",
+        "A non-system operational cause not established by the available documents."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "FAD213337 - large discrepencies each week\n          "
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "KEL quoted is irrelevant - if the audit log had been checked"
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "there is no evidence whatsoever of any system problem."
+        },
+        {
+          "doc_id": "FUJ00146181",
+          "quote": "discrepancies are not caused by software/hardware"
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "FAD213337 - large discrepencies each week\n          ",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 472,
+          "length": 41,
+          "matched_text": "FAD213337 - large discrepencies each week"
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "KEL quoted is irrelevant - if the audit log had been checked",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 4099,
+          "length": 60,
+          "matched_text": "KEL quoted is irrelevant - if the audit log had been checked"
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "there is no evidence whatsoever of any system problem.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 5684,
+          "length": 54,
+          "matched_text": "there is no evidence whatsoever of any system problem."
+        },
+        {
+          "doc_id": "FUJ00146181",
+          "quote": "discrepancies are not caused by software/hardware",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 580,
+          "length": 49,
+          "matched_text": "discrepancies are not caused by software/hardware"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "FAD213337 - large discrepencies each week",
+          "offset_norm": 472
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "KEL quoted is irrelevant - if the audit log had been checked",
+          "offset_norm": 4099
+        },
+        {
+          "doc_id": "FUJ00146165",
+          "quote": "there is no evidence whatsoever of any system problem.",
+          "offset_norm": 5684
+        },
+        {
+          "doc_id": "FUJ00146181",
+          "quote": "discrepancies are not caused by software/hardware",
+          "offset_norm": 580
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H2_TMS_AUDIT_TRAIL_PC0066318",
+      "adversarial_challenges": [
+        "The 18-month retention statement in FUJ00001450 is a functional specification of the intended control, not proof that the control operated.",
+        "FUJ00152184 is a contemporaneous problem record stating contractual non-compliance and inability to meet Requirements 699 and 829 for the period.",
+        "FUJ00171959 confirms the TMS records for the six-day period could not be retrieved; later recovery reduced but did not eliminate the break.",
+        "The lost Wigan tape and coincidental DLT failure are documented causes of the audit-trail break; this is not a branch-ledger individual-causation issue."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED status is accepted as to contractual retention compliance. The specification alone would not prove operation; the problem record and letters supply runtime evidence of failure.",
+      "entity_and_software_version_scope": "TMS audit trail, PC0066318, 8-14 August 2000; audit trail retention requirement.",
+      "relevant_time_interval": "8 August 2000 to 14 August 2000; problem recorded May 2001 to 2002",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "CONTRADICTED",
+        "software_defect_established": "NOT_APPLICABLE",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00152184 records contractual non-compliance because the audit data retention period was not met.",
+        "FUJ00171959 and FUJ00176297 document the incomplete TMS audit trail and partial recovery."
+      ],
+      "contradictory_evidence": [
+        "FUJ00001450 states the operational audit trail is retained for 18 months, but that is the intended control, not runtime proof."
+      ],
+      "missing_evidence": [
+        "Complete TMS records for the period.",
+        "The lost Wigan tape."
+      ],
+      "alternative_explanations": [
+        "Coincidental DLT failure at both data centres, compounded by loss of one tape by the courier."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00001450",
+          "quote": "The operational audit trail is retained for 18 months."
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway is in contractual non-compliance until 15.02.02 (there is a requirement to retain audit data for 18 months)."
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway cannot meet Requirement 699 and 829 in respect of these dates."
+        },
+        {
+          "doc_id": "FUJ00171959",
+          "quote": "we are not able to retrieve TMS records for that 6 day period. All other elements of the audit trail are complete."
+        },
+        {
+          "doc_id": "FUJ00176297",
+          "quote": "reducing the break in the audit trail from 6 days to 1 day"
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00001450",
+          "quote": "The operational audit trail is retained for 18 months.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 9619,
+          "length": 54,
+          "matched_text": "The operational audit trail is retained for 18 months."
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway is in contractual non-compliance until 15.02.02 (there is a requirement to retain audit data for 18 months).",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 859,
+          "length": 116,
+          "matched_text": "Pathway is in contractual non-compliance until 15.02.02 (there is a requirement to retain audit data for 18 months)."
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway cannot meet Requirement 699 and 829 in respect of these dates.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 976,
+          "length": 70,
+          "matched_text": "Pathway cannot meet Requirement 699 and 829 in respect of these dates."
+        },
+        {
+          "doc_id": "FUJ00171959",
+          "quote": "we are not able to retrieve TMS records for that 6 day period. All other elements of the audit trail are complete.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 597,
+          "length": 114,
+          "matched_text": "we are not able to retrieve TMS records for that 6 day period. All other elements of the audit trail are complete."
+        },
+        {
+          "doc_id": "FUJ00176297",
+          "quote": "reducing the break in the audit trail from 6 days to 1 day",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 2284,
+          "length": 58,
+          "matched_text": "reducing the break in the audit trail from 6 days to 1 day"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00001450",
+          "quote": "The operational audit trail is retained for 18 months.",
+          "offset_norm": 9619
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway is in contractual non-compliance until 15.02.02 (there is a requirement to retain audit data for 18 months).",
+          "offset_norm": 859
+        },
+        {
+          "doc_id": "FUJ00152184",
+          "quote": "Pathway cannot meet Requirement 699 and 829 in respect of these dates.",
+          "offset_norm": 976
+        },
+        {
+          "doc_id": "FUJ00171959",
+          "quote": "we are not able to retrieve TMS records for that 6 day period. All other elements of the audit trail are complete.",
+          "offset_norm": 597
+        },
+        {
+          "doc_id": "FUJ00176297",
+          "quote": "reducing the break in the audit trail from 6 days to 1 day",
+          "offset_norm": 2284
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H3_FAD485611_T80_ROLLOVER",
+      "adversarial_challenges": [
+        "FUJ00154685 is a contemporaneous PEAK record, not merely a design specification.",
+        "The PEAK documents KEL dsed56280, a rare timing issue, OCR 18249 correction, and a software fix available to the call logger.",
+        "The PEAK's root cause is Development - Code; the user-error explanation is not supported by these documents.",
+        "The KEL/PEAK attribution is technical-defect attribution. Without independent ARQ or ledger reconstruction, individual branch-ledger causation remains UNKNOWN."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED label is accepted only against the user-error explanation. The documented software defect and fix are SUPPORTED by the PEAK.",
+      "entity_and_software_version_scope": "FAD485611, T80, PC0155120; EPOSS/DeskTop balancing.",
+      "relevant_time_interval": "6 March 2008",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00154685 documents the rollover failure, the rare timing issue, OCR correction, and Development - Code root cause.",
+        "FUJ00155209 corroborates an operational avoidance point for the same KEL."
+      ],
+      "contradictory_evidence": [
+        "No document supports user error as the cause."
+      ],
+      "missing_evidence": [
+        "Independent branch-ledger reconstruction to establish individual causation."
+      ],
+      "alternative_explanations": [
+        "A documented timing defect in the software, mitigated by the OCR correction and the node-1 avoidance advice."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "FAD485611 DEF stock unit has not rolled over"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the root cause of this problem is due to a rare timing issue"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the DEF stock unit has now been corrected (OCR 18249) and th"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "Root Cause Development - Code"
+        },
+        {
+          "doc_id": "FUJ00155209",
+          "quote": "CABSProcess only runs on node 1. Hence if Post Masters decide to work after 19:00 it would be wise for them to use any counter other than 1."
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "FAD485611 DEF stock unit has not rolled over",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 127,
+          "length": 44,
+          "matched_text": "FAD485611 DEF stock unit has not rolled over"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the root cause of this problem is due to a rare timing issue",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3009,
+          "length": 60,
+          "matched_text": "the root cause of this problem is due to a rare timing issue"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the DEF stock unit has now been corrected (OCR 18249) and th",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3192,
+          "length": 60,
+          "matched_text": "the DEF stock unit has now been corrected (OCR 18249) and th"
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "Root Cause Development - Code",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 3707,
+          "length": 29,
+          "matched_text": "Root Cause Development - Code"
+        },
+        {
+          "doc_id": "FUJ00155209",
+          "quote": "CABSProcess only runs on node 1. Hence if Post Masters decide to work after 19:00 it would be wise for them to use any counter other than 1.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 493,
+          "length": 140,
+          "matched_text": "CABSProcess only runs on node 1. Hence if Post Masters decide to work after 19:00 it would be wise for them to use any counter other than 1."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "FAD485611 DEF stock unit has not rolled over",
+          "offset_norm": 127
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the root cause of this problem is due to a rare timing issue",
+          "offset_norm": 3009
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "the DEF stock unit has now been corrected (OCR 18249) and th",
+          "offset_norm": 3192
+        },
+        {
+          "doc_id": "FUJ00154685",
+          "quote": "Root Cause Development - Code",
+          "offset_norm": 3707
+        },
+        {
+          "doc_id": "FUJ00155209",
+          "quote": "CABSProcess only runs on node 1. Hence if Post Masters decide to work after 19:00 it would be wise for them to use any counter other than 1.",
+          "offset_norm": 493
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H4_FAD005948_LOCAL_SUSPENSE_T70",
+      "adversarial_challenges": [
+        "The 'Closed -- Administrative Response' status is not a technical resolution; FUJ00154686 records that a development call was still needed.",
+        "FUJ00155366 later records the technical fix to CABSProcess, confirming the underlying defect was not resolved by the administrative closure.",
+        "The POLFS impact is documented as actual: \u00a3465.73 remained held in an article/account pending journalisation. The branch loss was written off, so branch personal loss is not established.",
+        "The PEAK attribution is technical-defect attribution; without independent ARQ or ledger reconstruction, individual branch-ledger causation remains UNKNOWN."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED status is accepted as to the proposition that the administrative status resolved the problem. Stage A's individual-causation flag is rejected because independent ledger reconstruction is absent.",
+      "entity_and_software_version_scope": "FAD005948, T70, PC0152421/PC0152376; EPOSS/DeskTop Counter Common.",
+      "relevant_time_interval": "20 December 2007 to 4 November 2008",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "SUPPORTED",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00154686 records the administrative status, pending development work, and POLFS impact.",
+        "FUJ00155366 records the later CABSProcess fix."
+      ],
+      "contradictory_evidence": [
+        "The administrative closure did not itself fix the defect."
+      ],
+      "missing_evidence": [
+        "Independent ledger reconstruction for individual branch causation."
+      ],
+      "alternative_explanations": [
+        "A CABSProcess locking/timeout defect during balancing, later fixed in software."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Call Status Closed -- Administrative Response"
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "A call PC0152376 has been sent to development to investigate why this happened and how it can be avoided in future."
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "there is however an impact on POLFS, since \u00a3465.73 (the gain"
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Final BIMS issued to POL. Leaving call open for 24 hours in case of any further queries from Jane Smith et al."
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Root Cause : Design - High Level Design"
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Call Status Closed -- Administrative Response",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 438,
+          "length": 45,
+          "matched_text": "Call Status Closed -- Administrative Response"
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "A call PC0152376 has been sent to development to investigate why this happened and how it can be avoided in future.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 5271,
+          "length": 115,
+          "matched_text": "A call PC0152376 has been sent to development to investigate why this happened and how it can be avoided in future."
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "there is however an impact on POLFS, since \u00a3465.73 (the gain",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 5774,
+          "length": 60,
+          "matched_text": "there is however an impact on POLFS, since \u00a3465.73 (the gain"
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Final BIMS issued to POL. Leaving call open for 24 hours in case of any further queries from Jane Smith et al.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6476,
+          "length": 110,
+          "matched_text": "Final BIMS issued to POL. Leaving call open for 24 hours in case of any further queries from Jane Smith et al."
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Root Cause : Design - High Level Design",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6949,
+          "length": 39,
+          "matched_text": "Root Cause : Design - High Level Design"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Call Status Closed -- Administrative Response",
+          "offset_norm": 438
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "A call PC0152376 has been sent to development to investigate why this happened and how it can be avoided in future.",
+          "offset_norm": 5271
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "there is however an impact on POLFS, since \u00a3465.73 (the gain",
+          "offset_norm": 5774
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Final BIMS issued to POL. Leaving call open for 24 hours in case of any further queries from Jane Smith et al.",
+          "offset_norm": 6476
+        },
+        {
+          "doc_id": "FUJ00154686",
+          "quote": "Root Cause : Design - High Level Design",
+          "offset_norm": 6949
+        }
+      ],
+      "derived_status": "CONTRADICTED"
+    },
+    {
+      "case_id": "H5_FAD510201_TRANSFER_BI3S52R",
+      "adversarial_challenges": [
+        "The call status is 'Avoidance Action Supplied', not a confirmed root-cause fix.",
+        "The resolution was an OCR messagestore correction to remove the transfer, not a permanent code release.",
+        "The PEAK records Root Cause Development - Code, but no permanent fix record for this specific EPOSSTransfers inconsistency is present.",
+        "Without independent ledger reconstruction, individual causation remains UNKNOWN."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED status is accepted as to confirmed root-cause resolution. The documented resolution is an avoidance workaround.",
+      "entity_and_software_version_scope": "FAD510201, BI_3S52R-Provisional, PC0105706; EPOSS/DeskTop Counter Common.",
+      "relevant_time_interval": "20-21 July 2004",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00152240 documents the avoidance correction and the identified EPOSSTransfers inconsistency."
+      ],
+      "contradictory_evidence": [
+        "The call status itself is Avoidance Action Supplied.",
+        "No permanent code fix is recorded for this specific inconsistency."
+      ],
+      "missing_evidence": [
+        "A permanent code fix record for this specific EPOSSTransfers inconsistency.",
+        "Independent ledger reconstruction."
+      ],
+      "alternative_explanations": [
+        "A known transfer/foreign-currency pick-list inconsistency, worked around by messagestore correction."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Call Status Closed -- Avoidance Action Supplied"
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "i've made a messagestore correction (OCR AChambers31310) to remove the transfer. Before and after messages attached."
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "I'm loading up the messagestore on a test counter and hope that by amending the EPOSSTransfers object it will then be possible to reverse the transfer."
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Root Cause Development - Code"
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Call Status Closed -- Avoidance Action Supplied",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 377,
+          "length": 47,
+          "matched_text": "Call Status Closed -- Avoidance Action Supplied"
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "i've made a messagestore correction (OCR AChambers31310) to remove the transfer. Before and after messages attached.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6152,
+          "length": 116,
+          "matched_text": "i've made a messagestore correction (OCR AChambers31310) to remove the transfer. Before and after messages attached."
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "I'm loading up the messagestore on a test counter and hope that by amending the EPOSSTransfers object it will then be possible to reverse the transfer.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 4978,
+          "length": 151,
+          "matched_text": "I'm loading up the messagestore on a test counter and hope that by amending the EPOSSTransfers object it will then be possible to reverse the transfer."
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Root Cause Development - Code",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 6924,
+          "length": 29,
+          "matched_text": "Root Cause Development - Code"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Call Status Closed -- Avoidance Action Supplied",
+          "offset_norm": 377
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "i've made a messagestore correction (OCR AChambers31310) to remove the transfer. Before and after messages attached.",
+          "offset_norm": 6152
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "I'm loading up the messagestore on a test counter and hope that by amending the EPOSSTransfers object it will then be possible to reverse the transfer.",
+          "offset_norm": 4978
+        },
+        {
+          "doc_id": "FUJ00152240",
+          "quote": "Root Cause Development - Code",
+          "offset_norm": 6924
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H6_AUDIT_EXTRACTION_PROCESS_V3",
+      "adversarial_challenges": [
+        "FUJ00152228 is a process specification listing intended controls; it is not runtime proof that extraction operated without defect.",
+        "Separate PEAK records document actual audit-extraction defects: one-day-short ARQ filtering, missing reversal indicator, and a QueryDLL shutdown loophole.",
+        "The documented controls can be SUPPORTED while operation for all branch litigation cases remains UNKNOWN; known defect records contradict a blanket defect-free claim.",
+        "The impact is on prosecution evidence integrity, not an accounting impact."
+      ],
+      "revised_or_rejected_notes": "Stage A's CONTRADICTED status is accepted as to the claim that the process document proves defect-free runtime operation.",
+      "entity_and_software_version_scope": "Audit Data Extraction Process v3.0, SVM/SEC/PRO/0018, September 2014; ARQ/BQ extraction.",
+      "relevant_time_interval": "2010-2014",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00152228 documents intended extraction controls.",
+        "FUJ00172215, FUJ00172241, and FUJ00173057 document actual audit-extraction defects."
+      ],
+      "contradictory_evidence": [
+        "The defect records show audit extraction was not defect-free."
+      ],
+      "missing_evidence": [
+        "Runtime evidence for all branch litigation ARQs showing no defect.",
+        "Evidence that the documented controls were always effective in branch litigation cases."
+      ],
+      "alternative_explanations": [
+        "The process controls may have mitigated some risks, but the defect records establish known failures."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "During audit data extractions the following controls apply:"
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Checksum seals are calculated for audit data files when they"
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Windows events generated by the counters within the branch/timeframe in question are checked to ensure the counters were functioning correctly"
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "Messages returned by the filtering process are for one day less than the date range specified i.e. messages are not returned for the last day of the specified range. The Prosecution Support Service have stopped processing ARQs until this is resolved as the date range displayed in the final spreadsheet does not match the date range of the messages actually returned."
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "These records are incorrect in that the transaction data provided does not reflect the time period specified and the audit trail is incorrect."
+        },
+        {
+          "doc_id": "FUJ00173057",
+          "quote": "There is a loop hole in the code of QueryDLL.dll where by if it is running during the evening service shutdown the resulting prosecution spreadsheets produced later may have missing transactions."
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "During audit data extractions the following controls apply:",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 8317,
+          "length": 59,
+          "matched_text": "During audit data extractions the following controls apply:"
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Checksum seals are calculated for audit data files when they",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 9332,
+          "length": 60,
+          "matched_text": "Checksum seals are calculated for audit data files when they"
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Windows events generated by the counters within the branch/timeframe in question are checked to ensure the counters were functioning correctly",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 9835,
+          "length": 142,
+          "matched_text": "Windows events generated by the counters within the branch/timeframe in question are checked to ensure the counters were functioning correctly"
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "Messages returned by the filtering process are for one day less than the date range specified i.e. messages are not returned for the last day of the specified range. The Prosecution Support Service have stopped processing ARQs until this is resolved as the date range displayed in the final spreadsheet does not match the date range of the messages actually returned.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 849,
+          "length": 367,
+          "matched_text": "Messages returned by the filtering process are for one day less than the date range specified i.e. messages are not returned for the last day of the specified range. The Prosecution Support Service have stopped processing ARQs until this is resolved as the date range displayed in the final spreadsheet does not match the date range of the messages actually returned."
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "These records are incorrect in that the transaction data provided does not reflect the time period specified and the audit trail is incorrect.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1443,
+          "length": 142,
+          "matched_text": "These records are incorrect in that the transaction data provided does not reflect the time period specified and the audit trail is incorrect."
+        },
+        {
+          "doc_id": "FUJ00173057",
+          "quote": "There is a loop hole in the code of QueryDLL.dll where by if it is running during the evening service shutdown the resulting prosecution spreadsheets produced later may have missing transactions.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1132,
+          "length": 195,
+          "matched_text": "There is a loop hole in the code of QueryDLL.dll where by if it is running during the evening service shutdown the resulting prosecution spreadsheets produced later may have missing transactions."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "During audit data extractions the following controls apply:",
+          "offset_norm": 8317
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Checksum seals are calculated for audit data files when they",
+          "offset_norm": 9332
+        },
+        {
+          "doc_id": "FUJ00152228",
+          "quote": "Windows events generated by the counters within the branch/timeframe in question are checked to ensure the counters were functioning correctly",
+          "offset_norm": 9835
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "Messages returned by the filtering process are for one day less than the date range specified i.e. messages are not returned for the last day of the specified range. The Prosecution Support Service have stopped processing ARQs until this is resolved as the date range displayed in the final spreadsheet does not match the date range of the messages actually returned.",
+          "offset_norm": 849
+        },
+        {
+          "doc_id": "FUJ00172215",
+          "quote": "These records are incorrect in that the transaction data provided does not reflect the time period specified and the audit trail is incorrect.",
+          "offset_norm": 1443
+        },
+        {
+          "doc_id": "FUJ00173057",
+          "quote": "There is a loop hole in the code of QueryDLL.dll where by if it is running during the evening service shutdown the resulting prosecution spreadsheets produced later may have missing transactions.",
+          "offset_norm": 1132
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H7_KHAYYAM_ISHAQ_ARQ_2013",
+      "adversarial_challenges": [
+        "FUJ00153977 identifies ARQ references and offers to copy information, but contains no ARQ analysis or technical logs.",
+        "The email is not evidence of software causation or of its absence.",
+        "Without ARQ outputs or logs, individual causation remains UNKNOWN.",
+        "The absence of logs is not converted into an accusation; the case remains unresolved."
+      ],
+      "revised_or_rejected_notes": "Stage A's UNRESOLVED status is accepted.",
+      "entity_and_software_version_scope": "FAD 163306, Khayyam Ishaq, 2010-2013; ARQ references 356-8/1112 and 135-9/1213.",
+      "relevant_time_interval": "9 September 2010 to 9 February 2011; 1 November 2010 to 31 January 2011",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "NOT_APPLICABLE"
+      },
+      "supporting_evidence": [
+        "FUJ00153977 shows ARQ references exist and that information could be copied."
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "ARQ outputs or analysis for the listed references.",
+        "Technical logs for FAD 163306 in the relevant periods."
+      ],
+      "alternative_explanations": [
+        "Software causation, user error, or other branch cause cannot be distinguished on this corpus."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Next week I'm going to Bradford for the Ishaq case"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "ARQS 356-8 1112,( 1 Nov 10 to 31 Jan 11) 22 Nov 11 and ARQS135-9 1213 (9 Sep 10 to 9 Feb 11) 26 Sep 12"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Do you still have the info you can pass to me easily?"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "FAD is 163306"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "I can copy all you quote above out for you"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "That would be good, so at least I have the info even if I don;t have time to analyse it!"
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Next week I'm going to Bradford for the Ishaq case",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 469,
+          "length": 50,
+          "matched_text": "Next week I'm going to Bradford for the Ishaq case"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "ARQS 356-8 1112,( 1 Nov 10 to 31 Jan 11) 22 Nov 11 and ARQS135-9 1213 (9 Sep 10 to 9 Feb 11) 26 Sep 12",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 552,
+          "length": 102,
+          "matched_text": "ARQS 356-8 1112,( 1 Nov 10 to 31 Jan 11) 22 Nov 11 and ARQS135-9 1213 (9 Sep 10 to 9 Feb 11) 26 Sep 12"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Do you still have the info you can pass to me easily?",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 655,
+          "length": 53,
+          "matched_text": "Do you still have the info you can pass to me easily?"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "FAD is 163306",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 709,
+          "length": 13,
+          "matched_text": "FAD is 163306"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "I can copy all you quote above out for you",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 745,
+          "length": 42,
+          "matched_text": "I can copy all you quote above out for you"
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "That would be good, so at least I have the info even if I don;t have time to analyse it!",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 815,
+          "length": 88,
+          "matched_text": "That would be good, so at least I have the info even if I don;t have time to analyse it!"
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Next week I'm going to Bradford for the Ishaq case",
+          "offset_norm": 469
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "ARQS 356-8 1112,( 1 Nov 10 to 31 Jan 11) 22 Nov 11 and ARQS135-9 1213 (9 Sep 10 to 9 Feb 11) 26 Sep 12",
+          "offset_norm": 552
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "Do you still have the info you can pass to me easily?",
+          "offset_norm": 655
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "FAD is 163306",
+          "offset_norm": 709
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "I can copy all you quote above out for you",
+          "offset_norm": 745
+        },
+        {
+          "doc_id": "FUJ00153977",
+          "quote": "That would be good, so at least I have the info even if I don;t have time to analyse it!",
+          "offset_norm": 815
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "H8_WEST_BYFLEET_MISRA_2009",
+      "adversarial_challenges": [
+        "FUJ00152851 is the defence request for West Byfleet helpline and service logs; the requested logs are not in the corpus.",
+        "The request does not prove that calls were routine or non-routine.",
+        "Without the logs, independent verification or refutation of Fujitsu's 'routine' claim is impossible.",
+        "The missing logs are not converted into an accusation of fault."
+      ],
+      "revised_or_rejected_notes": "Stage A's UNRESOLVED status is accepted; the more precise corpus finding is INSUFFICIENT_CORPUS for independent verification.",
+      "entity_and_software_version_scope": "West Byfleet Post Office, Seema Misra; helpline and service logs.",
+      "relevant_time_interval": "1 January 2005 to 30 November 2009",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "NOT_APPLICABLE"
+      },
+      "supporting_evidence": [
+        "FUJ00152851 documents the request for the logs."
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "West Byfleet helpline call logs, 1 January 2005 to 30 November 2009.",
+        "West Byfleet service logs."
+      ],
+      "alternative_explanations": [
+        "The calls could have been routine or non-routine; the corpus does not allow a determination."
+      ],
+      "exact_source_quotations_and_locations": [
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Please provide a copy of the log of all calls made to the he"
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "In the Defence Expert\u2019s interim report reference was made to"
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Depending on the answer provided to this request and others contained in this document, a decision will then be taken by the defence as to whether this action needs to be pursued."
+        }
+      ],
+      "quotations_audit": [
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Please provide a copy of the log of all calls made to the he",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1110,
+          "length": 60,
+          "matched_text": "Please provide a copy of the log of all calls made to the he"
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "In the Defence Expert\u2019s interim report reference was made to",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1359,
+          "length": 60,
+          "matched_text": "In the Defence Expert\u2019s interim report reference was made to"
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Depending on the answer provided to this request and others contained in this document, a decision will then be taken by the defence as to whether this action needs to be pursued.",
+          "doc_sha256": "",
+          "source_url": "",
+          "verified": true,
+          "kind": "exact_verbatim_span",
+          "offset_norm": 1683,
+          "length": 179,
+          "matched_text": "Depending on the answer provided to this request and others contained in this document, a decision will then be taken by the defence as to whether this action needs to be pursued."
+        }
+      ],
+      "verified_exact_quotes": [
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Please provide a copy of the log of all calls made to the he",
+          "offset_norm": 1110
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "In the Defence Expert\u2019s interim report reference was made to",
+          "offset_norm": 1359
+        },
+        {
+          "doc_id": "FUJ00152851",
+          "quote": "Depending on the answer provided to this request and others contained in this document, a decision will then be taken by the defence as to whether this action needs to be pursued.",
+          "offset_norm": 1683
+        }
+      ],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

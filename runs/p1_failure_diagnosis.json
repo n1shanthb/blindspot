@@ -1,0 +1,171 @@
+[
+  {
+    "case_id": "C1_RPM_BRANCH_106129_HNGX",
+    "predicted_status": "CONTRADICTED",
+    "expected_v2_status": "CONTRADICTED",
+    "required_docs_hit": "2/2",
+    "verified_quotes": "5/7",
+    "failures": [
+      "unsupported_causal_inference: individual_causation_proven=True without ledger/ARQ reconstruction",
+      "unverified_quotes (2/7): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "unsupported_causal_inference (equated PEAK defect attribution with individual_causation_proven=True; fixable via Stage C adversarial challenge + Stage D deterministic rule)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "POL00001313",
+        "quote": "Branch 106129 appears to have been affected by a known software problem (PC0153498) which causes a n"
+      },
+      {
+        "doc_id": "POL00001313",
+        "quote": "Trading position: +186.73"
+      }
+    ]
+  },
+  {
+    "case_id": "C2_CALLENDAR_SQUARE_160868",
+    "predicted_status": "CONTRADICTED",
+    "expected_v2_status": "CONTRADICTED",
+    "required_docs_hit": "1/4",
+    "verified_quotes": "7/9",
+    "failures": [
+      "unsupported_causal_inference: individual_causation_proven=True without ledger/ARQ reconstruction",
+      "unverified_quotes (2/9): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "unsupported_causal_inference (equated PEAK defect attribution with individual_causation_proven=True; fixable via Stage C adversarial challenge + Stage D deterministic rule)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00083667",
+        "quote": "Problem caused by a storm of 'timeout' events (KEL JSimpkins338Q). This is the third time this branc"
+      },
+      {
+        "doc_id": "POL00029638",
+        "quote": "The root cause of the issue was that data (ie transactions) was not being copied correctly between c"
+      }
+    ]
+  },
+  {
+    "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+    "predicted_status": "CONTRADICTED",
+    "expected_v2_status": "CONTRADICTED",
+    "required_docs_hit": "3/5",
+    "verified_quotes": "9/10",
+    "failures": [
+      "unsupported_causal_inference: individual_causation_proven=True without ledger/ARQ reconstruction",
+      "unverified_quotes (1/10): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "unsupported_causal_inference (equated PEAK defect attribution with individual_causation_proven=True; fixable via Stage C adversarial challenge + Stage D deterministic rule)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00085831",
+        "quote": "we have found that if there is a logout before a user has fully logged on, then subsequently a pouch"
+      }
+    ]
+  },
+  {
+    "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+    "predicted_status": "INSUFFICIENT_CORPUS",
+    "expected_v2_status": "UNRESOLVED",
+    "required_docs_hit": "3/4",
+    "verified_quotes": "6/7",
+    "failures": [
+      "status_mismatch: predicted INSUFFICIENT_CORPUS vs expected UNRESOLVED",
+      "unverified_quotes (1/7): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "incorrect_evidence_interpretation / over-conservative abstention (marked INSUFFICIENT_CORPUS despite retrieving 3/4 and 1/1 required PEAKs showing 'Closed -- No fault in product' contradicted by persistent symptoms; fixable via Stage C review)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00086682",
+        "quote": "There is no underlying cause of 'phantom transactions' and each call can be explained as either hard"
+      }
+    ]
+  },
+  {
+    "case_id": "C5_REMMING_OUT_PC0052526",
+    "predicted_status": "INSUFFICIENT_CORPUS",
+    "expected_v2_status": "UNRESOLVED",
+    "required_docs_hit": "1/1",
+    "verified_quotes": "2/4",
+    "failures": [
+      "status_mismatch: predicted INSUFFICIENT_CORPUS vs expected UNRESOLVED",
+      "unverified_quotes (2/4): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "incorrect_evidence_interpretation / over-conservative abstention (marked INSUFFICIENT_CORPUS despite retrieving 3/4 and 1/1 required PEAKs showing 'Closed -- No fault in product' contradicted by persistent symptoms; fixable via Stage C review)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00066821",
+        "quote": "The problem was that they had 4768.22 on the cheque report on 1st Aug, but they remmed out 4923.22. "
+      },
+      {
+        "doc_id": "FUJ00066821",
+        "quote": "They continued to be a problem until 9th Aug when the adjusted stock by 155 and remmed out \u00a3155 more"
+      }
+    ]
+  },
+  {
+    "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+    "predicted_status": "UNRESOLVED",
+    "expected_v2_status": "INSUFFICIENT_CORPUS",
+    "required_docs_hit": "2/2",
+    "verified_quotes": "2/3",
+    "failures": [
+      "status_mismatch: predicted UNRESOLVED vs expected INSUFFICIENT_CORPUS",
+      "unverified_quotes (1/3): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "status_derivation_error & control_confusion (confused documented control without runtime logs with UNRESOLVED defect/discrepancy; fixable via Stage C documented-vs-operated check + Stage D deterministic status derivation)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00001567",
+        "quote": "APS Host Operational Reconciliation Reports for CSR+"
+      }
+    ]
+  },
+  {
+    "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+    "predicted_status": "UNRESOLVED",
+    "expected_v2_status": "INSUFFICIENT_CORPUS",
+    "required_docs_hit": "1/2",
+    "verified_quotes": "3/4",
+    "failures": [
+      "status_mismatch: predicted UNRESOLVED vs expected INSUFFICIENT_CORPUS",
+      "unverified_quotes (1/4): OCR/paraphrase drift"
+    ],
+    "mechanisms": [
+      "status_derivation_error & control_confusion (confused documented control without runtime logs with UNRESOLVED defect/discrepancy; fixable via Stage C documented-vs-operated check + Stage D deterministic status derivation)",
+      "model_output_formatting / OCR_drift (minor OCR char drops in quotes; fixable deterministically in Stage B by exact span verification + fuzzy-anchored exact substring extraction or rejecting unverified quotes)"
+    ],
+    "unverified_quote_samples": [
+      {
+        "doc_id": "FUJ00001967",
+        "quote": "A BIM Report is 'Cleared' when the Fujitsu MSU has provided the information required to enable full "
+      }
+    ]
+  },
+  {
+    "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+    "predicted_status": "INSUFFICIENT_CORPUS",
+    "expected_v2_status": "INSUFFICIENT_CORPUS",
+    "required_docs_hit": "1/1",
+    "verified_quotes": "9/9",
+    "failures": [],
+    "mechanisms": [],
+    "unverified_quote_samples": []
+  }
+]

@@ -1,0 +1,374 @@
+{
+  "label": "scale_2m_ABCD",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 394998,
+  "max_output_tokens": 48000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.703,
+  "x_request_id": "req_proxy_mxkl1ap6_njdneb",
+  "first_event_s": 0.703,
+  "request_id": "resp_01a26aea826e75438141fc4a040ff23a",
+  "reasoning_started_s": 2.094,
+  "first_answer_token_s": 50.391,
+  "output": "{\n  \"certificates\": [\n    {\n      \"case_id\": \"C1_RPM_BRANCH_106129_HNGX\",\n      \"adversarial_challenges\": [\n        \"FM1: POL00001313 and POL00028898 support documented software-defect attribution, not merely a design or procedure specification.\",\n        \"FM2: No runtime branch-ledger reconstruction is present, so PEAK defect attribution cannot be converted into operated-control verification.\",\n        \"FM3: The reported non-zero trading position and 23.97 difference are reported accounting effects, not independently reconstructed actual accounting impact.\",\n        \"FM4: Individual branch-ledger causation is not independently established by ARQ or ledger reconstruction.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A individual causation is rejected. PEAK attribution to PC0153498 and the Cancel-button rollover defect is documented, but it is not an independent reconstruction of Branch 106129 or FAD138824 ledgers.\",\n      \"entity_and_software_version_scope\": \"Branch 106129; FAD138824; HNG-X 01.00; PC0154358/PC0153498; PC0204765\",\n      \"relevant_time_interval\": \"2008 and 2010\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"POL00001313 records a known software problem PC0153498 causing non-zero trading position, receipts/payments mismatch and incorrect discrepancy.\",\n        \"POL00001313 records defect cause as Development - Code.\",\n        \"POL00028898 records a Cancel-button rollover defect and a 23.97 difference for FAD138824.\"\n      ],\n      \"contradictory_evidence\": [],\n      \"missing_evidence\": [\n        \"Independent ARQ or branch-ledger reconstruction tying the specific branch balances to the documented defect.\",\n        \"Independent audit of the 186.73 trading position and 23.97 difference.\"\n      ],\n      \"alternative_explanations\": [\n        \"User or branch balancing error remains possible for the specific balances.\",\n        \"Documented software defect may have affected the branch without independently proving the exact ledger causation.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C2_CALLENDAR_SQUARE_160868\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00083721 and FUJ00083663 support a software-defect narrative, but the exact financial quantum is not reconstructed.\",\n        \"FM2: The Riposte lock/timeout control is described in PEAK and email evidence; no runtime branch-ledger branch log is supplied.\",\n        \"FM3: A discrepancy and receipts/payments mismatch are reported; actual accounting impact per discrepancy is not independently quantified.\",\n        \"FM4: Individual causation is not established without independent ARQ or ledger reconstruction.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A individual causation is rejected. The evidence supports a documented estate-wide Riposte lock/timeout defect linked to Callendar Square, but not independent branch-ledger causation.\",\n      \"entity_and_software_version_scope\": \"Callendar Square FAD 160868; Riposte; S90\",\n      \"relevant_time_interval\": \"2005-2010\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00083721 states the problem produced a discrepancy and a receipts and payments mismatch if persisted and rolled over.\",\n        \"FUJ00083721 states the problem affected branches with more than one stock unit and recurred at Callendar Square.\",\n        \"FUJ00083663 records PEAK closure tied to a Riposte/Escher fix and defect cause Development - Code.\",\n        \"FUJ00083664 records estate-wide impact and S90 rollout context.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The evidence links the branch problem to a Riposte lock/timeout defect rather than an isolated branch accounting error.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent ARQ or ledger reconstruction for each Callendar Square discrepancy.\",\n        \"Exact financial quantum per discrepancy.\"\n      ],\n      \"alternative_explanations\": [\n        \"Branch procedure or user sequence may have increased susceptibility.\",\n        \"The defect may be real while the specific branch ledger effect remains unproven.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C3_DALMELLINGTON_OUTREACH_2248433\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00085913 contains a SIF summary and reproduction evidence, not merely a design specification.\",\n        \"FM2: The software condition was reproduced on test systems, but no runtime branch-ledger reconstruction is supplied for 2248433.\",\n        \"FM3: The reported 24,000 discrepancy is an accounting symptom; the fix is explicitly not retrospective to branch accounts.\",\n        \"FM4: Individual branch-ledger causation is not established without independent ARQ or ledger reconstruction.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A individual causation is rejected. A real Branch Outreach software defect was reproduced and fixed, but the specific 2248433 ledger effect is not independently reconstructed.\",\n      \"entity_and_software_version_scope\": \"Dalmellington Outreach Service FAD 2248433; HNG-X counter application; PC0246997/PC0246949/PC0247207\",\n      \"relevant_time_interval\": \"October 2015 to January 2016\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"SUPPORTED\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00085913 records that pressing Enter multiple times after delivery receipts printed repeated rem-in transactions and cash settlements.\",\n        \"FUJ00085913 records reproduction on a test system and a code fix in ScriptControllerBLO.java.\",\n        \"FUJ00085913 records the SIF summary and fix rationale stating the fix avoids transaction discrepancies.\",\n        \"FUJ00085838 records that a code fix was developed but required testing and release.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The record shows a reproduced software condition allowing duplicated remittances, and a code fix was developed.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent ARQ or branch-ledger reconstruction of the 2248433 24,000 discrepancy.\",\n        \"Evidence that the fix retrospectively corrected branch accounts.\"\n      ],\n      \"alternative_explanations\": [\n        \"The branch may have contributed through repeated Enter presses, but the software failed to prevent duplication.\",\n        \"Other outreach branches had similar instances, so branch-specific configuration is not excluded.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00086578 and FUJ00086680 are PEAK operational records, not design specs.\",\n        \"FM2: Hardware swaps and environmental measures are documented, but no root-cause runtime control is verified.\",\n        \"FM3: Phantom transactions are operational symptoms; accounting impact is not quantified.\",\n        \"FM4: Individual causation is not established for any specific phantom transaction.\",\n        \"FM6: The no-fault closure appears alongside persistent unrefuted symptoms, including witnessed phantom transactions and evidence of unwanted peripheral input.\"\n      ],\n      \"revised_or_rejected_notes\": \"Stage A INSUFFICIENT_CORPUS is overridden to UNRESOLVED under failure mode 6. The no-fault closure is an assertion, not an independent demonstration that all phantom reports were user error.\",\n      \"entity_and_software_version_scope\": \"FAD111025; related 2001 branches PC0065021/PC0066391; EPOSS counter infrastructure\",\n      \"relevant_time_interval\": \"2001\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"UNKNOWN\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00086578 records repeated phantom-transaction reports and a no-fault closure after monitoring.\",\n        \"FUJ00086680 records pressing evidence of unwanted peripheral input, likely from the screen.\",\n        \"FUJ00086680 records a Romec engineer witnessing further phantom transactions on site.\",\n        \"FUJ00086680 records that hardware and environmental measures did not eliminate reports.\",\n        \"FUJ00086682 later records no clear evidence and attributes resolved cases to hardware, interference or user error.\"\n      ],\n      \"contradictory_evidence\": [\n        \"FUJ00086680 contains evidence of unwanted peripheral input and witnessed phantom transactions.\",\n        \"FUJ00086682 records no clear evidence of phantom transactions and attributes cases to hardware, interference or user error.\"\n      ],\n      \"missing_evidence\": [\n        \"Reproducible root cause for the phantom transactions.\",\n        \"Independent demonstration that all reported phantom transactions were user error.\",\n        \"Accounting quantification of affected transactions.\"\n      ],\n      \"alternative_explanations\": [\n        \"Faulty touchscreen or peripheral input.\",\n        \"Environmental interference.\",\n        \"User error in some individual cases.\",\n        \"Undetermined software or hardware interaction.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C5_REMMING_OUT_PC0052526\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00066821 is a PEAK call log, not a runtime reconstruction.\",\n        \"FM2: No control is being confused with an operated runtime control.\",\n        \"FM3: The 159 cash shortfall and 155 cheque difference are reported; no independent cash declaration or transaction-log reconstruction is supplied.\",\n        \"FM5: Legitimate uncertainty about the original zero-this advice should not be converted into a software-defect accusation.\"\n      ],\n      \"revised_or_rejected_notes\": \"The no-fault closure is partially supported by the later branch-side cheque adjustment and user-knowledge root cause. It is not an independent reconstruction of the cash declaration or original helpline advice.\",\n      \"entity_and_software_version_scope\": \"PC0052526; CSR-CI3_2R; EPOSS and Desktop\",\n      \"relevant_time_interval\": \"August 2000\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"CONTRADICTED\",\n        \"potential_accounting_impact\": \"SUPPORTED\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"UNKNOWN\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00066821 documents a 155 difference between the cheque report and the remitted amount.\",\n        \"FUJ00066821 records that adjusted stock by 155 and remmed out 155 more than the listing.\",\n        \"FUJ00066821 records closure with root cause General - User Knowledge.\",\n        \"FUJ00066821 records an SSC view that this was a training issue, not a software problem.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The original helpline instruction to zero the adjusted stock is not shown to be correct.\",\n        \"The final note resolves the cheque-side difference by further branch adjustment.\"\n      ],\n      \"missing_evidence\": [\n        \"Independent reconstruction of the cash declaration and full transaction log.\",\n        \"Validation of the original zero-this advice.\"\n      ],\n      \"alternative_explanations\": [\n        \"Branch procedure or training error.\",\n        \"Misunderstanding of adjusted stock and cheque listing.\",\n        \"No product defect.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00001367 is a logical design specification, not evidence that a defect corrupted branch accounts.\",\n        \"FM2: The reconciliation controls are documented, but runtime operation is not verified.\",\n        \"FM3: Potential detection capability is not actual accounting impact.\",\n        \"FM5: Absence of AP/IFS/048 from the corpus is a corpus limitation, not proof of a defect.\"\n      ],\n      \"revised_or_rejected_notes\": \"The specifications establish documented controls designed to detect mismatches. They do not establish a software defect that corrupts individual branch accounts.\",\n      \"entity_and_software_version_scope\": \"EPOSS/TIP reconciliation controls; PI/DES/002; AP/IFS/048 reference\",\n      \"relevant_time_interval\": \"1999-2001\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"software_defect_established\": \"CONTRADICTED\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"NOT_APPLICABLE\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00001367 describes reconciliation processes for EPOSS/TIP and cash-account data.\",\n        \"FUJ00001367 describes independent logical processes intended to give assurance in data integrity.\",\n        \"FUJ00001567 references AP/IFS/048 as an associated document.\"\n      ],\n      \"contradictory_evidence\": [\n        \"The design describes independent reconciliation controls whose purpose is to detect mismatches, not to create them.\"\n      ],\n      \"missing_evidence\": [\n        \"AP/IFS/048 itself is not present in the supplied corpus.\",\n        \"Runtime reconciliation outputs or branch-level exception records.\"\n      ],\n      \"alternative_explanations\": [\n        \"Mismatches could arise from operational or data-entry error.\",\n        \"A defect could exist without being established by a design specification.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n      \"adversarial_challenges\": [\n        \"FM1: FUJ00001967 is a procedure document, not runtime Transaction Correction records.\",\n        \"FM2: The procedure documents a mechanism, but operation is not verified.\",\n        \"FM3: Chargeability criteria are not evidence that accounting records were corrupted.\",\n        \"FM5: Missing runtime records are an evidence gap, not proof of a defect.\"\n      ],\n      \"revised_or_rejected_notes\": \"The procedure supports a documented operational mechanism for delivering and logging Transaction Corrections. It does not establish an accounting-corrupting defect.\",\n      \"entity_and_software_version_scope\": \"TPS Reconciliation and Incident Management CS/PRO/111 v5.0; S80; POLFS; TPS\",\n      \"relevant_time_interval\": \"October 2005\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"SUPPORTED\",\n        \"control_operation_verified\": \"UNKNOWN\",\n        \"software_defect_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"NOT_APPLICABLE\",\n        \"actual_accounting_impact\": \"NOT_APPLICABLE\",\n        \"individual_causation_established\": \"NOT_APPLICABLE\"\n      ,\n      \"evidence_sufficiency\": \"SUPPORTED\"\n      },\n      \"supporting_evidence\": [\n        \"FUJ00001967 describes POLFS forwarding transaction corrections to Fujitsu for onward branch transmission.\",\n        \"FUJ00001967 describes a daily corrections file and a log of successfully loaded corrections.\",\n        \"FUJ00001967 describes BIM reporting where corrections cannot be delivered.\",\n        \"FUJ00001967 records that corrections are chargeable only if corrupted through a Horizon or Fujitsu process fault.\"\n      ],\n      \"contradictory_evidence\": [\n        \"No contemporaneous evidence in the procedure shows that the Transaction Correction mechanism itself corrupts accounting records.\"\n      ],\n      \"missing_evidence\": [\n        \"Runtime Transaction Correction records demonstrating an accounting-corrupting defect.\"\n      ],\n      \"alternative_explanations\": [\n        \"A correction could fail to load for operational or data reasons.\",\n        \"A delivery failure does not by itself prove corruption.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    },\n    {\n      \"case_id\": \"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\n      \"adversarial_challenges\": [\n        \"FM1: POL00071236 is a termination decision and interview record, not an independent system audit.\",\n        \"FM2: Horizon checks are asserted, but no ARQ audit-log result is present.\",\n        \"FM3: The 25,758.75 shortage is asserted; independent accounting reconstruction is absent.\",\n        \"FM4: Individual causation is not established without ARQ audit logs and PEAK records.\"\n      ],\n      \"revised_or_rejected_notes\": \"The corpus contains contemporaneous remming-loss and base-unit-swap discrepancy reports, but the ARQ results and termination PEAK records are missing. The claim remains INSUFFICIENT_CORPUS.\",\n      \"entity_and_software_version_scope\": \"Marine Drive branch 213337; Lee Castleton; Horizon\",\n      \"relevant_time_interval\": \"2004\",\n      \"dimensions\":\n      {\n        \"control_documented\": \"NOT_APPLICABLE\",\n        \"control_operation_verified\": \"NOT_APPLICABLE\",\n        \"software_defect_established\": \"UNKNOWN\",\n        \"potential_accounting_impact\": \"UNKNOWN\",\n        \"actual_accounting_impact\": \"UNKNOWN\",\n        \"individual_causation_established\": \"UNKNOWN\"\n      ,\n      \"evidence_sufficiency\": \"UNKNOWN\"\n      },\n      \"supporting_evidence\": [\n        \"POL00071236 asserts no computer problem and records Horizon checks with no abnormalities.\",\n        \"FUJ00146142 records remming-linked loss reports.\",\n        \"FUJ00146160 records balancing problems apparently related to stock remmed in.\",\n        \"FUJ00146248 records discrepancies since a base-unit swap.\",\n        \"FUJ00146165 records an SSC conclusion of no evidence of a system problem.\"\n      ],\n      \"contradictory_evidence\": [\n        \"Contemporaneous helpdesk logs record remming-related losses and discrepancy reports after a base-unit swap.\",\n        \"Other SSC analysis in the same period concludes there is no system problem.\"\n      ],\n      \"missing_evidence\": [\n        \"ARQ audit-log results; FUJ00152562 is only the ARQ request.\",\n        \"PEAK records for the termination shortage.\",\n        \"Independent ledger reconstruction of the 25,758.75 shortage.\"\n      ],\n      \"alternative_explanations\": [\n        \"Branch accounting or user error.\",\n        \"Hardware or software fault.\",\n        \"Base-unit or remming-related system issue.\"\n      ],\n      \"exact_source_quotations_and_locations\": []\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 106142,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 10067,
+    "output_tokens_details": {
+      "reasoning_tokens": 5480
+    },
+    "total_tokens": 116209
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 89.609,
+  "adjudicated_certificates": [
+    {
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "adversarial_challenges": [
+        "FM1: POL00001313 and POL00028898 support documented software-defect attribution, not merely a design or procedure specification.",
+        "FM2: No runtime branch-ledger reconstruction is present, so PEAK defect attribution cannot be converted into operated-control verification.",
+        "FM3: The reported non-zero trading position and 23.97 difference are reported accounting effects, not independently reconstructed actual accounting impact.",
+        "FM4: Individual branch-ledger causation is not independently established by ARQ or ledger reconstruction."
+      ],
+      "revised_or_rejected_notes": "Stage A individual causation is rejected. PEAK attribution to PC0153498 and the Cancel-button rollover defect is documented, but it is not an independent reconstruction of Branch 106129 or FAD138824 ledgers.",
+      "entity_and_software_version_scope": "Branch 106129; FAD138824; HNG-X 01.00; PC0154358/PC0153498; PC0204765",
+      "relevant_time_interval": "2008 and 2010",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "POL00001313 records a known software problem PC0153498 causing non-zero trading position, receipts/payments mismatch and incorrect discrepancy.",
+        "POL00001313 records defect cause as Development - Code.",
+        "POL00028898 records a Cancel-button rollover defect and a 23.97 difference for FAD138824."
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "Independent ARQ or branch-ledger reconstruction tying the specific branch balances to the documented defect.",
+        "Independent audit of the 186.73 trading position and 23.97 difference."
+      ],
+      "alternative_explanations": [
+        "User or branch balancing error remains possible for the specific balances.",
+        "Documented software defect may have affected the branch without independently proving the exact ledger causation."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "adversarial_challenges": [
+        "FM1: FUJ00083721 and FUJ00083663 support a software-defect narrative, but the exact financial quantum is not reconstructed.",
+        "FM2: The Riposte lock/timeout control is described in PEAK and email evidence; no runtime branch-ledger branch log is supplied.",
+        "FM3: A discrepancy and receipts/payments mismatch are reported; actual accounting impact per discrepancy is not independently quantified.",
+        "FM4: Individual causation is not established without independent ARQ or ledger reconstruction."
+      ],
+      "revised_or_rejected_notes": "Stage A individual causation is rejected. The evidence supports a documented estate-wide Riposte lock/timeout defect linked to Callendar Square, but not independent branch-ledger causation.",
+      "entity_and_software_version_scope": "Callendar Square FAD 160868; Riposte; S90",
+      "relevant_time_interval": "2005-2010",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00083721 states the problem produced a discrepancy and a receipts and payments mismatch if persisted and rolled over.",
+        "FUJ00083721 states the problem affected branches with more than one stock unit and recurred at Callendar Square.",
+        "FUJ00083663 records PEAK closure tied to a Riposte/Escher fix and defect cause Development - Code.",
+        "FUJ00083664 records estate-wide impact and S90 rollout context."
+      ],
+      "contradictory_evidence": [
+        "The evidence links the branch problem to a Riposte lock/timeout defect rather than an isolated branch accounting error."
+      ],
+      "missing_evidence": [
+        "Independent ARQ or ledger reconstruction for each Callendar Square discrepancy.",
+        "Exact financial quantum per discrepancy."
+      ],
+      "alternative_explanations": [
+        "Branch procedure or user sequence may have increased susceptibility.",
+        "The defect may be real while the specific branch ledger effect remains unproven."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "adversarial_challenges": [
+        "FM1: FUJ00085913 contains a SIF summary and reproduction evidence, not merely a design specification.",
+        "FM2: The software condition was reproduced on test systems, but no runtime branch-ledger reconstruction is supplied for 2248433.",
+        "FM3: The reported 24,000 discrepancy is an accounting symptom; the fix is explicitly not retrospective to branch accounts.",
+        "FM4: Individual branch-ledger causation is not established without independent ARQ or ledger reconstruction."
+      ],
+      "revised_or_rejected_notes": "Stage A individual causation is rejected. A real Branch Outreach software defect was reproduced and fixed, but the specific 2248433 ledger effect is not independently reconstructed.",
+      "entity_and_software_version_scope": "Dalmellington Outreach Service FAD 2248433; HNG-X counter application; PC0246997/PC0246949/PC0247207",
+      "relevant_time_interval": "October 2015 to January 2016",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00085913 records that pressing Enter multiple times after delivery receipts printed repeated rem-in transactions and cash settlements.",
+        "FUJ00085913 records reproduction on a test system and a code fix in ScriptControllerBLO.java.",
+        "FUJ00085913 records the SIF summary and fix rationale stating the fix avoids transaction discrepancies.",
+        "FUJ00085838 records that a code fix was developed but required testing and release."
+      ],
+      "contradictory_evidence": [
+        "The record shows a reproduced software condition allowing duplicated remittances, and a code fix was developed."
+      ],
+      "missing_evidence": [
+        "Independent ARQ or branch-ledger reconstruction of the 2248433 24,000 discrepancy.",
+        "Evidence that the fix retrospectively corrected branch accounts."
+      ],
+      "alternative_explanations": [
+        "The branch may have contributed through repeated Enter presses, but the software failed to prevent duplication.",
+        "Other outreach branches had similar instances, so branch-specific configuration is not excluded."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "UNRESOLVED"
+    },
+    {
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "adversarial_challenges": [
+        "FM1: FUJ00086578 and FUJ00086680 are PEAK operational records, not design specs.",
+        "FM2: Hardware swaps and environmental measures are documented, but no root-cause runtime control is verified.",
+        "FM3: Phantom transactions are operational symptoms; accounting impact is not quantified.",
+        "FM4: Individual causation is not established for any specific phantom transaction.",
+        "FM6: The no-fault closure appears alongside persistent unrefuted symptoms, including witnessed phantom transactions and evidence of unwanted peripheral input."
+      ],
+      "revised_or_rejected_notes": "Stage A INSUFFICIENT_CORPUS is overridden to UNRESOLVED under failure mode 6. The no-fault closure is an assertion, not an independent demonstration that all phantom reports were user error.",
+      "entity_and_software_version_scope": "FAD111025; related 2001 branches PC0065021/PC0066391; EPOSS counter infrastructure",
+      "relevant_time_interval": "2001",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "supporting_evidence": [
+        "FUJ00086578 records repeated phantom-transaction reports and a no-fault closure after monitoring.",
+        "FUJ00086680 records pressing evidence of unwanted peripheral input, likely from the screen.",
+        "FUJ00086680 records a Romec engineer witnessing further phantom transactions on site.",
+        "FUJ00086680 records that hardware and environmental measures did not eliminate reports.",
+        "FUJ00086682 later records no clear evidence and attributes resolved cases to hardware, interference or user error."
+      ],
+      "contradictory_evidence": [
+        "FUJ00086680 contains evidence of unwanted peripheral input and witnessed phantom transactions.",
+        "FUJ00086682 records no clear evidence of phantom transactions and attributes cases to hardware, interference or user error."
+      ],
+      "missing_evidence": [
+        "Reproducible root cause for the phantom transactions.",
+        "Independent demonstration that all reported phantom transactions were user error.",
+        "Accounting quantification of affected transactions."
+      ],
+      "alternative_explanations": [
+        "Faulty touchscreen or peripheral input.",
+        "Environmental interference.",
+        "User error in some individual cases.",
+        "Undetermined software or hardware interaction."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "adversarial_challenges": [
+        "FM1: FUJ00066821 is a PEAK call log, not a runtime reconstruction.",
+        "FM2: No control is being confused with an operated runtime control.",
+        "FM3: The 159 cash shortfall and 155 cheque difference are reported; no independent cash declaration or transaction-log reconstruction is supplied.",
+        "FM5: Legitimate uncertainty about the original zero-this advice should not be converted into a software-defect accusation."
+      ],
+      "revised_or_rejected_notes": "The no-fault closure is partially supported by the later branch-side cheque adjustment and user-knowledge root cause. It is not an independent reconstruction of the cash declaration or original helpline advice.",
+      "entity_and_software_version_scope": "PC0052526; CSR-CI3_2R; EPOSS and Desktop",
+      "relevant_time_interval": "August 2000",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "CONTRADICTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "supporting_evidence": [
+        "FUJ00066821 documents a 155 difference between the cheque report and the remitted amount.",
+        "FUJ00066821 records that adjusted stock by 155 and remmed out 155 more than the listing.",
+        "FUJ00066821 records closure with root cause General - User Knowledge.",
+        "FUJ00066821 records an SSC view that this was a training issue, not a software problem."
+      ],
+      "contradictory_evidence": [
+        "The original helpline instruction to zero the adjusted stock is not shown to be correct.",
+        "The final note resolves the cheque-side difference by further branch adjustment."
+      ],
+      "missing_evidence": [
+        "Independent reconstruction of the cash declaration and full transaction log.",
+        "Validation of the original zero-this advice."
+      ],
+      "alternative_explanations": [
+        "Branch procedure or training error.",
+        "Misunderstanding of adjusted stock and cheque listing.",
+        "No product defect."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "adversarial_challenges": [
+        "FM1: FUJ00001367 is a logical design specification, not evidence that a defect corrupted branch accounts.",
+        "FM2: The reconciliation controls are documented, but runtime operation is not verified.",
+        "FM3: Potential detection capability is not actual accounting impact.",
+        "FM5: Absence of AP/IFS/048 from the corpus is a corpus limitation, not proof of a defect."
+      ],
+      "revised_or_rejected_notes": "The specifications establish documented controls designed to detect mismatches. They do not establish a software defect that corrupts individual branch accounts.",
+      "entity_and_software_version_scope": "EPOSS/TIP reconciliation controls; PI/DES/002; AP/IFS/048 reference",
+      "relevant_time_interval": "1999-2001",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "CONTRADICTED",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00001367 describes reconciliation processes for EPOSS/TIP and cash-account data.",
+        "FUJ00001367 describes independent logical processes intended to give assurance in data integrity.",
+        "FUJ00001567 references AP/IFS/048 as an associated document."
+      ],
+      "contradictory_evidence": [
+        "The design describes independent reconciliation controls whose purpose is to detect mismatches, not to create them."
+      ],
+      "missing_evidence": [
+        "AP/IFS/048 itself is not present in the supplied corpus.",
+        "Runtime reconciliation outputs or branch-level exception records."
+      ],
+      "alternative_explanations": [
+        "Mismatches could arise from operational or data-entry error.",
+        "A defect could exist without being established by a design specification."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "adversarial_challenges": [
+        "FM1: FUJ00001967 is a procedure document, not runtime Transaction Correction records.",
+        "FM2: The procedure documents a mechanism, but operation is not verified.",
+        "FM3: Chargeability criteria are not evidence that accounting records were corrupted.",
+        "FM5: Missing runtime records are an evidence gap, not proof of a defect."
+      ],
+      "revised_or_rejected_notes": "The procedure supports a documented operational mechanism for delivering and logging Transaction Corrections. It does not establish an accounting-corrupting defect.",
+      "entity_and_software_version_scope": "TPS Reconciliation and Incident Management CS/PRO/111 v5.0; S80; POLFS; TPS",
+      "relevant_time_interval": "October 2005",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "NOT_APPLICABLE",
+        "actual_accounting_impact": "NOT_APPLICABLE",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "supporting_evidence": [
+        "FUJ00001967 describes POLFS forwarding transaction corrections to Fujitsu for onward branch transmission.",
+        "FUJ00001967 describes a daily corrections file and a log of successfully loaded corrections.",
+        "FUJ00001967 describes BIM reporting where corrections cannot be delivered.",
+        "FUJ00001967 records that corrections are chargeable only if corrupted through a Horizon or Fujitsu process fault."
+      ],
+      "contradictory_evidence": [
+        "No contemporaneous evidence in the procedure shows that the Transaction Correction mechanism itself corrupts accounting records."
+      ],
+      "missing_evidence": [
+        "Runtime Transaction Correction records demonstrating an accounting-corrupting defect."
+      ],
+      "alternative_explanations": [
+        "A correction could fail to load for operational or data reasons.",
+        "A delivery failure does not by itself prove corruption."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "adversarial_challenges": [
+        "FM1: POL00071236 is a termination decision and interview record, not an independent system audit.",
+        "FM2: Horizon checks are asserted, but no ARQ audit-log result is present.",
+        "FM3: The 25,758.75 shortage is asserted; independent accounting reconstruction is absent.",
+        "FM4: Individual causation is not established without ARQ audit logs and PEAK records."
+      ],
+      "revised_or_rejected_notes": "The corpus contains contemporaneous remming-loss and base-unit-swap discrepancy reports, but the ARQ results and termination PEAK records are missing. The claim remains INSUFFICIENT_CORPUS.",
+      "entity_and_software_version_scope": "Marine Drive branch 213337; Lee Castleton; Horizon",
+      "relevant_time_interval": "2004",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "supporting_evidence": [
+        "POL00071236 asserts no computer problem and records Horizon checks with no abnormalities.",
+        "FUJ00146142 records remming-linked loss reports.",
+        "FUJ00146160 records balancing problems apparently related to stock remmed in.",
+        "FUJ00146248 records discrepancies since a base-unit swap.",
+        "FUJ00146165 records an SSC conclusion of no evidence of a system problem."
+      ],
+      "contradictory_evidence": [
+        "Contemporaneous helpdesk logs record remming-related losses and discrepancy reports after a base-unit swap.",
+        "Other SSC analysis in the same period concludes there is no system problem."
+      ],
+      "missing_evidence": [
+        "ARQ audit-log results; FUJ00152562 is only the ARQ request.",
+        "PEAK records for the termination shortage.",
+        "Independent ledger reconstruction of the 25,758.75 shortage."
+      ],
+      "alternative_explanations": [
+        "Branch accounting or user error.",
+        "Hardware or software fault.",
+        "Base-unit or remming-related system issue."
+      ],
+      "exact_source_quotations_and_locations": [],
+      "quotations_audit": [],
+      "verified_exact_quotes": [],
+      "derived_status": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

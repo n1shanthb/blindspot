@@ -1,0 +1,20 @@
+{
+  "heldout_fullctx_ABCD": {
+    "arm": "Heldout_FullCtx_ABCD",
+    "derived_status_match": "3/8",
+    "dimension_accuracy": "19/46 (41.3%)",
+    "false_contradictions": 0,
+    "causation_overclaims": 0,
+    "citation_valid": "38/38",
+    "quote_verified": "38/38"
+  },
+  "heldout_retrieval_BCD": {
+    "arm": "Heldout_Retrieval_BCD",
+    "derived_status_match": "3/8",
+    "dimension_accuracy": "24/46 (52.2%)",
+    "false_contradictions": 0,
+    "causation_overclaims": 0,
+    "citation_valid": "36/36",
+    "quote_verified": "36/36"
+  }
+}

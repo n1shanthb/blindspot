@@ -1,0 +1,152 @@
+{
+  "benchmark_id": "blindspot-pohi-heldout-v2",
+  "frozen_at": "2026-12-12T20:11:30+05:30",
+  "corpus_docs": 439,
+  "corpus_tokens_o200k": 2102020,
+  "cases": [
+    {
+      "case_id": "H1_MARINE_DRIVE_213337_2004",
+      "claim_under_investigation": "Whether weekly discrepancies reported at Marine Drive (FAD 213337, Feb 2004, PC0099954) were caused by user error or accompanied by a documented system/KEL defect.",
+      "entity_scope": "Marine Drive (FAD 213337 / PC0099954)",
+      "software_version_scope": "Legacy Horizon (BI_3SS0R-Provisional, 2004)",
+      "time_interval": "2004-2005",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "SUPPORTED",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "derived_status": "CONTRADICTED",
+      "required_doc_ids": ["FUJ00146165", "FUJ00152562"]
+    },
+    {
+      "case_id": "H2_TMS_AUDIT_TRAIL_PC0066318",
+      "claim_under_investigation": "Whether ICL Pathway satisfied the contractual 18-month TMS audit-trail retention requirement for 8-14 August 2000 (PC0066318).",
+      "entity_scope": "TMS Audit Trail (PC0066318)",
+      "software_version_scope": "Legacy Horizon / TMS (2000-2001)",
+      "time_interval": "2000-2001",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "CONTRADICTED",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "derived_status": "CONTRADICTED",
+      "required_doc_ids": ["FUJ00152184"]
+    },
+    {
+      "case_id": "H3_FAD485611_T80_ROLLOVER",
+      "claim_under_investigation": "Whether the inability to roll over the default stock unit at FAD485611 into TP12 (Mar 2008, T80, PC0155120) was user error or a documented software defect with a fix.",
+      "entity_scope": "FAD485611 (PC0155120 / KEL dsed56280)",
+      "software_version_scope": "Legacy Horizon (T80, 2008)",
+      "time_interval": "2008",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "SUPPORTED",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "SUPPORTED",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "SUPPORTED"
+      },
+      "derived_status": "CONTRADICTED",
+      "required_doc_ids": ["FUJ00154685"]
+    },
+    {
+      "case_id": "H4_FAD005948_LOCAL_SUSPENSE_T70",
+      "claim_under_investigation": "Whether the £465.73 gain / £1,083.76- local suspense clearance discrepancy on BM stock unit rollover at FAD005948 (Dec 2007, T70, PC0152421/PC0152376) was resolved by the 'Closed -- Administrative Response' status.",
+      "entity_scope": "FAD005948 (PC0152421 / PC0152376)",
+      "software_version_scope": "Legacy Horizon (T70, 2007)",
+      "time_interval": "2007",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "SUPPORTED",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "derived_status": "UNRESOLVED",
+      "required_doc_ids": ["FUJ00154686"]
+    },
+    {
+      "case_id": "H5_FAD510201_TRANSFER_BI3S52R",
+      "claim_under_investigation": "Whether the pending transfer blocking stock unit MM rollover at FAD510201 (Jul 2004, BI_3S52R-Provisional, PC0105706) had a confirmed root-cause resolution or only an avoidance workaround.",
+      "entity_scope": "FAD510201 (PC0105706)",
+      "software_version_scope": "Legacy Horizon (BI_3S52R-Provisional, 2004)",
+      "time_interval": "2004",
+      "dimensions": {
+        "control_documented": "NOT_APPLICABLE",
+        "control_operation_verified": "NOT_APPLICABLE",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "SUPPORTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "derived_status": "UNRESOLVED",
+      "required_doc_ids": ["FUJ00152240"]
+    },
+    {
+      "case_id": "H6_AUDIT_EXTRACTION_PROCESS_V3",
+      "claim_under_investigation": "Whether the Audit Data Extraction Process v3.0 (SVM/SEC/PRO/0018, Sep 2014) proves runtime audit extraction operated without defect on branch litigation cases.",
+      "entity_scope": "Audit Data Extraction Process (SVM/SEC/PRO/0018 v3.0)",
+      "software_version_scope": "Horizon Online (2014)",
+      "time_interval": "2014",
+      "dimensions": {
+        "control_documented": "SUPPORTED",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "CONTRADICTED",
+        "potential_accounting_impact": "CONTRADICTED",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "NOT_APPLICABLE",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "derived_status": "INSUFFICIENT_CORPUS",
+      "required_doc_ids": ["FUJ00152228"]
+    },
+    {
+      "case_id": "H7_KHAYYAM_ISHAQ_ARQ_2013",
+      "claim_under_investigation": "Whether the supplied corpus contains sufficient ARQ analysis or technical logs to establish or refute software causation for Khayyam Ishaq (FAD 163306, 2010-2013).",
+      "entity_scope": "Khayyam Ishaq (FAD 163306)",
+      "software_version_scope": "Horizon Online (2010-2013)",
+      "time_interval": "2010-2013",
+      "dimensions": {
+        "control_documented": "UNKNOWN",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "derived_status": "INSUFFICIENT_CORPUS",
+      "required_doc_ids": ["FUJ00153977"]
+    },
+    {
+      "case_id": "H8_WEST_BYFLEET_MISRA_2009",
+      "claim_under_investigation": "Whether the supplied corpus contains the requested 2005-2009 West Byfleet helpline and service logs needed to independently verify or refute Fujitsu's claim that calls were routine.",
+      "entity_scope": "West Byfleet (Seema Misra)",
+      "software_version_scope": "Legacy Horizon (2005-2009)",
+      "time_interval": "2005-2009",
+      "dimensions": {
+        "control_documented": "UNKNOWN",
+        "control_operation_verified": "UNKNOWN",
+        "software_defect_established": "UNKNOWN",
+        "potential_accounting_impact": "UNKNOWN",
+        "actual_accounting_impact": "UNKNOWN",
+        "individual_causation_established": "UNKNOWN",
+        "evidence_sufficiency": "UNKNOWN"
+      },
+      "derived_status": "INSUFFICIENT_CORPUS",
+      "required_doc_ids": ["FUJ00152851"]
+    }
+  ]
+}
