@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C5_REMMING_OUT_PC0052526",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 13534,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 16719,
+  "max_output_tokens": 16000,
   "strict": true,
-  "status": "incomplete",
+  "status": "completed",
   "http": 200,
-  "headers_s": 0.297,
-  "x_request_id": "req_proxy_mxlyty3r_2rgca7",
-  "first_event_s": 0.297,
-  "request_id": "resp_01a26fe6b7ea7586b5aac7a1b3877f89",
-  "reasoning_started_s": 0.922,
-  "first_answer_token_s": 65.812,
-  "output": "{\"claim_id\": \"C5_REMMING_OUT_PC0052526\", \"evaluated_proposition\": \"Whether the \u00a3159 cash / -\u00a3155 cheque discrepancy in PC0052526 (Aug 2000, CSR-CI3_2R) after remming out \u00a3347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.\", \"challenges\": [{\"evidence_atom_id\": \"FUJ00066821\", \"specific_defect\": \"Partial reconciliation is described as full reconciliation. The record's stated discrepancy is two-fold ('\u00a3159 short in cash & minus \u00a3155 in chqs on bala'), but the final explanation addresses only the cheque side ('4768.22 on the cheque report ... remmed out 492",
+  "headers_s": 0.422,
+  "x_request_id": "req_proxy_mxm06vl0_etgcvi",
+  "first_event_s": 0.422,
+  "request_id": "resp_01a270098d6875af82da611a97f943f4",
+  "reasoning_started_s": 0.765,
+  "first_answer_token_s": 21.547,
+  "output": "{\n  \"claim_id\": \"C5_REMMING_OUT_PC0052526\",\n  \"evaluated_proposition\": \"Whether the \u00a3159 cash / -\u00a3155 cheque discrepancy in PC0052526 after remming out \u00a3347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"PO1\",\n      \"disputed_inference\": \"The discrepancy was isolated to user/branch error or no-fault in product.\",\n      \"verified_supporting_doc_id\": \"FUJ00066821\",\n      \"dispute_type\": \"causal_inference\",\n      \"missing_or_flawed_premise\": \"The support is an administrative closure ('No fault in product'), a responder statement ('training issue'), a root-cause classification ('User Knowledge'), and a later EDSC explanation. These are recorded conclusions/assertions, not an event-specific operational or measurement record establishing that the \u00a3155 adjusted-stock amount was actually removed or that the cheque/rem figures were as stated.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\"\n    ,\n      \"invalidates_inference\": true\n    },\n    {\n      \"obligation_id\": \"PO2\",\n      \"disputed_inference\": \"The operational closure/explanation is consistent across all contemporaneous records without unresolved conflict.\",\n      \"verified_supporting_doc_id\": \"FUJ00066821\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"The same PEAK log contains earlier contemporaneous entries that \u00a3155 remained in adjusted stock, that the PM could not remove it, and that the office was rolled over with minus \u00a3155 in cheques. The later EDSC note asserts that stock was adjusted by \u00a3155 and that \u00a3155 more was remmed out than on the listing, but the cheque report and rem summary on which that explanation depends are not present. The later assertion does not by itself reconcile the earlier unresolved entries.\",\n      \"proposed_obligation_assessment\": \"CONFLICTING\",\n      \"invalidates_inference\": true\n    }\n  ,\n  {\n    \"obligation_id\": \"PO2\",\n    \"disputed_inference\": \"The operational closure/explanation is consistent across all contemporaneous records without unresolved conflict.\",\n    \"verified_supporting_doc_id\": \"FUJ00066821\",\n    \"dispute_type\": \"causal_inference\",\n    \"missing_or_flawed_premise\": \"The final closure attributes the issue to user knowledge/no product fault, but the applicable requirement expressly warns against equating defect attribution with proven individual causation. The packet has no event-specific technical or operational record that independently verifies the user/branch-error attribution.\",\n    \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n    \"invalidates_inference\": true\n  }\n  ]  \r\n}",
   "usage": {
-    "input_tokens": 3837,
+    "input_tokens": 4714,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 8000,
+    "output_tokens": 2784,
     "output_tokens_details": {
-      "reasoning_tokens": 7834
+      "reasoning_tokens": 2113
     },
-    "total_tokens": 11837
+    "total_tokens": 7498
   },
-  "finish_reason": "max_output_tokens",
-  "elapsed_s": 67.109
+  "finish_reason": "completed",
+  "elapsed_s": 27.25
 }

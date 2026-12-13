@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C7_NEG_CTRL_TPS_TC_PROCEDURE",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 17706,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 20401,
+  "max_output_tokens": 16000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.375,
-  "x_request_id": "req_proxy_mxlyuehm_lxe8t0",
-  "first_event_s": 0.375,
-  "request_id": "resp_01a26fe70ae27d338e68591084d543ab",
-  "reasoning_started_s": 0.875,
-  "first_answer_token_s": 7.063,
-  "output": "{\n \"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n \"evaluated_proposition\": \"Control/procedure documentation proves a software defect corrupting individual branch accounts.\",\n \"challenges\":  [] \n\n}",
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxm042ny_g8vbbb",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a270078e977289809a165aa675a2fb",
+  "reasoning_started_s": 0.953,
+  "first_answer_token_s": 60.562,
+  "output": "{\"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\", \"evaluated_proposition\": \"Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, 17/10/2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect.\", \"challenges\": []}",
   "usage": {
-    "input_tokens": 4531,
+    "input_tokens": 5380,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 595,
+    "output_tokens": 7301,
     "output_tokens_details": {
-      "reasoning_tokens": 540
+      "reasoning_tokens": 7216
     },
-    "total_tokens": 5126
+    "total_tokens": 12681
   },
   "finish_reason": "completed",
-  "elapsed_s": 7.641
+  "elapsed_s": 61.406
 }

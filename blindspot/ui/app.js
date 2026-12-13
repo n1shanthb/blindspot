@@ -816,9 +816,16 @@ function workspace() {
           <small class="muted">Subject: ${esc(c.claim_contract.subject_entity)} · Time: ${esc(c.claim_contract.time_scope)} · Polarity: ${esc(c.claim_contract.polarity)}</small>
           ${c.compilation_coverage ? `<div style="margin-top:6px"><span class="tag ${c.compilation_coverage.state === 'COMPLETE_WITH_EVIDENCE' ? 'verified' : (c.compilation_coverage.state === 'EXPLICIT_NO_EVIDENCE_FOUND' ? 'amber' : 'warn')}">Compiler: ${esc(c.compilation_coverage.state)} (${c.compilation_coverage.verified_count}/${c.compilation_coverage.atom_count} verified)</span></div>` : ''}
         </div>` : ''}
-      ${(c.obligation_answers && c.obligation_answers.length) ? `
+      ${(c.proof_obligation_ledger && c.proof_obligation_ledger.length) ? `
+        <h3>Proof-obligation ledger</h3>
+        ${c.proof_obligation_ledger.map(o => `<div class="record"><span class="tag ${o.assessment === 'ESTABLISHED' ? 'verified' : (o.assessment === 'REFUTED' ? 'warn' : 'amber')}">${esc(o.assessment)}</span> <span class="tag">${esc(o.required_quantifier)}</span> ${o.necessary ? '<span class="tag blue-tag">Necessary</span>' : '<span class="tag">Optional</span>'} <strong>${esc(o.proposition)}</strong><p style="margin:4px 0 0">${esc((o.supporting_evidence || []).concat(o.refuting_evidence || []).join(' · ') || o.unresolved_uncertainty || 'No direct evidence')}</p></div>`).join('')}` : ((c.obligation_answers && c.obligation_answers.length) ? `
         <h3>Proof obligations</h3>
-        ${c.obligation_answers.map(o => `<div class="record"><span class="tag blue-tag">${esc(o.finding_kind.replace(/_/g, ' '))}</span> <strong>${esc(o.obligation)}</strong><p style="margin:4px 0 0">${esc(o.answer)}</p></div>`).join('')}` : ''}
+        ${c.obligation_answers.map(o => `<div class="record"><span class="tag blue-tag">${esc(o.finding_kind.replace(/_/g, ' '))}</span> <strong>${esc(o.obligation)}</strong><p style="margin:4px 0 0">${esc(o.answer)}</p></div>`).join('')}` : '')}
+      ${(c.semantic_classifications && c.semantic_classifications.length) ? `
+        <h3>Evidence semantic classifications</h3>
+        <div class="scroll"><table><thead><tr><th>Atom</th><th>Semantic Class</th><th>Basis</th><th>Backed</th><th>Justification</th></tr></thead><tbody>
+        ${c.semantic_classifications.map(s => `<tr><td><code>${esc(s.atom_id)}</code></td><td>${esc(s.semantic_class.replace(/_/g, ' '))}</td><td>${esc(s.epistemic_basis)}</td><td>${s.underlying_evidence_present ? 'Yes' : 'No (Assertion)'}</td><td>${esc(s.justification)}</td></tr>`).join('')}
+        </tbody></table></div>` : ''}
       <h3>Supporting &amp; contradictory evidence</h3>
       <div class="record"><small>Supporting (${(c.supporting_evidence || []).length})</small><ul class="clean">${(c.supporting_evidence || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None</li>'}</ul></div>
       <div class="record"><small>Contradictory (${(c.contradictory_evidence || []).length})</small><ul class="clean">${(c.contradictory_evidence || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None</li>'}</ul></div>

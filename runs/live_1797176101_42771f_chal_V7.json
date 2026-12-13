@@ -1,0 +1,30 @@
+{
+  "label": "live_1797176101_42771f_chal_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5935,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.094,
+  "x_request_id": "req_proxy_mxm0gkr7_dx4v9x",
+  "first_event_s": 1.094,
+  "request_id": "resp_01a27010782d7d55bc2599957e589428",
+  "reasoning_started_s": 1.219,
+  "first_reasoning_token_s": 1.219,
+  "first_answer_token_s": 48.641,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"V7-O1\",\n      \"disputed_inference\": \"Span-14 tree contact caused the F-03 outage.\",\n      \"verified_supporting_doc_id\": \"CONF-08_feeder_f03_a.txt\",\n      \"dispute_type\": \"causal_inference\",\n      \"missing_or_flawed_premise\": \"The packet contains conflicting single-event attributions: Shift Log A says tree contact on span 14; Protection Memo B says insulator flashover and no span-14 tree debris. No independent fault-location, vegetation-contact, or physical-damage record resolves the conflict.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"V7-O2\",\n      \"disputed_inference\": \"Outage timing and protection operations are consistent with span-14 tree contact.\",\n      \"verified_supporting_doc_id\": \"CONF-08_feeder_f03_a.txt\",\n      \"dispute_type\": \"source_integrity\",\n      \"missing_or_flawed_premise\": \"No protection-operation timing sequence or outage event data is quoted for the 2024-07-08 F-03 event. This is a single-event evidence gap, not a demand for unrelated full-month logs.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"V7-O3\",\n      \"disputed_inference\": \"Insulator flashover is excluded as the operative root cause.\",\n      \"verified_supporting_doc_id\": \"CONF-09_feeder_f03_b.txt\",\n      \"dispute_type\": \"causal_inference\",\n      \"missing_or_flawed_premise\": \"Protection Memo B attributes the outage to insulator flashover and states that a span-14 patrol found no tree debris. That is counterevidence to the required exclusion, though the memo's underlying patrol/fault records are not quoted. REFUTED is therefore defensible; the underlying-evidence gap is already recorded.\",\n      \"proposed_obligation_assessment\": \"REFUTED\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1759,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2477,
+    "output_tokens_details": {
+      "reasoning_tokens": 1913
+    },
+    "total_tokens": 4236
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 59.672
+}

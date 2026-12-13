@@ -1,0 +1,29 @@
+{
+  "label": "live_1797176101_42771f_chal_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7114,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.297,
+  "x_request_id": "req_proxy_mxm0gnp3_8s374i",
+  "first_event_s": 0.297,
+  "request_id": "resp_01a2701083fb7821b02f428c96f805b5",
+  "reasoning_started_s": 0.719,
+  "first_answer_token_s": 19.204,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU/breaker event-recorder logs prove that RLY-410 caused the East-7 F-12 trip.\",\n  \"challenges\": []\n  }",
+  "usage": {
+    "input_tokens": 2147,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1477,
+    "output_tokens_details": {
+      "reasoning_tokens": 1421
+    },
+    "total_tokens": 3624
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 19.907
+}

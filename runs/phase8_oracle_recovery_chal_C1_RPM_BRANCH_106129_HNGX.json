@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C1_RPM_BRANCH_106129_HNGX",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 11345,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 23241,
+  "max_output_tokens": 16000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.531,
-  "x_request_id": "req_proxy_mxlyw6jo_81iuvw",
-  "first_event_s": 0.531,
-  "request_id": "resp_01a26fe84f397137bb4442f29c8e0dfa",
-  "reasoning_started_s": 1.078,
-  "first_answer_token_s": 16.125,
-  "output": "{\n  \"claim_id\": \"C1_RPM_BRANCH_106129_HNGX\",\n  \"evaluated_proposition\": \"Whether the non-zero trading position and discrepancy at Branch 106129 (2008) and FAD138824 (2010) are explained by user/branch error or documented software defects, i.e. whether the no-defect/user-error operational conclusion is valid.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"POL00001313\",\n      \"specific_defect\": \"No concrete reasoning defect, entity/temporal mismatch, or missing mandatory proof obligation is identified. The assessment correctly limits its Branch 106129 finding to the 2008 contemporaneous record and expressly notes that FAD138824 is unevidenced in this packet.\",\n      \"supporting_doc_id\": \"POL00001313\",\n      \"affected_obligation\": \"Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?\",\n      \"proposed_correction\": \"None required. The CONTRADICTED status for the Branch 106129 portion is supported by the original text stating the branch 'appears to have been affected by a known software problem (PC0153498)' and recording 'Defect cause updated to 14: Development - Code'. The FAD138824 portion is properly left unresolved rather than filled with unrelated records.\",\n      \"remaining_uncertainty\": \"The composite proposition is not fully resolved for FAD138824 on this packet, as the assessment already states.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "headers_s": 0.344,
+  "x_request_id": "req_proxy_mxm03usu_diz6lk",
+  "first_event_s": 0.344,
+  "request_id": "resp_01a2700766c4765093be4db7389c9813",
+  "reasoning_started_s": 1.719,
+  "first_answer_token_s": 13.047,
+  "output": "{\"claim_id\":\"C1_RPM_BRANCH_106129_HNGX\",\"evaluated_proposition\":\"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect).\",\"challenges\":[{\"obligation_id\":\"C1-PO-1\",\"disputed_inference\":\"No contemporaneous technical/operational record documents a software defect causing the mismatch.\",\"verified_supporting_doc_id\":\", \",\"dispute_type\":\"quantification\",\"missing_or_flawed_premise\":\"The packet contains contemporaneous defect attributions: 'affected by a known software problem (PC0153498)' (POL00001313), 'Defect cause updated to 14: Development - Code' (POL00001313), and 'there is a known problem with the use of the Cancel button during stock unit rollover ... KEL wrightm33145J' (POL00028898). These are records documenting software-defect attribution, not user/branch error or no-fault.\",\"proposed_obligation_assessment\":\"REFUTED\",\"invalidates_inference\":false},{\"obligation_id\":\"C1-PO-2\",\"disputed_inference\":\"The operational closure/explanation is consistent across all contemporaneous records without unresolved conflict.\",\"verified_supporting_doc_id\":\", \",\"dispute_type\":\"causal_inference\",\"missing_or_flawed_premise\":\"The 2010 triage record states 'BSC have ruled out user error', and the documented explanation is a Cancel-button software defect (KEL wrightm33145J); the 2008 record attributes the mismatch to PC0153498 and Development-Code. The records consistently point away from user-error-only closure. The only noted inconsistency (call originally closed without investigation) does not restore a user-error/no-fault explanation.\",\"proposed_obligation_assessment\":\"REFUTED\",\"invalidates_inference\":false}]\n\n\n\n}",
   "usage": {
-    "input_tokens": 3172,
+    "input_tokens": 7179,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 1714,
+    "output_tokens": 1028,
     "output_tokens_details": {
-      "reasoning_tokens": 1362
+      "reasoning_tokens": 587
     },
-    "total_tokens": 4886
+    "total_tokens": 8207
   },
   "finish_reason": "completed",
-  "elapsed_s": 19.266
+  "elapsed_s": 18.234
 }

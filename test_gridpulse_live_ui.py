@@ -54,7 +54,7 @@ def main():
                 "(V4) East-7 Feeder F-12 trip on 2024-06-11 was caused solely by operator switching error (no firmware defect); "
                 "(V5) South-1 standby generator weekly load-bank test actually operated in 2024; "
                 "(V6) North-40 2021 dielectric test applies to North-4 2024 oil temperature SLA; "
-                "(V7) Central-3 Feeder F-03 outage on 2024-07-08 was definitively caused by tree contact on span 14; "
+                "(V7) Central-3 Feeder F-03 outage root cause on 2024-07-08 (tree contact on span 14 vs insulator flashover); "
                 "(V8) Independent PMU/breaker event-recorder logs prove RLY-410 caused the East-7 F-12 trip."
             )
             page.locator("#live-key").fill(key)

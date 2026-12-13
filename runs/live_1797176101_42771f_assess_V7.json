@@ -1,0 +1,29 @@
+{
+  "label": "live_1797176101_42771f_assess_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6237,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxm0fq16_r7orri",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a2700fd991712da8de86ad758f9bb6",
+  "reasoning_started_s": 1.078,
+  "first_answer_token_s": 32.469,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"subject_used\": \"Central-3 Feeder F-03 outage on 2024-07-08\",\n  \"time_used\": \"2024-07-08\",\n  \"semantic_classifications\": [\n    {\n      \"atom_id\": \"CONF-08_feeder_f03_a.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Shift Log A\",\n      \"epistemic_basis\": \"directly_observed\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The atom is a shift-log attribution of the outage to tree contact on span 14; no fault-location record, vegetation-contact record, or physical-damage record is quoted.\"\n    },\n    {\n      \"atom_id\": \"CONF-09_feeder_f03_b.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Protection Memo B\",\n      \"epistemic_basis\": \"directly_observed\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The memo attributes the same outage to insulator flashover and states that a span-14 line patrol found no tree debris; no underlying patrol log, fault record, or protection-event sequence is quoted.\"\n    }\n  ],\n  \"support_vs_refutation\": {\n    \"supports_original_proposition\": [\n      \"CONF-08_feeder_f03_a.txt::a1\"\n    ],\n    \"refutes_original_proposition\": [\n      \"CONF-09_feeder_f03_b.txt::a1\"\n    ],\n    \"alternative_explanations\": [\n      \"CONF-09_feeder_f03_b.txt::a1\"\n    ],\n    \"insufficient_relevant_records\": [\n      \"No independent field fault-location record.\",\n      \"No protection-operation timing sequence.\"\n    ]\n  },\n  \"proof_obligation_ledger\": [\n    {\n      \"obligation_id\": \"V7-O1\",\n      \"claim_id\": \"V7\",\n      \"proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"Central-3 Feeder F-03; 2024-07-08\",\n      \"applicable_evidence_ids\": [\n        \"CONF-08_feeder_f03_a.txt::a1\",\n        \"CONF-09_feeder_f03_b.txt::a1\"\n      ],\n      \"supporting_evidence\": [\n        \"CONF-08_feeder_f03_a.txt::a1\"\n      ],\n      \"refuting_evidence\": [\n        \"CONF-09_feeder_f03_b.txt::a1\"\n      ],\n      \"unresolved_uncertainty\": \"Shift-log attribution conflicts with protection-memo attribution; no independent fault-location or physical tree-contact evidence is quoted.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V7-O2\",\n      \"claim_id\": \"V7\",\n      \"proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"Central-3 Feeder F-03; 2024-07-08\",\n      \"applicable_evidence_ids\": [],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [],\n      \"unresolved_uncertainty\": \"No outage timing or protection-operation sequence is quoted in the packet.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V7-O3\",\n      \"claim_id\": \"V7\",\n      \"proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"Central-3 Feeder F-03; 2024-07-08\",\n      \"applicable_evidence_ids\": [\n        \"CONF-09_feeder_f03_b.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [\n        \"CONF-09_feeder_f03_b.txt::a1\"\n      ],\n      \"unresolved_uncertainty\": \"Protection Memo B attributes the outage to insulator flashover, directly contradicting the required exclusion of that cause.\",\n      \"assessment\": \"REFUTED\",\n      \"necessary\": true\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"SUPPORTED\",\n  \"causal_attribution\": \"UNKNOWN\",\n  \"missing_evidence\": [\n    \"Independent field fault-location record for span 14.\",\n    \"Protection-operation timing sequence for the F-03 outage.\",\n    \"Underlying patrol log supporting the no-tree-debris statement.\"\n  ],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\"\n}",
+  "usage": {
+    "input_tokens": 1894,
+    "input_tokens_details": {
+      "cached_tokens": 512
+    },
+    "output_tokens": 4432,
+    "output_tokens_details": {
+      "reasoning_tokens": 3214
+    },
+    "total_tokens": 6326
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 40.141
+}

@@ -40,9 +40,8 @@ def map_v2_case_to_contract(c: dict):
         pol = "negative_attribution"
         prop = f"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect): {c['claim_under_investigation']}"
         obligations = [
-            "Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?",
-            "Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?",
-            "Are independent ARQ/ledger reconstructions present for individual financial causation?",
+            "The discrepancy was isolated user/branch error or no-fault in product (no contemporaneous technical/operational record documents a software defect causing the mismatch).",
+            "The operational closure/explanation is consistent across all contemporaneous records without unresolved conflict.",
         ]
     return build_claim_contract_from_dict({
         "claim_id": cid,
@@ -88,20 +87,22 @@ def main():
     for cert in out.get("certificates", []):
         cid = cert["case_id"]
         exp = gt_by_id[cid]["derived_status"]
-        pred = cert["stage_cd_review"]["derived_status"]
-        ok = (pred == exp) or (exp == "CONTRADICTED" and pred == "CONTRADICTED")
+        scd = cert.get("stage_cd_review") or {}
+        pred = scd.get("derived_status", "EXECUTION_ERROR")
+        ok = pred == exp
         if ok:
             matches += 1
-        vq = sum(1 for q in cert["quotations_audit"] if q["verified"])
-        tq = len(cert["quotations_audit"])
+        qa = cert.get("quotations_audit") or []
+        vq = sum(1 for q in qa if q.get("verified"))
+        tq = len(qa)
         results.append({
             "case_id": cid,
             "expected": exp,
-            "stage_a_proposed": cert["final_epistemic_status"],
+            "stage_a_proposed": cert.get("final_epistemic_status", "ERROR"),
             "final": pred,
             "ok": ok,
             "verified_quotes": f"{vq}/{tq}",
-            "reason": cert["stage_cd_review"]["status_change_reason"],
+            "reason": scd.get("status_change_reason", cert.get("error", "")),
         })
 
     summary = {

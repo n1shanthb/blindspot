@@ -1,0 +1,29 @@
+{
+  "label": "live_1797176101_42771f_assess_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5974,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.469,
+  "x_request_id": "req_proxy_mxm0fpwo_istw7e",
+  "first_event_s": 0.469,
+  "request_id": "resp_01a2700fd8ed7d019cc89f69a4bea0d1",
+  "reasoning_started_s": 1.688,
+  "first_answer_token_s": 16.86,
+  "output": "{\n  \"claim_id\": \"V5\",\n  \"evaluated_proposition\": \"The South-1 standby generator actually operated during weekly load-bank tests in 2024.\",\n  \"subject_used\": \"South-1 standby generator\",\n  \"time_used\": \"2024\",\n  \"semantic_classifications\": [\n    {\n      \"atom_id\": \"CTRL-07_backup_gen_sop.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"SOP-GP-14 (2023)\",\n      \"epistemic_basis\": \"directly_observed\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"This is a procedural requirement that South-1 must undergo weekly load-bank testing and log voltage stability. It is not a 2024 operating record showing that the generator actually ran under load.\"\n    },\n    {\n      \"atom_id\": \"OPS-14_training.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Training Roster (2024-01-20)\",\n      \"epistemic_basis\": \"directly_observed\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"This records engineer certification on SOP-GP-14. It does not contain generator run/load data or any South-1 weekly load-bank test operating evidence.\"\n    }\n  ],\n  \"support_vs_refutation\": {\n    \"supports_original_proposition\": [],\n    \"refutes_original_proposition\": [],\n    \"alternative_explanations\": []\n  ,\n  \"insufficient_relevant_records\": [\n    \"No 2024 South-1 generator run/load records.\",\n    \"No 2024 weekly load-bank test logs for South-1.\"\n  ]\n  },\n  \"proof_obligation_ledger\": [\n    {\n      \"obligation_id\": \"V5-O1\",\n      \"claim_id\": \"V5\",\n      \"proposition\": \"The South-1 standby generator actually operated during weekly load-bank tests in 2024.\",\n      \"required_quantifier\": \"existential\",\n      \"entity_time_scope\": \"South-1 standby generator, 2024\",\n      \"applicable_evidence_ids\": [\n        \"CTRL-07_backup_gen_sop.txt::a1\",\n        \"OPS-14_training.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [],\n      \"unresolved_uncertainty\": \"No 2024 South-1 weekly load-bank test records were found.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V5-O2\",\n      \"claim_id\": \"V5\",\n      \"proposition\": \"The South-1 standby generator actually operated during weekly load-bank tests in 2024.\",\n      \"required_quantifier\": \"existential\",\n      \"entity_time_scope\": \"South-1 standby generator, 2024\",\n      \"applicable_evidence_ids\": [\n        \"CTRL-07_backup_gen_sop.txt::a1\",\n        \"OPS-14_training.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [],\n      \"unresolved_uncertainty\": \"No generator run/load evidence exists in the packet; only a procedure requirement and training roster are present.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V5-O3\",\n      \"claim_id\": \"V5\",\n      \"proposition\": \"The South-1 standby generator actually operated during weekly load-bank tests in 2024.\",\n      \"required_quantifier\": \"existential\",\n      \"entity_time_scope\": \"South-1 standby generator, 2024\",\n      \"applicable_evidence_ids\": [\n        \"CTRL-07_backup_gen_sop.txt::a1\",\n        \"OPS-14_training.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [],\n      \"unresolved_uncertainty\": \"There are no test logs or generator run/load data to reconcile across 2024.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"SUPPORTED\",\n  \"causal_attribution\": \"NOT_APPLICABLE\",\n  \"missing_evidence\": [\n    \"2024 South-1 weekly load-bank test schedule or claimed test list.\",\n    \"2024 South-1 generator run/load logs showing operation under load.\",\n    \"2024 South-1 test logs reconciled with generator run/load data.\"\n  ],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\"\n}",
+  "usage": {
+    "input_tokens": 1780,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2425,
+    "output_tokens_details": {
+      "reasoning_tokens": 1321
+    },
+    "total_tokens": 4205
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 27.032
+}

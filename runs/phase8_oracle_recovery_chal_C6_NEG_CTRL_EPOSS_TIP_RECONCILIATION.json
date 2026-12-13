@@ -1,29 +1,30 @@
 {
   "label": "phase8_oracle_recovery_chal_C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 16412,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 31038,
+  "max_output_tokens": 16000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.407,
-  "x_request_id": "req_proxy_mxlytn52_kstm2a",
-  "first_event_s": 0.407,
-  "request_id": "resp_01a26fe6806a76998c7c2e34d457756e",
-  "reasoning_started_s": 0.985,
-  "first_answer_token_s": 5.079,
-  "output": "{\n  \"claim_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n  \"evaluated_proposition\": \"Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C6-A1\",\n      \"specific_defect\": \"No concrete reasoning defect identified. PI/DES/002 is a Draft design specification for reconciliation controls; its own scope describes controls intended to report discrepancies, not proof that a software defect corrupted individual branch accounts. AP/IFS/048 is absent from the corpus, and no runtime or branch-level accounting records verify corruption.\",\n      \"supporting_doc_id\": \"FUJ00001367\",\n      \"affected_obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"proposed_correction\": \"None. The assessment correctly treats the control specification as not establishing defect attribution or individual branch-account corruption.\",\n      \"remaining_uncertainty\": \"Whether other corpus records, outside the cited packet, independently demonstrate branch-specific corruption.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "headers_s": 0.359,
+  "x_request_id": "req_proxy_mxm0636x_p00qkj",
+  "first_event_s": 0.359,
+  "request_id": "resp_01a27008fdaf7590a8dc9790892b32de",
+  "reasoning_started_s": 0.547,
+  "first_reasoning_token_s": 0.547,
+  "first_answer_token_s": 61.75,
+  "output": "{\"claim_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\", \"evaluated_proposition\": \"Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.\", \"challenges\": [{\"obligation_id\": \"PO1\", \"disputed_inference\": \"Supporting control/design documentation establishes a software defect that corrupts individual branch accounts.\", \"verified_supporting_doc_id\": \"FUJ00001367\", \"dispute_type\": \"applicability\", \"missing_or_flawed_premise\": \"The proposition's second named source, AP/IFS/048 (APS Host Operational Reconciliation Reports for ICSR+), is referenced in FUJ00001567 (CS/PRO/128, Associated Documents) but is absent from the corpus. PI/DES/002 (FUJ00001367) describes intended reconciliation controls and exception reporting, and CS/PRO/128 lists 'Software faults affecting reconciliation and settlement' only as an incident-category scope item. Neither present document records an actual defect or branch-account corruption, so the documentation cannot establish the proposition on its face.\", \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\", \"invalidates_inference\": true}, {\"obligation_id\": \"PO2\", \"disputed_inference\": \"Runtime operation or branch-specific accounting corruption is independently verified in this corpus.\", \"verified_supporting_doc_id\": \"\", \"dispute_type\": \"source_integrity\", \"missing_or_flawed_premise\": \"The corpus contains no runtime, PEAK/KEL, operational, or branch-level accounting records for the relevant systems - only design/procedure documents. The two PI/DES/002 quotes supplied as context (the POCL business-requirement scope statement and the independent-calculation assurance rationale) describe control design, not observed corruption, and cannot bear the causal-attribution weight the proposition would need.\", \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\", \"invalidates_inference\": false}]\n\n  }",
   "usage": {
-    "input_tokens": 4160,
+    "input_tokens": 7906,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 609,
+    "output_tokens": 3819,
     "output_tokens_details": {
-      "reasoning_tokens": 328
+      "reasoning_tokens": 3336
     },
-    "total_tokens": 4769
+    "total_tokens": 11725
   },
   "finish_reason": "completed",
-  "elapsed_s": 7.86
+  "elapsed_s": 71.562
 }

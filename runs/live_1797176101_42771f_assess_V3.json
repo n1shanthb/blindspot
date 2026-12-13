@@ -1,0 +1,30 @@
+{
+  "label": "live_1797176101_42771f_assess_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8352,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.5,
+  "x_request_id": "req_proxy_mxm0fpxp_6yddui",
+  "first_event_s": 0.5,
+  "request_id": "resp_01a2700fd913737182056f503498518b",
+  "reasoning_started_s": 0.891,
+  "first_reasoning_token_s": 0.891,
+  "first_answer_token_s": 67.125,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\n  \"subject_used\": \"West-2 Breaker Bay B-09 grounding retrofit\",\n  \"time_used\": \"2024\",\n  \"semantic_classifications\": [\n    {\n      \"atom_id\": \"V3-S1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"contractor completion notice\",\n      \"epistemic_basis\": \"administratively_recorded\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The contractor completion notice asserts that the torque check passed and CS-44 was signed, but no torque measurement values or signed CS-44 document are supplied.\"\n    },\n    {\n      \"atom_id\": \"V3-S2\",\n      \"semantic_class\": \"technical_finding\",\n      \"asserted_by\": \"SLA policy document\",\n      \"epistemic_basis\": \"measured\",\n      \"underlying_evidence_present\": true,\n      \"justification\": \"The field inspector directly reports an expired torque-wrench calibration and that the signed CS-44 was never submitted; this is independent field-audit evidence, not a mere administrative closure.\"\n    },\n    {\n      \"atom_id\": \"V3-C2\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Q2 2024 audit summary\",\n      \"epistemic_basis\": \"administratively_recorded\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The audit summary states that the B-09 CS-44 remained unsubmitted, but the underlying CS-44 submission record or audit workpaper is not present in the packet.\"\n    }\n  ],\n  \"support_vs_refutation\": {\n    \"supports_original_proposition\": [\"V3-S1\"],\n    \"refutes_original_proposition\": [\"V3-C1\", \"V3-C2\"],\n    \"alternative_explanations\": []\n  ,\n  \"insufficient_relevant_records\": [\n    \"Direct torque-check measurement values against acceptance criteria.\",\n    \"The actual CS-44 document showing a signature and association with West-2 Bay B-09.\"\n  ]\n}  \n,  \n  \"proof_obligation_ledger\": [\n    {\n      \"obligation_id\": \"V3-PO1\",\n      \"claim_id\": \"V3\",\n      \"proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check.\",\n      \"required_quantifier\": \"existence\",\n      \"entity_time_scope\": \"West-2 Bay B-09 grounding retrofit; 2024\",\n      \"applicable_evidence_ids\": [\"V3-S1\", \"V3-C1\"],\n      \"supporting_evidence\": [\"V3-S1\"],\n      \"refuting_evidence\": [\"V3-C1\"],\n      \"unresolved_uncertainty\": \"The completion notice asserts pass, but the field audit reports expired torque-wrench calibration and no torque measurement values are present.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V3-PO2\",\n      \"claim_id\": \"V3\",\n      \"proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit has a signed CS-44.\",\n      \"required_quantifier\": \"existence\",\n      \"entity_time_scope\": \"West-2 Bay B-09 CS-44; 2024\",\n      \"applicable_evidence_ids\": [\"V3-S1\", \"V3-C1\", \"V3-C2\"],\n      \"supporting_evidence\": [\"V3-S1\"],\n      \"refuting_evidence\": [\"V3-C1\", \"V3-C2\"],\n      \"unresolved_uncertainty\": \"One notice says CS-44 was signed; two other records say it was never submitted/remained unsubmitted. No CS-44 document is present to verify signature or possession.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V3-PO3\",\n      \"claim_id\": \"V3\",\n      \"proposition\": \"The records refer to the grounding retrofit at West-2 Breaker Bay B-09, not a different bay or work package.\",\n      \"required_quantifier\": \"existence\",\n      \"entity_time_scope\": \"West-2 Bay B-09; 2024\",\n      \"applicable_evidence_ids\": [\"V3-S1\", \"V3-S2\", \"V3-C1\", \"V3-C2\"],\n      \"supporting_evidence\": [\"V3-S1\", \"V3-S2\", \"V3-C1\", \"V3-C2\"],\n      \"refuting_evidence\": [],\n      \"unresolved_uncertainty\": \"None material; the cited records are consistently tied to West-2 Bay B-09 and the grounding/CS-44 context.\",\n      \"assessment\": \"ESTABLISHED\",\n      \"necessary\": true\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"SUPPORTED\",\n  \"causal_attribution\": \"NOT_APPLICABLE\",\n  \"missing_evidence\": [\n    \"Direct torque-check measurement values or a calibrated torque record.\",\n    \"A signed CS-44 document associated with West-2 Bay B-09.\"\n  ],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2471,
+    "input_tokens_details": {
+      "cached_tokens": 384
+    },
+    "output_tokens": 5162,
+    "output_tokens_details": {
+      "reasoning_tokens": 3915
+    },
+    "total_tokens": 7633
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 85.719
+}

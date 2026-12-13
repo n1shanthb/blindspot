@@ -11,6 +11,12 @@ import sys
 sys.path.insert(0, str(BASE))
 
 import transport
+from blindspot.semantic_ledger import (
+    CLAIM_LEDGER_ASSESS_PROPS,
+    OBLIGATION_CHALLENGE_PROPS,
+    adjudicate_obligation_ledger,
+    needs_targeted_challenge,
+)
 from verifier_v2 import verify_quote_span
 
 CLAIM_TYPES = [
@@ -673,18 +679,20 @@ def run_compiled_claim_pipeline(
             "scope_limitations": entry.get("scope_limitations", []),
         }
         assess_prompt = (
-            "You are Blindspot's Independent Claim Assessor.\n"
+            "You are Blindspot's Independent Claim & Proof-Obligation Assessor.\n"
             "SECURITY RULE: Evaluate ONLY the immutable ClaimContract proposition. Do NOT switch to evaluating an alternative explanation.\n"
-            "RULES:\n"
-            "- `entity_scope_applicable`: SUPPORTED if cited docs match target entity/system; CONTRADICTED ONLY if they are for a different entity.\n"
-            "- `temporal_applicable`: SUPPORTED if cited docs match target period; CONTRADICTED ONLY if from an inapplicable period.\n"
-            "- `evidence_sufficiency`: NEVER set to NOT_APPLICABLE.\n"
-            "- If you discover a relevant verbatim passage in CITED ORIGINAL PASSAGES missing from the packet, include it in `additional_evidence_atoms`.\n"
-            "- If `quantifiers == timestamp_event`, contemporaneous evidence for that timestamp is sufficient without full-month logs.\n\n"
+            "SEMANTIC & ASSERTION RULES:\n"
+            "1. `entity_scope_applicable`: SUPPORTED if the cited documents ARE about the target entity/branch/system (CONTRADICTED ONLY if they are for a different/wrong entity).\n"
+            "2. `temporal_applicable`: SUPPORTED if the cited documents ARE from the target time period (CONTRADICTED ONLY if from an inapplicable period).\n"
+            "3. Classify each verified atom in `semantic_classifications` (`direct_observation`, `recorded_assertion`, `administrative_conclusion`, `technical_finding`, `measured_outcome`, `control_operation_evidence`, `alternative_explanation`, etc.).\n"
+            "4. Recorded assertions / administrative closures (e.g. 'No fault in product', completion certificates) without independent underlying operational/measurement logs MUST have `underlying_evidence_present = false`.\n"
+            "5. In `proof_obligation_ledger`, frame each obligation as testing the ORIGINAL proposition: mark `ESTABLISHED` if verified evidence confirms it, `REFUTED` if verified evidence directly contradicts the original proposition, `CONFLICTING` if evidence conflicts without resolving it, or `NOT_ESTABLISHED` if required records are missing. Set `necessary = false` for optional/causal obligations not required to test the proposition.\n"
+            "6. Quantifier rule: For `single_event` or `existential` obligations (e.g. logged temp <= 85C on date X), one verified applicable reading ESTABLISHES it; do NOT demand full-month or off-peak logs.\n"
+            "7. If you discover a relevant verbatim passage in CITED ORIGINAL PASSAGES missing from the packet, include it in `additional_evidence_atoms`.\n\n"
             f"--- CLAIM PACKET ---\n{json.dumps(packet, indent=1)}\n\n"
             f"--- CITED ORIGINAL PASSAGES ---\n{passages or 'No documents cited.'}"
         )
-        a_res = transport.invoke(f"{run_label}_assess_{cid}", assess_prompt, CLAIM_ASSESSMENT_PROPS, api_key, limit=12000, hard=240)
+        a_res = transport.invoke(f"{run_label}_assess_{cid}", assess_prompt, CLAIM_LEDGER_ASSESS_PROPS, api_key, limit=24000, hard=360)
         if not a_res.get("output"):
             return {"case_id": cid, "error": a_res.get("error"), "usage": a_res.get("usage"), "elapsed_s": a_res.get("elapsed_s", 0)}
         try:
@@ -697,26 +705,53 @@ def run_compiled_claim_pipeline(
             registry.admit_atom(cid, extra, extra.get("role", "supporting"), source_stage="claim_assess")
         atoms = registry.atoms_for_claim(cid)
 
-        chal_prompt = (
-            "You are Blindspot's Structured Challenge Reviewer.\n"
-            "SECURITY RULE: You CANNOT change the original proposition or demand unrelated full-month logs for a timestamp_event claim.\n"
-            "Only raise a challenge (`invalidates_inference = true`) if you identify a concrete reasoning defect, entity/temporal mismatch, or missing mandatory proof obligation backed by original text.\n\n"
-            f"--- IMMUTABLE CONTRACT ---\n{json.dumps(contract.to_dict(), indent=1)}\n\n"
-            f"--- CLAIM ASSESSMENT ---\n{json.dumps(assessment, indent=1)}\n\n"
-            f"--- CITED ORIGINAL PASSAGES ---\n{passages or 'No documents cited.'}"
-        )
-        c_res = transport.invoke(f"{run_label}_chal_{cid}", chal_prompt, STRUCTURED_CHALLENGE_PROPS, api_key, limit=8000, hard=180)
-        try:
-            challenges_out = json.loads(c_res["output"]) if c_res.get("output") else {"claim_id": cid, "evaluated_proposition": contract.proposition, "challenges": []}
-        except Exception:
-            challenges_out = {"claim_id": cid, "evaluated_proposition": contract.proposition, "challenges": []}
+        # Phase 8 & 9: Targeted obligation challenge ONLY when disputed or assertion-dependent
+        c_res = {"usage": None, "elapsed_s": 0}
+        challenges_out = {"claim_id": cid, "evaluated_proposition": contract.proposition, "challenges": []}
+        review_incomplete = False
+        if needs_targeted_challenge(assessment):
+            chal_prompt = (
+                "You are Blindspot's Obligation-Targeted Challenge Reviewer.\n"
+                "SECURITY RULE: You CANNOT change the original proposition or demand unrelated full-month/off-peak logs for `single_event`/`existential` obligations.\n"
+                "Challenge an obligation (`invalidates_inference = true`) ONLY if you identify a concrete defect in source_integrity, applicability, quantification, semantics, or causal_inference.\n\n"
+                f"--- IMMUTABLE CONTRACT ---\n{json.dumps(contract.to_dict(), indent=1)}\n\n"
+                f"--- PROOF-OBLIGATION ASSESSMENT ---\n{json.dumps(assessment, indent=1)}\n\n"
+                f"--- CITED ORIGINAL PASSAGES ---\n{passages or 'No documents cited.'}"
+            )
+            c_res = transport.invoke(f"{run_label}_chal_{cid}", chal_prompt, OBLIGATION_CHALLENGE_PROPS, api_key, limit=16000, hard=180)
+            if not c_res.get("output"):
+                review_incomplete = True
+            else:
+                try:
+                    challenges_out = json.loads(c_res["output"])
+                except Exception:
+                    review_incomplete = True
 
         for ch in challenges_out.get("challenges", []):
-            if ch.get("evidence_atom_id"):
-                registry.mark_challenge(cid, ch["evidence_atom_id"], ch.get("specific_defect", ""))
+            if ch.get("obligation_id"):
+                registry.mark_challenge(cid, ch["obligation_id"], ch.get("disputed_inference", ""))
         atoms = registry.atoms_for_claim(cid)
 
-        final_st, reason, drift_flags = adjudicate_claim_contract(contract, assessment, challenges_out, atoms, coverage_state=cov_state)
+        final_st, reason, drift_flags = adjudicate_obligation_ledger(
+            contract,
+            assessment,
+            challenges_out,
+            atoms,
+            coverage_state=cov_state,
+            review_incomplete=review_incomplete,
+        )
+
+        # Map obligation ledger & applicability into unified dimensions for UI compatibility
+        ledger = assessment.get("proof_obligation_ledger") or []
+        nec_obs = [o for o in ledger if o.get("necessary", True) and o.get("assessment") != "NOT_APPLICABLE"]
+        dims_ui = {
+            "entity_scope_applicable": assessment.get("entity_scope_applicable", "UNKNOWN"),
+            "temporal_applicable": assessment.get("temporal_applicable", "UNKNOWN"),
+            "event_or_condition_established": "REFUTED" if any(o.get("assessment") == "REFUTED" for o in nec_obs) else ("ESTABLISHED" if nec_obs and all(o.get("assessment") == "ESTABLISHED" for o in nec_obs) else ("CONFLICTING" if any(o.get("assessment") == "CONFLICTING" for o in nec_obs) else "NOT_ESTABLISHED")),
+            "causal_attribution": assessment.get("causal_attribution", "NOT_APPLICABLE"),
+            "evidence_sufficiency": "SUPPORTED" if any(a.get("verified") for a in atoms) else "UNKNOWN",
+        }
+        svr = assessment.get("support_vs_refutation") or {}
 
         # Append-only verified quotation audit (never dropped across stages!)
         quotations_audit = [
@@ -744,11 +779,21 @@ def run_compiled_claim_pipeline(
             "applicable_requirement": contract.applicable_requirements,
             "entity_and_software_version_scope": contract.subject_entity,
             "relevant_time_interval": contract.time_scope,
-            "supporting_evidence": assessment.get("supporting_evidence", []),
-            "contradictory_evidence": assessment.get("contradictory_evidence", []),
+            "supporting_evidence": svr.get("supports_original_proposition", []),
+            "contradictory_evidence": svr.get("refutes_original_proposition", []),
             "missing_evidence": assessment.get("missing_evidence", []),
-            "alternative_explanations": assessment.get("alternative_explanations", []),
-            "obligation_answers": assessment.get("obligation_answers", []),
+            "alternative_explanations": svr.get("alternative_explanations", []),
+            "semantic_classifications": assessment.get("semantic_classifications", []),
+            "proof_obligation_ledger": ledger,
+            "obligation_answers": [
+                {
+                    "obligation": o.get("proposition", ""),
+                    "finding_kind": o.get("assessment", "NOT_ESTABLISHED").lower(),
+                    "answer": f"[{o.get('required_quantifier')}] {'; '.join(o.get('supporting_evidence') or o.get('refuting_evidence') or [o.get('unresolved_uncertainty') or 'No direct evidence'])}",
+                    "cited_doc_ids": o.get("applicable_evidence_ids", []),
+                }
+                for o in ledger
+            ],
             "evidence_atoms": atoms,
             "quotations_audit": quotations_audit,
             "final_epistemic_status": assessment.get("proposed_status", "UNRESOLVED"),
@@ -756,11 +801,12 @@ def run_compiled_claim_pipeline(
                 "case_id": cid,
                 "derived_status": final_st,
                 "reviewer_recommended_status": assessment.get("proposed_status", "UNRESOLVED"),
+                "review_incomplete": review_incomplete,
                 "status_change_reason": reason,
                 "drift_flags": drift_flags,
-                "dimensions": assessment.get("dimensions", {}),
+                "dimensions": dims_ui,
                 "adversarial_challenges": [
-                    f"[{ch.get('affected_obligation')}] {ch.get('specific_defect')} -> {ch.get('proposed_correction')}"
+                    f"[{ch.get('obligation_id')} · {ch.get('dispute_type')}] {ch.get('disputed_inference')} ({ch.get('missing_or_flawed_premise')})"
                     for ch in challenges_out.get("challenges", [])
                 ],
                 "structured_challenges": challenges_out.get("challenges", []),

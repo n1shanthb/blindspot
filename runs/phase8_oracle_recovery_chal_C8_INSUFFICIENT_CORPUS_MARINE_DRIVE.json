@@ -1,30 +1,30 @@
 {
   "label": "phase8_oracle_recovery_chal_C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 18389,
+  "prompt_bytes": 22495,
   "max_output_tokens": 8000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.484,
-  "x_request_id": "req_proxy_mxlytzal_lyrd2a",
-  "first_event_s": 0.484,
-  "request_id": "resp_01a26fe6bdf1725db1a3ed21343e99e4",
-  "reasoning_started_s": 0.812,
-  "first_reasoning_token_s": 0.812,
-  "first_answer_token_s": 22.984,
-  "output": "{\"claim_id\":\"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\"evaluated_proposition\":\"Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.\",\"challenges\":[]}",
+  "headers_s": 0.328,
+  "x_request_id": "req_proxy_mxlztrby_udq3wp",
+  "first_event_s": 0.328,
+  "request_id": "resp_01a2700036a27c7bb3af70d0787ad459",
+  "reasoning_started_s": 0.484,
+  "first_reasoning_token_s": 0.5,
+  "first_answer_token_s": 4.672,
+  "output": "{\n  \"claim_id\": \"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\n  \"evaluated_proposition\": \"Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"C8-PO1\",\n      \"disputed_inference\": \"PO1 NOT_ESTABLISHED: no contemporaneous ARQ audit logs or Marine Drive PEAK records are present, only POL00071236.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"quantification\",\n      \"missing_or_flawed_premise\": \"No ARQ/PEAK record is exhibited or indexed in the corpus; the packet is a management file only.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"C8-PO2\",\n      \"disputed_inference\": \"PO2 NOT_ESTABLISHED: the only statements on kit/remming are Post Office narrative, while the interview itself records an AP card-reader problem and that the kit could not be changed.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"source_integrity\",\n      \"missing_or_flawed_premise\": \"No remming log, kit record or Horizon technical report underpins the assertions that the kit was identical and no software problem existed.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
   "usage": {
-    "input_tokens": 4474,
+    "input_tokens": 5618,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 1157,
+    "output_tokens": 594,
     "output_tokens_details": {
-      "reasoning_tokens": 1067
+      "reasoning_tokens": 185
     },
-    "total_tokens": 5631
+    "total_tokens": 6212
   },
   "finish_reason": "completed",
-  "elapsed_s": 25.109
+  "elapsed_s": 14.031
 }

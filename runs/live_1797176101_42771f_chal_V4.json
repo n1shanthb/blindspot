@@ -1,0 +1,30 @@
+{
+  "label": "live_1797176101_42771f_chal_V4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8324,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.312,
+  "x_request_id": "req_proxy_mxm0g6d0_fn7c4f",
+  "first_event_s": 0.312,
+  "request_id": "resp_01a270102c3977969ffba0a005f34f58",
+  "reasoning_started_s": 0.484,
+  "first_reasoning_token_s": 0.484,
+  "first_answer_token_s": 21.047,
+  "output": "{\n  \"claim_id\": \"V4\",\n  \"evaluated_proposition\": \"Operator switching error solely caused the East-7 Feeder F-12 trip on 2024-06-11.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"PO-2\",\n      \"disputed_inference\": \"PO-2 is marked REFUTED and this is used to drive the overall status to CONTRADICTED.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"causal_inference\",\n      \"missing_or_flawed_premise\": \"The refutation rests on the documented existence of firmware defect RLY-410 (V4-C1) and on a vendor release note (V4-C4), neither of which measures what actually happened at East-7 F-12 on 2024-06-11. The assessment itself concedes 'Whether RLY-410 actually fired on this date is unproven because no event recorder/PMU trace exists.' A plausible alternative mechanism does not establish that the alternative occurred, and therefore does not establish that operator error was not the sole cause.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": true\n    },\n    {\n      \"obligation_id\": \"PO-3\",\n      \"disputed_inference\": \"PO-3 is correctly NOT_ESTABLISHED, but the overall CONTRADICTED status does not follow from it.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"applicability\",\n      \"missing_or_flawed_premise\": \"MEMO-11 shows that exclusion of other causes cannot be evidenced (no breaker event recorder, no PMU trace). That is an evidentiary gap, which supports an unresolved/not-established status, not affirmative contradiction of the proposition. The CONTRADICTED status is only sustainable if there is evidence that a non-operator cause actually operated on this event, which the corpus lacks.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": true\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 2422,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1357,
+    "output_tokens_details": {
+      "reasoning_tokens": 875
+    },
+    "total_tokens": 3779
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 34.015
+}

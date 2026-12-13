@@ -1,0 +1,29 @@
+{
+  "label": "live_1797176101_42771f_assess_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8035,
+  "max_output_tokens": 24000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.5,
+  "x_request_id": "req_proxy_mxm0fpy2_rek9hd",
+  "first_event_s": 0.5,
+  "request_id": "resp_01a2700fd91d7e5d9981ced53d563c2c",
+  "reasoning_started_s": 0.953,
+  "first_answer_token_s": 30.328,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU/breaker event-recorder logs prove that RLY-410 caused the East-7 F-12 trip.\",\n  \"subject_used\": \"East-7 F-12 trip\",\n  \"time_used\": \"East-7 F-12 trip event\",\n  \"semantic_classifications\": [\n    {\n      \"atom_id\": \"MEMO-11_south8_causation.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Engineering Note (2024-08-01)\",\n      \"epistemic_basis\": \"directly_observed\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The note records that no breaker event recorder or PMU trace was retrieved for East-7 Feeder F-12. It is a statement about missing evidence, not an independent log or measurement itself.\"\n    },\n    {\n      \"atom_id\": \"INC-05_relay_trip_bug.txt::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"Incident INC-502 narrative\",\n      \"epistemic_basis\": \"inferred\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The incident narrative attributes the F-12 trip to the RLY-410 firmware bug, but it is a narrative dispatch/incident note, not a PMU or breaker event-recorder log.\"\n    },\n    {\n      \"atom_id\": \"REL-06_relayfw_patch.json::a1\",\n      \"semantic_class\": \"recorded_assertion\",\n      \"asserted_by\": \"RelayFW patch note\",\n      \"epistemic_basis\": \"inferred\",\n      \"underlying_evidence_present\": false,\n      \"justification\": \"The patch note states that RLY-410 caused false overcurrent trips during 20 ms voltage sag and was fixed in v4.1.2. It is a vendor assertion about firmware behavior, not independent F-12 event-recorder evidence.\"\n    }\n  ],\n  \"support_vs_refutation\": {\n    \"supports_original_proposition\": [],\n    \"refutes_original_proposition\": [\n      \"MEMO-11_south8_causation.txt::a1\"\n    ],\n    \"alternative_explanations\": [],\n    \"insufficient_relevant_records\": [\n      \"No PMU trace or breaker event-recorder log for East-7 F-12 is quoted.\",\n      \"No independent-log timing sequence showing RLY-410 operation before the F-12 trip is quoted.\"\n    ]\n  },\n  \"proof_obligation_ledger\": [\n    {\n      \"obligation_id\": \"V8-O1\",\n      \"claim_id\": \"V8\",\n      \"proposition\": \"Establish that the PMU/breaker event-recorder logs are independent and authentic for the F-12 trip.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"East-7 F-12 trip event\",\n      \"applicable_evidence_ids\": [\n        \"MEMO-11_south8_causation.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [\n        \"MEMO-11_south8_causation.txt::a1\"\n      ],\n      \"unresolved_uncertainty\": \"The corpus states that no breaker event recorder or PMU trace was retrieved, so independence and authenticity cannot be assessed.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V8-O2\",\n      \"claim_id\": \"V8\",\n      \"proposition\": \"Show RLY-410 operation in the logs at a time and sequence consistent with causing the trip.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"East-7 F-12 trip event\",\n      \"applicable_evidence_ids\": [\n        \"MEMO-11_south8_causation.txt::a1\",\n        \"INC-05_relay_trip_bug.txt::a1\",\n        \"REL-06_relayfw_patch.json::a1\"\n      ],\n      \"supporting_evidence\": [\n        \"INC-05_relay_trip_bug.txt::a1\",\n        \"REL-06_relayfw_patch.json::a1\"\n      ],\n      \"refuting_evidence\": [\n        \"MEMO-11_south8_causation.txt::a1\"\n      ],\n      \"unresolved_uncertainty\": \"No event-recorder or PMU timing sequence is present. The narrative and patch note support the firmware-bug hypothesis but do not provide log-based timing proof.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    },\n    {\n      \"obligation_id\": \"V8-O3\",\n      \"claim_id\": \"V8\",\n      \"proposition\": \"Show the logs do not support a different dominant cause or a different relay operation.\",\n      \"required_quantifier\": \"single_event\",\n      \"entity_time_scope\": \"East-7 F-12 trip event\",\n      \"applicable_evidence_ids\": [\n        \"MEMO-11_south8_causation.txt::a1\"\n      ],\n      \"supporting_evidence\": [],\n      \"refuting_evidence\": [\n        \"MEMO-11_south8_causation.txt::a1\"\n      ],\n      \"unresolved_uncertainty\": \"Without any independent logs, alternative-cause discrimination cannot be performed.\",\n      \"assessment\": \"NOT_ESTABLISHED\",\n      \"necessary\": true\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"SUPPORTED\",\n  \"causal_attribution\": \"UNKNOWN\",\n  \"missing_evidence\": [\n    \"Independent PMU trace for East-7 F-12 at the trip time\",\n    \"Breaker event-recorder log for East-7 F-12 at the trip time\",\n    \"RLY-410 operation timestamp relative to the F-12 trip\",\n    \"Log-based discrimination of RLY-410 against other possible initiating causes\"\n  ],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 2492,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3749,
+    "output_tokens_details": {
+      "reasoning_tokens": 2369
+    },
+    "total_tokens": 6241
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 43.937
+}

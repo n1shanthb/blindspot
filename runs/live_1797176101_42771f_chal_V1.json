@@ -1,0 +1,29 @@
+{
+  "label": "live_1797176101_42771f_chal_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7987,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.36,
+  "x_request_id": "req_proxy_mxm0gotl_8fv1qs",
+  "first_event_s": 0.36,
+  "request_id": "resp_01a2701089ac7383b7416e9b2eeae3af",
+  "reasoning_started_s": 0.735,
+  "first_answer_token_s": 14.422,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"The maximum logged transformer oil temperature at Substation North-4 on 2024-04-12 was less than or equal to 85.0 C.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"PO-2\",\n      \"disputed_inference\": \"The maximum for 2024-04-12 is 81.2 C because the cited rows are 76.4, 81.2, and 78.9 C.\",\n      \"verified_supporting_doc_id\": \"LOG-02_north4_telemetry.csv\",\n      \"dispute_type\": \"quantification\",\n      \"missing_or_flawed_premise\": \"The cited corpus contains only three North-4 samples on 2024-04-12, at 10:00Z, 14:00Z, and 18:00Z. SPEC-15 states that SCADA exports are 4-hour oil-temperature snapshots, which implies multiple additional same-day snapshots are needed to cover the full 2024-04-12 period. The audit digest is a summary assertion and provides no raw samples to close the gap.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": true\n    },\n    {\n      \"obligation_id\": \"PO-3\",\n      \"disputed_inference\": \"No 2024-04-12 North-4 sample exceeds 85.0 C.\",\n      \"verified_supporting_doc_id\": \"LOG-02_north4_telemetry.csv\",\n      \"dispute_type\": \"applicability\",\n      \"missing_or_flawed_premise\": \"The cited samples do not demonstrate coverage of the full day or of the peak-load period referenced by the SLA. Without the missing same-day North-4 oil-temperature snapshots, a sample above 85.0 C outside 10:00Z-18:00Z cannot be ruled out.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": true\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 2539,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1881,
+    "output_tokens_details": {
+      "reasoning_tokens": 1390
+    },
+    "total_tokens": 4420
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 19.078
+}

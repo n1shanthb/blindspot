@@ -1,0 +1,30 @@
+{
+  "label": "live_1797176101_42771f_chal_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8276,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.469,
+  "x_request_id": "req_proxy_mxm0gjv7_91j62h",
+  "first_event_s": 0.469,
+  "request_id": "resp_01a27010711675cf93239867aa8df991",
+  "reasoning_started_s": 0.766,
+  "first_reasoning_token_s": 0.766,
+  "first_answer_token_s": 42.016,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test is applicable to the North-4 2024 oil-temperature SLA.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"V6-O1\",\n      \"disputed_inference\": \"North-40 and North-4 refer to the same asset or an applicable asset relationship.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"Corpus contains no asset registry or mapping between 'North-40' and 'North-4'; the naming difference is never addressed.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"V6-O2\",\n      \"disputed_inference\": \"A dielectric test measures or controls the same parameter as the 2024 oil-temperature SLA.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"Dielectric testing (oil-quality/insulation) and oil temperature are distinct measurands; no document links them.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"V6-O3\",\n      \"disputed_inference\": \"A 2021 test remains temporally valid for the 2024 SLA period.\",\n      \"verified_supporting_doc_id\": \"\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"No validity interval, retest rule, or expiration policy is stated for the 2021 dielectric test or the 2024 SLA.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 2428,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3109,
+    "output_tokens_details": {
+      "reasoning_tokens": 2624
+    },
+    "total_tokens": 5537
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 49.032
+}

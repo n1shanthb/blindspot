@@ -1,29 +1,30 @@
 {
   "label": "phase8_oracle_recovery_chal_C4_PHANTOM_TRANSACTIONS_111025",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 41491,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 43668,
+  "max_output_tokens": 16000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.328,
-  "x_request_id": "req_proxy_mxlywal8_xggxes",
-  "first_event_s": 0.328,
-  "request_id": "resp_01a26fe863b0757db6dfe396eaed1238",
-  "reasoning_started_s": 0.86,
-  "first_answer_token_s": 55.422,
-  "output": "{\n  \"claim_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n  \"evaluated_proposition\": \"Whether continual phantom transactions at FAD111025 / PC0068327 and related 2001 branches are satisfactorily resolved by 'Closed -- No fault in product' and hardware swaps.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n      \"specific_defect\": \"Concrete reasoning defect: the assessment's proof-obligation answer for \\\"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\\\" is classified as `contradicted_proposition`, but its own answer concludes UNRESOLVED as to individual causation and satisfactory explanation of each phantom event. The cited records (FUJ00086578, FUJ00086579, FUJ00086680, FUJ00086682) support unresolved/conflicting evidence, including persistence after swaps, skipped/disappearing transactions, wrong item types, and attribution by assumption or \\\"no logical explanation.\\\" They do not establish a clearly contradicted resolution.\",\n      \"supporting_doc_id\": \"FUJ00086680\",\n      \"affected_obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n      \"proposed_correction\": \"Keep the proposed overall status as UNRESOLVED, but correct the obligation classification from `contradicted_proposition` to an unresolved/conflicting-evidence finding consistent with the answer text.\",\n      \"remaining_uncertainty\": \"Whether any individual phantom-transaction event has independent ARQ/ledger reconstruction proving a specific cause remains unanswered.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "headers_s": 1.187,
+  "x_request_id": "req_proxy_mxm04ave_sgztqe",
+  "first_event_s": 1.187,
+  "request_id": "resp_01a27007bb637d5ea5a9b9cff623c56a",
+  "reasoning_started_s": 1.468,
+  "first_reasoning_token_s": 1.468,
+  "first_answer_token_s": 125.625,
+  "output": "{\n  \"claim_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n  \"evaluated_proposition\": \"Operational conclusion is valid: discrepancy isolated to user/branch error or no-fault in product, with no documented software defect.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"PO2\",\n      \"disputed_inference\": \"operational closure/explanation is consistent across contemporaneous records without unresolved conflict\",\n      \"verified_supporting_doc_id\": \"FUJ00086682\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"The PO2 refutation treats hardware/interference explanations, and the master-call statement that different calls were explained by hardware, interference, or user error, as inconsistent with the proposition. But the proposition is disjunctive: it permits 'no-fault in product' and requires only that no software defect was documented. A hardware or interference explanation does not by itself contradict that branch unless it is shown that the hardware/interference was a fault in the 'product' as used by the closure status. The assessment does not make that bridge. It also treats multiple cause categories across separate calls as an unresolved conflict, although the quantifier is timestamp_event and different events may have different causes.\",\n      \"proposed_obligation_assessment\": \"REFUTED\",\n      \"invalidates_inference\": true\n    }\n  ]\n}",
   "usage": {
-    "input_tokens": 11682,
+    "input_tokens": 12143,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 5386,
+    "output_tokens": 6738,
     "output_tokens_details": {
-      "reasoning_tokens": 4999
+      "reasoning_tokens": 6419
     },
-    "total_tokens": 17068
+    "total_tokens": 18881
   },
   "finish_reason": "completed",
-  "elapsed_s": 59.297
+  "elapsed_s": 132.234
 }

@@ -1,30 +1,30 @@
 {
   "label": "phase8_oracle_recovery_chal_C2_CALLENDAR_SQUARE_160868",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 43426,
-  "max_output_tokens": 8000,
+  "prompt_bytes": 44849,
+  "max_output_tokens": 16000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.5,
-  "x_request_id": "req_proxy_mxlyuh2k_iz5l5t",
-  "first_event_s": 0.5,
-  "request_id": "resp_01a26fe7184c7e19898b3cbad570cd8d",
-  "reasoning_started_s": 1.219,
-  "first_reasoning_token_s": 1.219,
-  "first_answer_token_s": 26.407,
-  "output": "{\n  \"claim_id\": \"C2_CALLENDAR_SQUARE_160868\",\n  \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect).\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"FUJ00083664_riposte_timeout_fixed_S90\",\n      \"specific_defect\": \"The cited contemporaneous record documents a Riposte lock/timeout software problem affecting multiple sites, expected to be fixed by S90. This directly undercuts the 'no documented software defect' and 'isolated user/branch error' conclusion.\",\n      \"supporting_doc_id\": \"FUJ00083664\",\n      \"affected_obligation\": \"Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?\",\n      \"proposed_correction\": \"Keep the status as CONTRADICTED for the operational no-defect conclusion; preserve causal_attribution as UNKNOWN because individual financial causation is not reconstructed.\",\n      \"remaining_uncertainty\": \"The records support a documented software/operational problem but do not independently reconstruct each financial discrepancy.\"\n   , \n    \"invalidates_inference\": false\n  }\n  ]\n}",
+  "headers_s": 0.343,
+  "x_request_id": "req_proxy_mxm04sh3_ovbzoj",
+  "first_event_s": 0.343,
+  "request_id": "resp_01a2700811427d2089a46fded8ca7893",
+  "reasoning_started_s": 0.547,
+  "first_reasoning_token_s": 0.547,
+  "first_answer_token_s": 151.406,
+  "output": "{\n  \"claim_id\": \"C2_CALLENDAR_SQUARE_160868\",\n  \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect) for Callendar Square FAD 160868, 2005-2010.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"PO1\",\n      \"disputed_inference\": \"Discrepancy was isolated user/branch error or no-fault, with no contemporaneous record of a software defect causing the mismatch.\",\n      \"verified_supporting_doc_id\": \"FUJ00083664\",\n      \"dispute_type\": \"causal_inference\",\n      \"missing_or_flawed_premise\": \"The same record documents a system-level Riposte lock/timeout defect (PC0126376) affecting this site, an observed receipts-and-payments mismatch, and a later note that the problem stopped once S90 was installed; the only 'user-error' support is hedged opinion ('Possibly because they follow some particular procedure') and a hedged awareness statement ('I'm not aware of other branches...?') that is later contradicted.\",\n      \"proposed_obligation_assessment\": \"REFUTED\",\n      \"invalidates_inference\": true\n    },\n    {\n      \"obligation_id\": \"PO2\",\n      \"disputed_inference\": \"Operational closure/explanation is consistent across all contemporaneous records without unresolved conflict.\",\n      \"verified_supporting_doc_id\": \"POL00028984\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"Early records treat the issue as isolated to one branch, while later records state it is 'not alone' and is 'a wider issue than just a software quirk at just one branch', actively managed as a cross-domain problem with Fujitsu; Anne Chambers also records that the root cause of severity was never found ('we never found why they were so badly affected'), so the 'no-fault' closure is not consistent.\",\n      \"proposed_obligation_assessment\": \"CONFLICTING\",\n      \"invalidates_inference\": true\n    }\n  ]\n}",
   "usage": {
-    "input_tokens": 11175,
+    "input_tokens": 11791,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 1760,
+    "output_tokens": 8009,
     "output_tokens_details": {
-      "reasoning_tokens": 1467
+      "reasoning_tokens": 7503
     },
-    "total_tokens": 12935
+    "total_tokens": 19800
   },
   "finish_reason": "completed",
-  "elapsed_s": 31.188
+  "elapsed_s": 159.781
 }

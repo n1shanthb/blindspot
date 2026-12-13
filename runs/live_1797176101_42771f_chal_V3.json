@@ -1,0 +1,30 @@
+{
+  "label": "live_1797176101_42771f_chal_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6892,
+  "max_output_tokens": 16000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.313,
+  "x_request_id": "req_proxy_mxm0hjxa_xtriev",
+  "first_event_s": 0.313,
+  "request_id": "resp_01a27011272b7f36920c8ed13ba5730f",
+  "reasoning_started_s": 0.469,
+  "first_reasoning_token_s": 0.469,
+  "first_answer_token_s": 90.859,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\n  \"challenges\": [\n    {\n      \"obligation_id\": \"V3-PO1\",\n      \"disputed_inference\": \"Whether the grounding-retrofit torque check passed.\",\n      \"verified_supporting_doc_id\": \"V3-S1\",\n      \"dispute_type\": \"source_integrity\",\n      \"missing_or_flawed_premise\": \"The only affirmative support is the contractor completion notice (V3-S1), which is an administrative assertion with no torque values. The field inspector report states the torque-wrench calibration had expired, so the physical check cannot be credited as a valid pass.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"obligation_id\": \"V3-PO2\",\n      \"disputed_inference\": \"Whether a signed CS-44 exists and is associated with West-2 Bay B-09.\",\n      \"verified_supporting_doc_id\": \"V3-S1\",\n      \"dispute_type\": \"semantics\",\n      \"missing_or_flawed_premise\": \"The completion notice asserts a signed CS-44, but the field inspector report says it was never submitted and the Q2 audit summary says it remained unsubmitted. No CS-44 document is present, so signature and possession cannot be verified; 'unsubmitted' does not by itself prove no signed copy exists anywhere, which is why NOT_ESTABLISHED rather than a stronger refutation is appropriate.\",\n      \"proposed_obligation_assessment\": \"NOT_ESTABLISHED\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1978,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3864,
+    "output_tokens_details": {
+      "reasoning_tokens": 3449
+    },
+    "total_tokens": 5842
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 97.781
+}
