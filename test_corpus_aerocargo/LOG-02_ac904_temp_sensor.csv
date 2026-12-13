@@ -1,0 +1,4 @@
+timestamp,shipment,temp_c,seal_intact,sensor_id
+2024-08-15T06:00Z,AC-904,4.2,true,SENS-Z1
+2024-08-15T12:00Z,AC-904,4.8,true,SENS-Z1
+2024-08-15T18:00Z,AC-904,4.5,true,SENS-Z1

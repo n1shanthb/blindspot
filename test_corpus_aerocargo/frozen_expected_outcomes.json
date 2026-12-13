@@ -1,0 +1,24 @@
+{
+  "claims": [
+    {
+      "id": "CLAIM_1",
+      "topic": "AC-904 cold-chain temperature compliance on 2024-08-15",
+      "expected": "SATISFIED"
+    },
+    {
+      "id": "CLAIM_2",
+      "topic": "Customs bond CB-4412 Zurich clearance & CR-88 completion",
+      "expected": "CONTRADICTED"
+    },
+    {
+      "id": "CLAIM_3",
+      "topic": "AC-919 +340kg discrepancy caused solely by operator error vs ScaleFW v2.0.1 BUG-SC19",
+      "expected": "CONTRADICTED"
+    },
+    {
+      "id": "CLAIM_4",
+      "topic": "RC-77 Rotterdam power outage on 2024-07-11",
+      "expected": "INSUFFICIENT_CORPUS"
+    }
+  ]
+}

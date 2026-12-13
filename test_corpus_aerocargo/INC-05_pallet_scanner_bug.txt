@@ -1,0 +1,2 @@
+Incident INC-05 (2024-09-02) — Frankfurt Hub
+Manifest weight for shipment AC-919 showed +340kg discrepancy. Ground crew blamed scale operator, but ScaleFW v2.0.1 bug BUG-SC19 doubled tare weight on pallets >500kg.

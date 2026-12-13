@@ -1,0 +1,1 @@
+Audit Inquiry (2024-10-05): Did refrigerated container RC-77 suffer a power outage at Rotterdam port on 2024-07-11? No Rotterdam port logs or generator telemetry for RC-77 are included in this archive.

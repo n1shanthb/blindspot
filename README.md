@@ -25,14 +25,24 @@ flowchart LR
 - **Frozen Corpus ([corpus_manifest.json](benchmark/corpus_manifest.json)):** `434` contemporaneous records (`217` `FUJ` + `217` `POL`, `2,203,147` `o200k_base` tokens).
 - **Held-Out Evaluation Reference:** `RLIT0000007` (*Bates & Ors v Post Office Ltd (No 6) [2019] EWHC 3408 (QB)*), excluded from all model-visible inputs.
 
-## Reproduction
+## Reproduction & Quick-Start for Judges
 
-1. Download `dracos/pohi-evidence` into `downloads/pohi-evidence.tar.gz` and run `python build_corpus.py`.
-2. Run deterministic verification & v2 rescore: `python verifier_v2.py`.
-3. Run automated tests: `python -m unittest test_blindspot.py -v`.
-4. Launch Investigation Workspace: `python blindspot/server.py 8765` and open `http://127.0.0.1:8765`.
-   - **Recorded Mode:** Loads saved Horizon experimental artifacts (`runs/`).
-   - **Live Mode:** Accepts arbitrary uploaded records + user-provided `SUBQ_API_KEY` (never persisted).
+1. **Instant Recorded Demo (no API key required):**
+   ```powershell
+   python blindspot/server.py 8765
+   ```
+   Open `http://127.0.0.1:8765` to explore the 434-record Horizon Evidence Landscape, Flagship `C1` Walkthrough, Archival Reader, and Benchmark Lab.
+2. **Live Investigation (BYO SubQ API Key):**
+   - Click `+ New investigation` in the top bar.
+   - Upload your own `.txt`, `.md`, `.rst`, `.csv`, `.json`, `.log`, `.pdf`, or `.docx` files—or upload the included sample operational audit corpora (`test_corpus_aquavault/` or `test_corpus_aerocargo/`, excluding `frozen_expected_outcomes.json`).
+   - Enter your private `SUBQ_API_KEY` (kept in browser memory only; never persisted or logged).
+3. **Offline Regression & Unit Tests:**
+   ```powershell
+   python -m unittest test_blindspot.py test_generic_adjudicator.py -v
+   ```
+4. **Full Horizon Corpus Reproduction (optional):**
+   - Download `dracos/pohi-evidence` into `downloads/pohi-evidence.tar.gz` and run `python build_corpus.py`.
+   - Run deterministic verification & v2 rescore: `python verifier_v2.py`.
 
 ## Limitations & Ethical-Use Documentation
 

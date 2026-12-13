@@ -748,18 +748,33 @@ function renderCertificateGroups(c) {
   const scd = c.stage_cd_review;
   const gt = c.v2_ground_truth || {};
   const dims = (scd && scd.dimensions) || c.dimensions || gt.dimensions || {};
-  const groups = [
-    ['Technical evidence', ['software_defect_established', 'potential_accounting_impact', 'actual_accounting_impact']],
-    ['Operational evidence', ['control_documented', 'control_operation_verified']],
-    ['Conclusion integrity', ['individual_causation_established', 'evidence_sufficiency']],
-  ];
-  const supp = (c.supporting_evidence || []).slice(0, 2).join(' · ') || 'None recorded';
-  const miss = (c.missing_evidence || []).slice(0, 2).join(' · ') || 'None recorded';
+  const isRec = ACTIVE_MODE === 'recorded' || ('software_defect_established' in dims);
+  const groups = isRec
+    ? [
+        ['Technical evidence', ['software_defect_established', 'potential_accounting_impact', 'actual_accounting_impact']],
+        ['Operational evidence', ['control_documented', 'control_operation_verified']],
+        ['Conclusion integrity', ['individual_causation_established', 'evidence_sufficiency']],
+      ]
+    : [
+        ['Applicability & scope', ['entity_scope_applicable', 'temporal_applicable']],
+        ['Condition & requirement', ['event_or_condition_established', 'requirement_fulfilled']],
+        ['Consequence, causation & sufficiency', ['observed_consequence', 'causal_attribution', 'evidence_sufficiency']],
+      ];
+  const supp = ((scd && scd.supporting_evidence) || c.supporting_evidence || []).slice(0, 2).join(' · ') || 'None recorded';
+  const miss = ((scd && scd.missing_evidence) || c.missing_evidence || []).slice(0, 2).join(' · ') || 'None recorded';
+
+  const ruleNotice = isRec
+    ? `<strong>Deterministic status derivation:</strong> <code>CONTRADICTED</code> requires both defect and actual accounting impact supported; <code>INSUFFICIENT_CORPUS</code> applies when a control is documented without runtime operation logs or when evidence is insufficient; <code>individual_causation_established</code> remains <code>UNKNOWN</code> without independent ledger/ARQ reconstruction.`
+    : `<strong>Domain-independent adjudication:</strong> <code>CONTRADICTED</code> applies when applicable evidence directly refutes the asserted condition or requirement (software defect not required); <code>SATISFIED</code> applies when applicable scope, period, event, and requirement are supported; <code>INSUFFICIENT_CORPUS</code> applies when required records are absent. Irrelevant dimensions are marked <code>NOT_APPLICABLE</code>.`;
 
   return `
-    <div class="notice">
-      <strong>Deterministic status derivation:</strong> <code>CONTRADICTED</code> requires both defect and actual accounting impact supported; <code>INSUFFICIENT_CORPUS</code> applies when a control is documented without runtime operation logs or when evidence is insufficient; <code>individual_causation_established</code> remains <code>UNKNOWN</code> without independent ledger/ARQ reconstruction.
-    </div>
+    ${!isRec && (c.claim_type || c.applicable_requirement) ? `
+      <div style="margin-bottom:10px;font-size:13px">
+        ${c.claim_type ? `<span class="tag blue-tag">${esc(c.claim_type.replace(/_/g, ' '))}</span>` : ''}
+        ${c.applicable_requirement ? `<span class="muted" style="margin-left:8px"><strong>Requirement:</strong> ${esc(c.applicable_requirement)}</span>` : ''}
+      </div>` : ''}
+    <div class="notice">${ruleNotice}</div>
+    ${scd && scd.status_change_reason ? `<div style="font-size:12.5px;margin-bottom:12px"><strong>Adjudication trace:</strong> Stage A <code>${esc(c.final_epistemic_status)}</code> → Reviewer <code>${esc(scd.reviewer_recommended_status || scd.derived_status)}</code> → Final <code>${esc(scd.derived_status)}</code> · <span class="muted">${esc(scd.status_change_reason)}</span></div>` : ''}
     ${groups.map(([gTitle, keys]) => `
       <div class="cert-group">
         <div class="cert-group-title">${esc(gTitle)}</div>
@@ -812,6 +827,7 @@ function workspace() {
   } else {
     center = scd ? `
       <h3>Stage C Adversarial Review &amp; Stage D Adjudication</h3>
+      ${scd.status_change_reason ? `<p style="font-size:13px"><strong>Status Trace:</strong> Stage A <code>${esc(c.final_epistemic_status)}</code> → Reviewer <code>${esc(scd.reviewer_recommended_status || scd.derived_status)}</code> → Final <code>${esc(scd.derived_status)}</code> (${esc(scd.status_change_reason)})</p>` : ''}
       <div class="notice"><strong>Adjudication Summary:</strong> ${esc(scd.revised_or_rejected_notes)}</div>
       <ul class="clean">${(scd.adversarial_challenges || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None</li>'}</ul>` : `<p class="muted">No Stage C adversarial review attached.</p>`;
   }
@@ -838,7 +854,7 @@ function workspace() {
           <button class="${workspaceTab === 'graph' ? 'active' : ''}" data-wtab="graph">Evidence Graph</button>
           ${selectedCase === 0 && ACTIVE_MODE === 'recorded' ? `<button class="${workspaceTab === 'walkthrough' ? 'active' : ''}" data-wtab="walkthrough">Flagship Walkthrough</button>` : ''}
           <button class="${workspaceTab === 'narrative' ? 'active' : ''}" data-wtab="narrative">Narrative &amp; Quotes</button>
-          <button class="${workspaceTab === 'certificate' ? 'active' : ''}" data-wtab="certificate">Assessment (7D)</button>
+          <button class="${workspaceTab === 'certificate' ? 'active' : ''}" data-wtab="certificate">${ACTIVE_MODE === 'recorded' ? 'Assessment (7D)' : 'Assessment'}</button>
           <button class="${workspaceTab === 'adversarial' ? 'active' : ''}" data-wtab="adversarial">Adversarial Review</button>
         </div>
         ${center}
@@ -857,7 +873,7 @@ function workspace() {
         <p class="muted" style="font-size:12.5px">${scd ? 'Stage A + Stage B + Stage C/D adjudicated' : 'Stage A single-pass'}</p>
         ${ACTIVE_MODE === 'recorded' ? `<hr><small>REFERENCE GROUND TRUTH (V2)</small><div style="margin:6px 0"><span class="${statusTagClass(gtStatus)}">${esc(gtStatus)}</span></div>` : ''}
         <hr>
-        <div class="notice" style="font-size:12px">Human review required for individual financial causation.</div>
+        <div class="notice" style="font-size:12px">${ACTIVE_MODE === 'recorded' ? 'Human review required for individual financial causation.' : 'Human review recommended for operational and causal conclusions.'}</div>
         <button class="outline" style="width:100%" data-view="report">Open report →</button>
       </aside>
     </div>`;
@@ -1407,7 +1423,7 @@ function render(v) {
       if (!startResp.ok) { liveErrorMsg = `Error: ${startOut.error || startResp.status}`; return; }
       liveJobId = startOut.job_id;
       while (liveRunning) {
-        await new Promise(r => setTimeout(r, 600));
+        await new Promise(r => setTimeout(r, 1200));
         const stResp = await fetch('/api/investigate/status?job_id=' + encodeURIComponent(liveJobId));
         if (!stResp.ok) break;
         const st = await stResp.json();

@@ -53,13 +53,20 @@ def build_markdown_export(data: dict) -> str:
     for c in data.get("certificates", []):
         scd = c.get("stage_cd_review") or {}
         final_st = scd.get("derived_status") or c.get("final_epistemic_status")
-        caus = (scd.get("dimensions") or {}).get("individual_causation_established") or (
+        dims = scd.get("dimensions") or c.get("dimensions") or {}
+        caus = dims.get("individual_causation_established") or dims.get("causal_attribution") or (
             "SUPPORTED" if c.get("individual_causation_proven") else "UNKNOWN"
         )
         lines.append(f"### {c.get('case_id')} — {final_st} (Stage A: {c.get('final_epistemic_status')})")
+        if c.get("claim_type"):
+            lines.append(f"- **Claim Type:** {c.get('claim_type')}")
+        if c.get("applicable_requirement"):
+            lines.append(f"- **Applicable Requirement:** {c.get('applicable_requirement')}")
         lines.append(f"- **Claim:** {c.get('claim_under_investigation')}")
         lines.append(f"- **Scope:** {c.get('entity_and_software_version_scope')} ({c.get('relevant_time_interval')})")
-        lines.append(f"- **Individual Causation Established:** {caus}")
+        lines.append(f"- **Causal Attribution:** {caus}")
+        if scd.get("status_change_reason"):
+            lines.append(f"- **Adjudication Reason:** {scd.get('status_change_reason')}")
         lines.append(f"- **Supporting:** {'; '.join(scd.get('supporting_evidence') or c.get('supporting_evidence') or [])}")
         lines.append(f"- **Contradictory:** {'; '.join(scd.get('contradictory_evidence') or c.get('contradictory_evidence') or [])}")
         lines.append(f"- **Missing:** {'; '.join(scd.get('missing_evidence') or c.get('missing_evidence') or [])}")

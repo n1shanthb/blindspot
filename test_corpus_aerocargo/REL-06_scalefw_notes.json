@@ -1,0 +1,5 @@
+{
+  "firmware": "ScaleFW v2.0.2",
+  "date": "2024-09-10",
+  "fixes": "BUG-SC19 present in v2.0.1: tare weight double-counted on pallets exceeding 500kg."
+}
