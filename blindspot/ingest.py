@@ -4,10 +4,37 @@ import base64
 import hashlib
 import io
 import json
+import os
+import tempfile
+from functools import lru_cache
+from pathlib import Path
 import re
 import tiktoken
 
-ENC = tiktoken.get_encoding("o200k_base")
+@lru_cache(maxsize=1)
+def local_tokenizer():
+    """Use o200k when its vocabulary is available locally."""
+    cache = os.environ.get("TIKTOKEN_CACHE_DIR", os.environ.get("DATA_GYM_CACHE_DIR"))
+    if cache is None:
+        cache = str(Path(tempfile.gettempdir()) / "data-gym-cache")
+    url = "https://openaipublic.blob.core.windows.net/encodings/o200k_base.tiktoken"
+    cached = Path(cache) / hashlib.sha1(url.encode()).hexdigest()
+    expected = "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+    if cache and cached.is_file() and hashlib.sha256(cached.read_bytes()).hexdigest() == expected:
+        return tiktoken.get_encoding("o200k_base")
+    return None
+
+
+def count_tokens(text):
+    tokenizer = local_tokenizer()
+    if tokenizer:
+        return len(tokenizer.encode_ordinary(text))
+    return (len(text.encode("utf-8")) + 2) // 3
+
+
+def token_estimate_method():
+    return "o200k_base" if local_tokenizer() else "UTF-8 bytes / 3 (rounded up)"
+
 ID_PAT = re.compile(
     r"\b(?:[A-Z]{2,6}-\d{2,8}|PC\d{6,7}|FAD\s*\d{5,6}|KEL\s+[A-Za-z0-9]+|HNG-X\s*[\d.]+|T\d{2}|CI\d[A-Za-z0-9_]+)\b",
     re.IGNORECASE,
@@ -123,7 +150,7 @@ def ingest_documents(raw_docs: list[dict]) -> dict:
         seen_sha.add(sha)
         seen_shingles.add(shingle)
 
-        toks = len(ENC.encode_ordinary(text))
+        toks = count_tokens(text)
         years = sorted(set(YEAR_PAT.findall(title + "\n" + text[:2500])))
         refs = sorted(set(m.group(0) for m in ID_PAT.finditer(text)))[:25]
         prefix_m = re.match(r"^([A-Za-z]{2,8})", did)

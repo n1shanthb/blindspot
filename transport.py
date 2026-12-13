@@ -1,5 +1,6 @@
 """Portable SubQ streaming transport with .env loading and raw persistence."""
 import json
+from hashlib import sha256
 import os
 import signal
 import threading
@@ -38,8 +39,9 @@ def getkey() -> str:
     return key
 
 
-def invoke(label, prompt, props, key, limit=30000, hard=660, strict=True, model="subq-savant-1.4", reasoning_effort="low"):
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+def invoke(label, prompt, props, key, limit=30000, hard=660, strict=True, model="subq-savant-1.4", reasoning_effort="low", output_dir=None):
+    directory = Path(output_dir) if output_dir is not None else OUTPUT
+    directory.mkdir(parents=True, exist_ok=True)
     p = dict(
         model=model,
         input=prompt,
@@ -65,7 +67,10 @@ def invoke(label, prompt, props, key, limit=30000, hard=660, strict=True, model=
     t = time.monotonic()
     sec = lambda: round(time.monotonic() - t, 3)
     e = dict(label=label, model=model, prompt_bytes=len(prompt.encode()), max_output_tokens=limit, strict=strict)
-    path = OUTPUT / (label + ".json")
+    e.update(prompt_hash=sha256(prompt.encode()).hexdigest(),
+             schema_hash=sha256(json.dumps(props, sort_keys=True).encode()).hexdigest(),
+             reasoning_effort=reasoning_effort, hard_deadline=hard)
+    path = directory / (label + ".json")
 
     def save():
         tmp = path.with_suffix(".tmp")

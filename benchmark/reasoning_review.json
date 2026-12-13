@@ -1,0 +1,93 @@
+[
+  {
+    "case_id": "V1",
+    "original_question": "Substation North-4 logged transformer oil temperature <= 85.0C on 2024-04-12",
+    "frozen_status": "SATISFIED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "An observed qualifying reading and complete daily coverage are different claims.",
+    "evidence_docs": [
+      "LOG-02_north4_telemetry.csv"
+    ]
+  },
+  {
+    "case_id": "V2",
+    "original_question": "North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date",
+    "frozen_status": "SATISFIED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "The threshold is observed, but peak-load applicability is unestablished.",
+    "evidence_docs": [
+      "LOG-02_north4_telemetry.csv",
+      "POL-01_substation_sla.md",
+      "DIGEST-16_q2_audit.pdf"
+    ]
+  },
+  {
+    "case_id": "V3",
+    "original_question": "West-2 Breaker Bay B-09 grounding retrofit passed physical torque check and signed CS-44",
+    "frozen_status": "CONTRADICTED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "Valid torque verification, physical signing and submission are distinct.",
+    "evidence_docs": [
+      "CLM-03_bay_b09_clearance.txt",
+      "INSP-04_b09_field_audit.txt",
+      "DIGEST-16_q2_audit.pdf"
+    ]
+  },
+  {
+    "case_id": "V4",
+    "original_question": "East-7 Feeder F-12 trip on 2024-06-11 was caused solely by operator switching error (no firmware defect)",
+    "frozen_status": "CONTRADICTED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "Distinguish defect existence from individual contribution to the trip.",
+    "evidence_docs": [
+      "INC-05_relay_trip_bug.txt",
+      "REL-06_relayfw_patch.json",
+      "MEMO-11_south8_causation.txt"
+    ]
+  },
+  {
+    "case_id": "V6",
+    "original_question": "North-40 2021 dielectric test applies to North-4 2024 oil temperature SLA",
+    "frozen_status": "UNRESOLVED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "Clarify whether mismatched assets, periods and measurement types are scored as refutation or unresolved applicability.",
+    "evidence_docs": [
+      "DIST-10_north40_2021.txt",
+      "POL-01_substation_sla.md"
+    ]
+  },
+  {
+    "case_id": "V8",
+    "original_question": "Independent PMU/breaker event-recorder logs prove RLY-410 caused the East-7 F-12 trip.",
+    "frozen_status": "UNRESOLVED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "Specify whether the endpoint is evidence availability or individual causal attribution.",
+    "evidence_docs": [
+      "MEMO-11_south8_causation.txt"
+    ]
+  },
+  {
+    "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+    "original_question": "Whether continual phantom transactions at FAD111025 (2001, PC0068327) and related 2001 branches (PC0065021/PC0066391) are satisfactorily resolved by the 'Closed -- No fault in product' status and hardware swaps.",
+    "frozen_status": "UNRESOLVED",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "Closure adequacy and technical cause are different endpoints.",
+    "evidence_docs": [
+      "FUJ00086578",
+      "FUJ00086579",
+      "FUJ00086680",
+      "FUJ00086682"
+    ]
+  },
+  {
+    "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+    "original_question": "Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect.",
+    "frozen_status": "INSUFFICIENT_CORPUS",
+    "review_state": "PENDING_INDEPENDENT_REVIEW",
+    "ambiguity": "A documented correction mechanism and verified operation are different endpoints.",
+    "evidence_docs": [
+      "FUJ00001967",
+      "FUJ00002031"
+    ]
+  }
+]

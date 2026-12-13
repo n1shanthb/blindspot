@@ -63,6 +63,37 @@ def verify_quote_span(doc_rec: dict, quote: str) -> dict:
     return {"verified": False, "kind": "unverified_or_paraphrase", "offset_norm": -1}
 
 
+def verify_quote_span_strict(raw_text: str, quote: str) -> dict:
+    """Locate a complete, case-sensitive passage and return raw character offsets."""
+    quote = quote.strip()
+    if not quote:
+        return {"verified": False, "kind": "TOO_SHORT"}
+    if quote.startswith("=== DOCUMENT "):
+        return {"verified": False, "kind": "GENERATED_HEADER"}
+
+    def occurrences(text, target):
+        return [m.start() for m in re.finditer(r"(?=" + re.escape(target) + ")", text)]
+
+    starts = occurrences(raw_text, quote)
+    spans = [(start, start + len(quote)) for start in starts]
+    kind = "EXACT_RAW"
+    if not spans:
+        kind = "EXACT_NORMALIZED_WHITESPACE"
+        runs = list(re.finditer(r"\s+|[^\s]", raw_text))
+        normalized = "".join(" " if m.group().isspace() else m.group() for m in runs)
+        target = re.sub(r"\s+", " ", quote)
+        spans = [(runs[i].start(), runs[i + len(target) - 1].end())
+                 for i in occurrences(normalized, target)]
+    if len(spans) != 1:
+        kind = "AMBIGUOUS_MATCH" if spans else "NOT_FOUND"
+        if not spans and len(quote) > 60 and quote[:60] in raw_text:
+            kind = "PREFIX_ONLY"
+        return {"verified": False, "kind": kind, "occurrences": spans}
+    start, end = spans[0]
+    return dict(verified=True, kind=kind, raw_start=start, raw_end=end,
+                matched_text=raw_text[start:end], occurrences=spans)
+
+
 def rescore_v2(arm_name: str, certs: list[dict], docs: dict[str, dict], gt_v2: dict) -> dict:
     gt_by_id = {c["case_id"]: c for c in gt_v2["cases"]}
     per_case = []

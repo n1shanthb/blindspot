@@ -2,6 +2,7 @@
 from __future__ import annotations
 import datetime as dt
 import json
+import os
 import re
 import sys
 import threading
@@ -18,6 +19,8 @@ from blindspot.recovery_pipeline import (
     build_claim_contract_from_dict,
     run_compiled_claim_pipeline,
 )
+from blindspot.direct_reasoning import (ReasoningConfig, prepare_questions,
+                                        run_evidence_investigation)
 from blindspot.ingest import assemble_global_context, ingest_documents
 from pipeline_v2 import stage_b_verify
 
@@ -120,8 +123,13 @@ def run_live_investigation(
     title: str = "Live Operational Investigation",
     progress_cb=None,
     cancel_event: threading.Event | None = None,
+    reasoning_mode: str | None = None,
 ) -> dict:
     """Run a real live investigation against Savant with user-provided API key."""
+    started = time.monotonic()
+    mode = reasoning_mode or os.environ.get("BLINDSPOT_REASONING_MODE", "legacy")
+    if mode not in {"legacy", "direct", "global_direct"}:
+        raise ValueError(f"Unknown live reasoning mode {mode}")
     inv_id = f"live_{int(time.time())}_{uuid.uuid4().hex[:6]}"
     created_at = dt.datetime.now(dt.timezone.utc).isoformat()
     errors: list[str] = []
@@ -174,6 +182,33 @@ def run_live_investigation(
     for d in ingested["documents"]:
         norm = re.sub(r"\s+", " ", f"=== DOCUMENT {d['id']} | TITLE: {d['title']} | YEARS: {','.join(d.get('years', []))} ===\n{d['text']}")
         doc_map[d["id"]] = {"raw": d["text"], "norm": norm, "norm_lower": norm.lower(), "meta": d}
+
+    if mode != "legacy":
+        eligible = {m["id"]: doc_map[m["id"]] for m in included_meta}
+        limitations = [
+            {"doc_id": m["id"], "limitation": m["reason"]} for m in omitted_meta
+        ]
+        result = run_evidence_investigation(
+            prepare_questions(objective), context_text, eligible, api_key, inv_id,
+            RUNS, ReasoningConfig(mode), emit, cancel_event, limitations=limitations,
+        )
+        result.update(
+            id=inv_id, mode="live", title=title or "Live Operational Investigation",
+            objective=objective, created_at=created_at, model="subq-savant-1.4",
+            errors=errors, stage_cd_status=result["status"],
+            run_usage=result["total_usage"], stage_cd_usage=None, stage_cd_elapsed_s=None,
+            corpus_summary={
+                **{key: ingested[key] for key in ("accepted_count", "duplicate_count",
+                                                  "skipped_count", "total_o200k_tokens")},
+                "omitted_count": len(omitted_meta), "documents_all": included_meta,
+            },
+            executive_summary=_build_executive_summary(
+                result["certificates"], len(included_meta), "live"),
+        )
+        emit("persisting", "Saving evidence, conclusions and provenance.")
+        result["wall_elapsed_s"] = result["elapsed_s"] = time.monotonic() - started
+        _persist_investigation(result, doc_map)
+        return result
 
     # Phase 2: Freeze immutable ClaimContracts from objective + document index before evidence discovery
     emit("ingesting", f"Freezing immutable ClaimContracts from objective ({len(included_meta)} indexed records)...")
