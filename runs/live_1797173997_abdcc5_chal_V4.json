@@ -1,0 +1,29 @@
+{
+  "label": "live_1797173997_abdcc5_chal_V4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5351,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.844,
+  "x_request_id": "req_proxy_mxlz7qp2_nalzsm",
+  "first_event_s": 0.844,
+  "request_id": "resp_01a26ff08ac170069f607cdc86eb7151",
+  "reasoning_started_s": 2.453,
+  "first_answer_token_s": 25.391,
+  "output": "{\n  \"claim_id\": \"V4\",\n  \"evaluated_proposition\": \"Operator switching error alone caused the East-7 Feeder F-12 trip on 2024-06-11.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V4-E1\",\n      \"specific_defect\": \"No invalidation defect is established. The assessment keeps the proposition and time scope fixed, and its contradiction rests on original text: INC-05 states the dispatch log initially blamed operator switching error but that RelayFW v4.1.0 bug RLY-410 falsely triggers an overcurrent trip on a 20 ms sag; REL-06 confirms that RLY-410 was fixed in v4.1.2. This directly undercuts sole operator-error causation.\",\n      \"supporting_doc_id\": \"INC-05_relay_trip_bug.txt\",\n      \"affected_obligation\": \"Inspect RLY-410 relay and firmware event records for any defect or misoperation at the trip time.\",\n      \"proposed_correction\": \"None required for the inference. Minor citation hygiene: MEMO-11_south8_causation.txt is not among the supplied original passages, but the missing-trace finding is independently supported by the INC-05 engineering note.\",\n      \"remaining_uncertainty\": \"The exact initiating sequence remains uncertain because no breaker event recorder or PMU trace was retrieved, but that uncertainty does not restore the sole-operator-error attribution.\"\n    ,\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1581,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1514,
+    "output_tokens_details": {
+      "reasoning_tokens": 1173
+    },
+    "total_tokens": 3095
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 32.734
+}

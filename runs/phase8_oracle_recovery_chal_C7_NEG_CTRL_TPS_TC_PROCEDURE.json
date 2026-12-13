@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C7_NEG_CTRL_TPS_TC_PROCEDURE",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 16643,
+  "prompt_bytes": 17706,
   "max_output_tokens": 8000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.578,
-  "x_request_id": "req_proxy_mxlxfsn7_6fdhqz",
-  "first_event_s": 0.578,
-  "request_id": "resp_01a26fc303d876ec9d256599ad99aca3",
-  "reasoning_started_s": 0.89,
-  "first_answer_token_s": 14.312,
-  "output": "{\n  \"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n  \"evaluated_proposition\": \"Control/procedure documentation proves a software defect corrupting individual branch accounts (Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect).\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C7_A1\",\n      \"specific_defect\": \"none\",\n      \"supporting_doc_id\": \"FUJ00001967\",\n      \"affected_obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"proposed_correction\": \"No correction required. The cited text (transaction corrections file from POLFS, load log, BIM report on undeliverable corrections) supports the assessment's finding that the document describes a controlled delivery/exception mechanism, not an accounting-corrupting defect.\",\n      \"remaining_uncertainty\": \"The assessment classifies the first obligation as 'contradicted_proposition' and the second as 'missing_evidence', yet returns a single status of UNRESOLVED. Because the documentary record affirmatively refutes the defect proposition while runtime/branch-level corruption is simply absent from the corpus, the UNRESOLVED status is a conservative but defensible resolution; a reader could equally read the first obligation as pointing toward a REFUTED outcome. This is a status-granularity ambiguity, not a reasoning defect that invalidates the inference.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "headers_s": 0.375,
+  "x_request_id": "req_proxy_mxlyuehm_lxe8t0",
+  "first_event_s": 0.375,
+  "request_id": "resp_01a26fe70ae27d338e68591084d543ab",
+  "reasoning_started_s": 0.875,
+  "first_answer_token_s": 7.063,
+  "output": "{\n \"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n \"evaluated_proposition\": \"Control/procedure documentation proves a software defect corrupting individual branch accounts.\",\n \"challenges\":  [] \n\n}",
   "usage": {
-    "input_tokens": 4287,
+    "input_tokens": 4531,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 1921,
+    "output_tokens": 595,
     "output_tokens_details": {
-      "reasoning_tokens": 1553
+      "reasoning_tokens": 540
     },
-    "total_tokens": 6208
+    "total_tokens": 5126
   },
   "finish_reason": "completed",
-  "elapsed_s": 17.734
+  "elapsed_s": 7.641
 }

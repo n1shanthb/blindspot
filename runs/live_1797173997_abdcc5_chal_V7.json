@@ -1,0 +1,29 @@
+{
+  "label": "live_1797173997_abdcc5_chal_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4203,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.75,
+  "x_request_id": "req_proxy_mxlz6q0t_nl8swu",
+  "first_event_s": 0.75,
+  "request_id": "resp_01a26fefd0407b7b8f52a0b447af45f7",
+  "reasoning_started_s": 4.031,
+  "first_answer_token_s": 4.609,
+  "output": "{\n \"claim_id\": \"V7\",\n \"evaluated_proposition\": \"Tree contact on span 14 caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n \"challenges\": []\n}",
+  "usage": {
+    "input_tokens": 1230,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 88,
+    "output_tokens_details": {
+      "reasoning_tokens": 36
+    },
+    "total_tokens": 1318
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 4.937
+}

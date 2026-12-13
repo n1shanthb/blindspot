@@ -1,0 +1,29 @@
+{
+  "label": "live_1797173997_abdcc5_assess_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8639,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxlz651u_zxiqru",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a26fef6617757e99ee4411761d8b7e",
+  "reasoning_started_s": 1.625,
+  "first_answer_token_s": 21.687,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshot records for 2024-04-12 satisfy SLA Section 1.2 requirements for that date.\",\n  \"subject_used\": \"North-4\",\n  \"time_used\": \"2024-04-12\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Extract the snapshot completeness, freshness, and quality requirements of SLA Section 1.2.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"The SLA requires North-4 to log transformer oil temperature <= 85.0C during peak load on 2024-04-12. The telemetry spec states 4-hour oil-temperature snapshots.\",\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"SPEC-15_scada_telemetry.docx\"]\n    },\n    {\n      \"obligation\": \"Count expected versus present North-4 snapshots for 2024-04-12 and check timestamp freshness and quality flags.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Only three North-4 snapshots are cited for 2024-04-12: 10:00Z, 14:00Z, and 18:00Z, all NOMINAL and all below 85C. The cited passages do not establish the full-day expected count, do not identify the peak-load interval, and do not show whether missing intervals exist. Therefore completeness against SLA Section 1.2 cannot be confirmed.\",\n      \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\", \"SPEC-15_scada_telemetry.docx\", \"DIGEST-16_q2_audit.pdf\"]\n    },\n    {\n      \"obligation\": \"Verify whether any gaps are documented exceptions permitted by the SLA.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"No cited passage documents any outage, data gap, or permitted SLA exception for North-4 on 2024-04-12.\",\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"LOG-02_north4_telemetry.csv\"]\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"SUPPORTED\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\"\n  ,\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n  \"supporting_evidence\": [\"V2-S1\", \"V2-S2\", \"V2-S3\", \"V2-C1\", \"V2-C2\", \"V2-C3\"],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"Full-day expected snapshot count for North-4 on 2024-04-12.\",\n    \"Identification of the peak-load interval required by SLA Section 1.2.\",\n    \"Documentation that any missing snapshot intervals are permitted exceptions.\"\n  ],\n  \"alternative_explanations\": [\n    \"The three cited snapshots may satisfy the per-reading <=85C threshold, but they do not prove full SLA Section 1.2 compliance for the date because peak load and completeness are unverified.\"\n  ],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\"\n}",
+  "usage": {
+    "input_tokens": 3005,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3162,
+    "output_tokens_details": {
+      "reasoning_tokens": 2364
+    },
+    "total_tokens": 6167
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 30.422
+}

@@ -1,0 +1,30 @@
+{
+  "label": "live_1797173997_abdcc5_assess_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 2681,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.563,
+  "x_request_id": "req_proxy_mxlz652d_7lurme",
+  "first_event_s": 0.563,
+  "request_id": "resp_01a26fef66287f44ba2dcc5bb3eabb5c",
+  "reasoning_started_s": 0.828,
+  "first_reasoning_token_s": 0.828,
+  "first_answer_token_s": 7.0,
+  "output": "{\n \"claim_id\": \"V5\",\n \"evaluated_proposition\": \"South-1 standby generator operated under load during every required weekly load-bank test in 2024.\",\n \"subject_used\": \"South-1 standby generator\",\n \"time_used\": \"2024 full year\",\n \"obligation_answers\": [\n  {\n   \"obligation\": \"Assemble the complete 2024 weekly test schedule, including makeup or rescheduled tests.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"No 2024 weekly load-bank test schedule for South-1 is present in the corpus. The only related document, CTRL-07_backup_gen_sop.txt, states the 2023 requirement and contains no 2024 schedule.\"\n  ,\n  \"cited_doc_ids\": []\n  },\n  {\n   \"obligation\": \"For each required week, show the load bank was actually applied and the generator ran or responded.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"No per-week test records, load-bank logs, or generator run/response records for 2024 were found.\"\n  ,\n  \"cited_doc_ids\": []\n  },\n  {\n   \"obligation\": \"Reconcile missed, aborted, or bypassed tests against the control requirement.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"No records of missed, aborted, or bypassed tests exist in the corpus, so no reconciliation against CTRL-07 can be performed.\"\n  ,\n  \"cited_doc_ids\": []\n  }\n ],\n \"additional_evidence_atoms\": [],\n \"dimensions\": {\n  \"entity_scope_applicable\": \"NOT_APPLICABLE\",\n  \"temporal_applicable\": \"NOT_APPLICABLE\",\n  \"event_or_condition_established\": \"NOT_APPLICABLE\",\n  \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n  \"observed_consequence\": \"NOT_APPLICABLE\",\n  \"causal_attribution\": \"NOT_APPLICABLE\",\n  \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n },\n \"supporting_evidence\": [],\n \"contradictory_evidence\": [],\n \"missing_evidence\": [\n  \"2024 weekly load-bank test schedule for South-1, including makeup or rescheduled tests\",\n  \"Per-week evidence that load was applied and the generator ran or responded\",\n  \"Reconciliation of any missed, aborted, or bypassed tests against CTRL-07\"\n ],\n \"alternative_explanations\": [],\n \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 694,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 811,
+    "output_tokens_details": {
+      "reasoning_tokens": 238
+    },
+    "total_tokens": 1505
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 17.782
+}

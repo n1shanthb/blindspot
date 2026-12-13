@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C3_DALMELLINGTON_OUTREACH_2248433",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 42029,
+  "prompt_bytes": 41843,
   "max_output_tokens": 8000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 1.063,
-  "x_request_id": "req_proxy_mxlxe5gi_6bbara",
-  "first_event_s": 1.063,
-  "request_id": "resp_01a26fc1daa57e07980e0f27041fe736",
-  "reasoning_started_s": 1.579,
-  "first_answer_token_s": 43.829,
-  "output": "{\n  \"claim_id\": \"C3_DALMELLINGTON_OUTREACH_2248433\",\n  \"evaluated_proposition\": \"Whether transaction discrepancies at Dalmellington Outreach Service (2248433, 2015, PC0246997/PC0247207) were properly dismissed as no-fault or reflected a documented Branch Outreach software defect requiring a fix.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"N/A\",\n      \"specific_defect\": \"\",\n      \"supporting_doc_id\": \"\",\n      \"affected_obligation\": \"\",\n      \"proposed_correction\": \"\",\n      \"remaining_uncertainty\": \"\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "headers_s": 0.593,
+  "x_request_id": "req_proxy_mxlyv8m5_m5jq29",
+  "first_event_s": 0.593,
+  "request_id": "resp_01a26fe7a3d472c995d2a4964fce9f1a",
+  "reasoning_started_s": 0.937,
+  "first_answer_token_s": 26.64,
+  "output": "{\n  \"claim_id\": \"C3_DALMELLINGTON_OUTREACH_2248433\",\n  \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect).\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C3-A2\",\n      \"specific_defect\": \"CITED_QUOTE_NOT_FOUND_IN_ORIGINAL\",\n      \"supporting_doc_id\": \"FUJ00085913\",\n      \"affected_obligation\": \"Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?\",\n      \"proposed_correction\": \"The quoted span \\\"the code does not clean up properly if we are force logged off during the post-login-checks\\\" is not present in the supplied original passages of FUJ00085913 or FUJ00085838, so it cannot be verified against the original text.\",\n      \"remaining_uncertainty\": \"Unverifiable citation; the underlying conclusion that a software defect exists is still supported by other verifiable text.\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"evidence_atom_id\": \"C3-A4\",\n      \"specific_defect\": \"CITED_QUOTE_NOT_FOUND_IN_ORIGINAL\",\n      \"supporting_doc_id\": \"POL00028742\",\n      \"affected_obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n      \"proposed_correction\": \"The quoted span \\\"Defect cause updated to 41 -- General - in Procedure\\\" does not appear in the supplied POL00028742 passage (which ends mid-document), so the 'conflicting classification' finding cannot be confirmed from the text provided.\",\n      \"remaining_uncertainty\": \"The document is truncated; the line may exist later in the original.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
   "usage": {
-    "input_tokens": 11976,
+    "input_tokens": 11419,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 4296,
+    "output_tokens": 3148,
     "output_tokens_details": {
-      "reasoning_tokens": 4130
+      "reasoning_tokens": 2700
     },
-    "total_tokens": 16272
+    "total_tokens": 14567
   },
   "finish_reason": "completed",
-  "elapsed_s": 45.219
+  "elapsed_s": 30.562
 }

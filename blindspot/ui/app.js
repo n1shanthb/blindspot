@@ -814,6 +814,7 @@ function workspace() {
         <div class="notice" style="margin-bottom:14px">
           <strong>Immutable ClaimContract (${esc(c.claim_contract.claim_type)} · ${esc(c.claim_contract.quantifiers)}):</strong> ${esc(c.claim_contract.proposition)}<br>
           <small class="muted">Subject: ${esc(c.claim_contract.subject_entity)} · Time: ${esc(c.claim_contract.time_scope)} · Polarity: ${esc(c.claim_contract.polarity)}</small>
+          ${c.compilation_coverage ? `<div style="margin-top:6px"><span class="tag ${c.compilation_coverage.state === 'COMPLETE_WITH_EVIDENCE' ? 'verified' : (c.compilation_coverage.state === 'EXPLICIT_NO_EVIDENCE_FOUND' ? 'amber' : 'warn')}">Compiler: ${esc(c.compilation_coverage.state)} (${c.compilation_coverage.verified_count}/${c.compilation_coverage.atom_count} verified)</span></div>` : ''}
         </div>` : ''}
       ${(c.obligation_answers && c.obligation_answers.length) ? `
         <h3>Proof obligations</h3>

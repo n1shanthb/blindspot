@@ -21,11 +21,17 @@ def main():
     assert len(upload_files) == 16
 
     srv = subprocess.Popen(
-        [sys.executable, str(BASE / "blindspot" / "server.py"), "8775"],
+        [sys.executable, str(BASE / "blindspot" / "server.py"), "8776"],
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
     )
-    time.sleep(2)
+    import urllib.request
+    for _ in range(20):
+        try:
+            urllib.request.urlopen("http://127.0.0.1:8776/api/health", timeout=1)
+            break
+        except Exception:
+            time.sleep(0.5)
     try:
         with sync_playwright() as p:
             b = p.chromium.launch(
@@ -36,7 +42,7 @@ def main():
             errs = []
             page.on("pageerror", lambda e: errs.append(str(e)))
 
-            page.goto("http://127.0.0.1:8775/#new")
+            page.goto("http://127.0.0.1:8776/#new")
             page.wait_for_selector("#dropzone")
             page.set_input_files("#files", upload_files)
             page.locator("#live-title").fill("GridPulse Substation Operations Audit (2024)")
@@ -71,7 +77,7 @@ def main():
             page.wait_for_timeout(200)
             page.screenshot(path=str(SHOTS / "grid_03_contract_obligations_1440.png"))
 
-            page.locator("button[data-view='report']").click()
+            page.locator("button[data-view='report']").first.click()
             page.wait_for_selector("#export-md")
             page.screenshot(path=str(SHOTS / "grid_04_report_1440.png"))
 

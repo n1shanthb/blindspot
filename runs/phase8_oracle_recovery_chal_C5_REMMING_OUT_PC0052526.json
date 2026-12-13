@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C5_REMMING_OUT_PC0052526",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 11788,
+  "prompt_bytes": 13534,
   "max_output_tokens": 8000,
   "strict": true,
-  "status": "completed",
+  "status": "incomplete",
   "http": 200,
-  "headers_s": 0.516,
-  "x_request_id": "req_proxy_mxlxf674_i0nipt",
-  "first_event_s": 0.516,
-  "request_id": "resp_01a26fc292247405b0a826bff745b1fa",
-  "reasoning_started_s": 1.0,
-  "first_answer_token_s": 19.219,
-  "output": "{\n  \"claim_id\": \"C5_REMMING_OUT_PC0052526\",\n  \"evaluated_proposition\": \"The 'Closed -- No fault in product' resolution adequately supports the operational conclusion that the discrepancy was isolated user/branch error (or no-fault in product), with no documented software defect.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C5_A4\",\n      \"specific_defect\": \"The proposed_status is CONTRADICTED, but every dimension finding and every obligation answer in the same assessment is SUPPORTED or inapplicable. The status therefore contradicts the assessment's own reasoning and the cited contemporaneous record.\",\n      \"supporting_doc_id\": \"FUJ00066821\",\n      \"affected_obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n      \"proposed_correction\": \"Recommend SUPPORTED: the PEAK log records 'Category 62 -No fault in product' and 'Defect cause updated to 39:General - User Knowledge', and the 04-Sep narrative explains the 155 difference as a rem-out/cheque-report mismatch (4768.22 vs 4923.22).\",\n      \"remaining_uncertainty\": \"The packet has no independent ARQ/ledger reconstruction or helpline recording, and the \u00a3159 cash-short element is not separately reconciled in the record; this limits individual financial causation but does not contradict the documented operational closure.\"\n    , \"invalidates_inference\": true\n    }\n  ]\n}",
+  "headers_s": 0.297,
+  "x_request_id": "req_proxy_mxlyty3r_2rgca7",
+  "first_event_s": 0.297,
+  "request_id": "resp_01a26fe6b7ea7586b5aac7a1b3877f89",
+  "reasoning_started_s": 0.922,
+  "first_answer_token_s": 65.812,
+  "output": "{\"claim_id\": \"C5_REMMING_OUT_PC0052526\", \"evaluated_proposition\": \"Whether the \u00a3159 cash / -\u00a3155 cheque discrepancy in PC0052526 (Aug 2000, CSR-CI3_2R) after remming out \u00a3347 and following helpline advice is adequately supported by the 'Closed -- No fault in product' resolution.\", \"challenges\": [{\"evidence_atom_id\": \"FUJ00066821\", \"specific_defect\": \"Partial reconciliation is described as full reconciliation. The record's stated discrepancy is two-fold ('\u00a3159 short in cash & minus \u00a3155 in chqs on bala'), but the final explanation addresses only the cheque side ('4768.22 on the cheque report ... remmed out 492",
   "usage": {
-    "input_tokens": 3315,
+    "input_tokens": 3837,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 2474,
+    "output_tokens": 8000,
     "output_tokens_details": {
-      "reasoning_tokens": 2124
+      "reasoning_tokens": 7834
     },
-    "total_tokens": 5789
+    "total_tokens": 11837
   },
-  "finish_reason": "completed",
-  "elapsed_s": 22.078
+  "finish_reason": "max_output_tokens",
+  "elapsed_s": 67.109
 }

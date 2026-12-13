@@ -1,0 +1,51 @@
+[
+  {
+    "strategy": "B_claim_indexed_1call",
+    "calls": 1,
+    "claims_covered": "0/8",
+    "claims_with_verified_ev": "0/8",
+    "verified_atoms": "0/0",
+    "input_tokens": 3397,
+    "reasoning_tokens": 6944,
+    "visible_output_tokens": 763,
+    "elapsed_s": 124.97,
+    "finishes": [
+      "completed"
+    ],
+    "coverage": {
+      "V1": "MISSING_COMPILER_OUTPUT",
+      "V2": "MISSING_COMPILER_OUTPUT",
+      "V3": "MISSING_COMPILER_OUTPUT",
+      "V4": "MISSING_COMPILER_OUTPUT",
+      "V5": "MISSING_COMPILER_OUTPUT",
+      "V6": "MISSING_COMPILER_OUTPUT",
+      "V7": "MISSING_COMPILER_OUTPUT",
+      "V8": "MISSING_COMPILER_OUTPUT"
+    }
+  },
+  {
+    "strategy": "D_4claim_batches",
+    "calls": 2,
+    "claims_covered": "8/8",
+    "claims_with_verified_ev": "8/8",
+    "verified_atoms": "33/33",
+    "input_tokens": 4923,
+    "reasoning_tokens": 8623,
+    "visible_output_tokens": 7516,
+    "elapsed_s": 230.98,
+    "finishes": [
+      "completed",
+      "completed"
+    ],
+    "coverage": {
+      "V1": "COMPLETE_WITH_EVIDENCE",
+      "V2": "COMPLETE_WITH_EVIDENCE",
+      "V3": "COMPLETE_WITH_EVIDENCE",
+      "V4": "COMPLETE_WITH_EVIDENCE",
+      "V5": "COMPLETE_WITH_EVIDENCE",
+      "V6": "COMPLETE_WITH_EVIDENCE",
+      "V7": "COMPLETE_WITH_EVIDENCE",
+      "V8": "COMPLETE_WITH_EVIDENCE"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "label": "live_1797173997_abdcc5_chal_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5148,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 2.25,
+  "x_request_id": "req_proxy_mxlz6y7k_vmpgex",
+  "first_event_s": 2.25,
+  "request_id": "resp_01a26feffdc77dc1ab4f44bd5d1ca6f2",
+  "reasoning_started_s": 3.578,
+  "first_answer_token_s": 36.0,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"North-4 transformer oil temperature telemetry for 2024-04-12 contains no sample above 85.0\u00b0C.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"LOG-02-completeness\",\n      \"specific_defect\": \"Incomplete sampling of the 24-hour window: LOG-02 supplies only 10:00Z, 14:00Z and 18:00Z, whereas SPEC-15 specifies 4-hour SCADA snapshots (~6/day). Intervals 00:00Z, 04:00Z, 08:00Z, 20:00Z and 22:00Z are unrepresented, so an exceedance could exist in unexported data.\",\n      \"supporting_doc_id\": \"SPEC-15_scada_telemetry.docx\",\n      \"affected_obligation\": \"Reconcile duplicate or missing intervals that could hide an exceedance on that date.\",\n      \"proposed_correction\": \"Keep the claim UNRESOLVED; do not affirm 'no sample above 85.0\u00b0C' until the missing snapshots or an interval-reconciliation record is supplied.\",\n      \"remaining_uncertainty\": \"Whether the omitted intervals are genuinely absent from the SCADA export or simply not included in the corpus.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1660,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2320,
+    "output_tokens_details": {
+      "reasoning_tokens": 2005
+    },
+    "total_tokens": 3980
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 39.203
+}

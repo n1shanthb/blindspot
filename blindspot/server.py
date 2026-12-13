@@ -62,6 +62,9 @@ def build_markdown_export(data: dict) -> str:
             lines.append(f"- **Claim Type:** {c.get('claim_type')}")
         if c.get("applicable_requirement"):
             lines.append(f"- **Applicable Requirement:** {c.get('applicable_requirement')}")
+        if c.get("compilation_coverage"):
+            cov = c["compilation_coverage"]
+            lines.append(f"- **Compiler Coverage:** `{cov.get('state')}` ({cov.get('verified_count')}/{cov.get('atom_count')} verified atoms)")
         lines.append(f"- **Claim:** {c.get('claim_under_investigation')}")
         lines.append(f"- **Scope:** {c.get('entity_and_software_version_scope')} ({c.get('relevant_time_interval')})")
         lines.append(f"- **Causal Attribution:** {caus}")

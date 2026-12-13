@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_assess_C7_NEG_CTRL_TPS_TC_PROCEDURE",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 17770,
+  "prompt_bytes": 18385,
   "max_output_tokens": 12000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.594,
-  "x_request_id": "req_proxy_mxlxf4ea_p03fch",
-  "first_event_s": 0.594,
-  "request_id": "resp_01a26fc289c67adf87d76929be9a68d0",
-  "reasoning_started_s": 1.078,
-  "first_answer_token_s": 24.922,
-  "output": "{\n  \"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n  \"evaluated_proposition\": \"Control/procedure documentation proves a software defect corrupting individual branch accounts (Whether the TPS Reconciliation & Incident Management procedure (CS/PRO/I11 v5.0, Oct 2005) documents a valid operational mechanism for delivering Transaction Corrections rather than an accounting-corrupting defect).\",\n  \"subject_used\": \"CS/PRO/I11 v5.0 (FUJ00001967)\",\n  \"time_used\": \"17/10/2005\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"No. The document is a reconciliation and incident management procedure. It describes a daily transaction corrections file received from POLFS with a log of successfully loaded corrections (C7_A1), BIM-report exception handling for undeliverable corrections (C7_A2), and one Business Incident per corrected error (C7_A3). Its stated purpose is to set out reconciliation and incident management procedures (C7_A4). Nothing in it establishes an accounting-corrupting software defect; it documents a controlled delivery and exception mechanism.\"\n    ,\n      \"cited_doc_ids\": [\"FUJ00001967\"]\n    },\n    {\n      \"obligation\": \"Is runtime operation or branch-specific accounting corruption independently verified in this corpus?\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No. The corpus contains the procedure document only. There is no branch-specific runtime data, PEAK/KEL log, or operational record showing that the procedure corrupted individual branch accounts. The coverage limitation confirms this gap.\",\n      \"cited_doc_ids\": [\"FUJ00001967\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n  },\n  \"supporting_evidence\": [\"C7_A1\", \"C7_A2\", \"C7_A3\", \"C7_A4\"],\n  \"contradictory_evidence\": [\"C7_A1\", \"C7_A2\", \"C7_A3\", \"C7_A4\"],\n  \"missing_evidence\": [\n    \"Branch-specific runtime or accounting records showing individual branch accounts corrupted by the procedure\",\n    \"PEAK/KEL incident logs or operational data tying any discrepancy to a software defect rather than the documented correction mechanism\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "headers_s": 0.515,
+  "x_request_id": "req_proxy_mxlytf6a_lxjar1",
+  "first_event_s": 0.515,
+  "request_id": "resp_01a26fe658147ca3b4890b1274692662",
+  "reasoning_started_s": 2.046,
+  "first_answer_token_s": 37.687,
+  "output": "{\n  \"claim_id\": \"C7_NEG_CTRL_TPS_TC_PROCEDURE\",\n  \"evaluated_proposition\": \"Control/procedure documentation proves a software defect corrupting individual branch accounts.\",\n  \"subject_used\": \"FUJ00001967, TPS Reconciliation & Incident Management, CS/PRO/I11 v5.0, 17/10/2005\",\n  \"time_used\": \"2005 procedure; contemporaneous with the TPS/S80 procedure context\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"No. FUJ00001967 documents TPS reconciliation and incident management, including receipt of a daily transaction corrections file from POLFS, logging of successfully loaded corrections, and BIM escalation where corrections cannot be delivered to a branch. It does not establish an accounting-corrupting software defect.\"\n    ,\n      \"cited_doc_ids\": [\"FUJ00001967\"]\n    },\n    {\n      \"obligation\": \"Is runtime operation or branch-specific accounting corruption independently verified in this corpus?\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"No. There is no independent runtime log, branch-specific accounting record, or corruption evidence in the packet. The procedure evidence shows an operational delivery and exception mechanism, not branch-account corruption.\",\n      \"cited_doc_ids\": [\"FUJ00001967\"]\n    }\n  ],\n  \"additional_evidence_atoms\": [\n    {\n      \"doc_id\": \"FUJ00001967\",\n      \"quote_span\": \"which shows how many transaction corrections have actually been successfully loaded into the TPS.\",\n      \"role\": \"contextual\",\n      \"subject\": \"transaction_corrections\",\n      \"predicate\": \"delivery_logging\",\n      \"object\": \"successful TPS loading count\"\n    },\n    {\n      \"doc_id\": \"FUJ00001967\",\n      \"quote_span\": \"Should there be any transaction corrections which cannot be delivered to the individual branch, Fujitsu MSU will raise a BIM report and inform POL Finance of this exception in line with the Day J Service Level Target for processing transaction corrections.\",\n      \"role\": \"supporting\",\n      \"subject\": \"Fujitsu_MSU\",\n      \"predicate\": \"exception_handling\",\n      \"object\": \"BIM report and POL Finance notification for undelivered branch corrections\"\n    },\n    {\n      \"doc_id\": \"FUJ00001967\",\n      \"quote_span\": \"NB: For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose.\",\n      \"role\": \"contextual\",\n      \"subject\": \"POLFS_POLMIS\",\n      \"predicate\": \"financial_integrity_limitation\",\n      \"object\": \"no formal reconciliation between POLFS and POLMIS\"\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n  \"supporting_evidence\": [\"FUJ00001967\"],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"No evidence of a software defect corrupting individual branch accounts.\",\n    \"No runtime operation or branch-specific accounting corruption records.\",\n    \"No causal link between the TPS transaction-corrections procedure and branch-account corruption.\"\n  ],\n  \"alternative_explanations\": [\n    \"User error\",\n    \"No fault\",\n    \"Undelivered transaction corrections handled through the documented BIM exception route\"\n  ],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
   "usage": {
-    "input_tokens": 4757,
+    "input_tokens": 5005,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 3127,
+    "output_tokens": 4144,
     "output_tokens_details": {
-      "reasoning_tokens": 2472
+      "reasoning_tokens": 3216
     },
-    "total_tokens": 7884
+    "total_tokens": 9149
   },
   "finish_reason": "completed",
-  "elapsed_s": 31.266
+  "elapsed_s": 45.937
 }

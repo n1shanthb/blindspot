@@ -1,0 +1,30 @@
+{
+  "label": "phase5_B_claim_indexed",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 11201,
+  "max_output_tokens": 40000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.453,
+  "x_request_id": "req_proxy_mxlyh6tt_uvt1ol",
+  "first_event_s": 0.453,
+  "request_id": "resp_01a26fdda2d978bf9f66e58f90d1c737",
+  "reasoning_started_s": 0.812,
+  "first_reasoning_token_s": 0.812,
+  "first_answer_token_s": 112.141,
+  "output": "{\n  \"claims_by_id\": {\n    \"V1\": {\n      \"claim_id\": \"V1\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V2\": {\n      \"claim_id\": \"V2\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V3\": {\n      \"claim_id\": \"V3\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V4\": {\n      \"claim_id\": \"V4\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V5\": {\n      \"claim_id\": \"V5\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V6\": {\n      \"claim_id\": \"V6\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V7\": {\n      \"claim_id\": \"V7\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  ,\n    \"V8\": {\n      \"claim_id\": \"V8\",\n      \"evidence_discovery_status\": \"EVIDENCE_FOUND\",\n      \"supporting_atoms\": [],\n      \"contradictory_atoms\": []\n    ,\"contextual_atoms\":[],\n      \"relevant_relationships\": []\n    ,\"missing_obligations\": []  \n    ,\"scope_limitations\": []  \n    }\n  }\n}",
+  "usage": {
+    "input_tokens": 3397,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7707,
+    "output_tokens_details": {
+      "reasoning_tokens": 6944
+    },
+    "total_tokens": 11104
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 124.969
+}

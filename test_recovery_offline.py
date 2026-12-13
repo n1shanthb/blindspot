@@ -9,10 +9,12 @@ sys.path.insert(0, str(BASE))
 
 from blindspot.recovery_pipeline import (
     ClaimContract,
+    VerifiedEvidenceRegistry,
     adjudicate_claim_contract,
     build_claim_contract_from_dict,
+    build_claim_indexed_compile_schema,
     validate_claim_contract_preservation,
-    verify_evidence_graph,
+    validate_compilation_coverage,
 )
 
 
@@ -89,7 +91,7 @@ class RecoveryOfflineTests(unittest.TestCase):
         c = self._contract(proposition="AC-904 maintained 2C-8C on 2024-08-15", quantifiers="timestamp_event", claim_type="event_occurrence")
         a = self._assess(evaluated_proposition="AC-904 maintained 2C-8C on 2024-08-15", proposed_status="SATISFIED")
         chal = {"challenges": [{"evidence_atom_id": "A1", "specific_defect": "Full month August hourly logs are missing", "supporting_doc_id": "LOG-02", "affected_obligation": "O1", "proposed_correction": "Downgrade to INSUFFICIENT_CORPUS", "remaining_uncertainty": "none", "invalidates_inference": True}]}
-        st, _, flags = adjudicate_claim_contract(c, a, chal, [])
+        st, _, flags = adjudicate_claim_contract(c, a, chal, [{"verified": True, "role": "supporting"}])
         self.assertEqual(st, "SATISFIED")
         self.assertIn("rejected_challenge_full_month_overreach", flags)
 
@@ -117,11 +119,30 @@ class RecoveryOfflineTests(unittest.TestCase):
         st, _, _ = adjudicate_claim_contract(c, a, {"challenges": []}, [])
         self.assertEqual(st, "INSUFFICIENT_CORPUS")
 
-    def test_09_evidence_graph_preserves_verified_and_unverified_atoms(self):
-        doc_map = {"D1": {"norm": "Exact text of D1 showing 4.2C at 06:00Z", "norm_lower": "exact text of d1 showing 4.2c at 06:00z"}}
-        vg = verify_evidence_graph({"evidence_atoms": [{"atom_id": "A1", "claim_id": "C1", "doc_id": "D1", "quote_span": "4.2C at 06:00Z"}, {"atom_id": "A2", "claim_id": "C1", "doc_id": "BAD", "quote_span": "x"}]}, doc_map)
-        self.assertTrue(vg["evidence_atoms"][0]["verified"])
-        self.assertFalse(vg["evidence_atoms"][1]["verified"])
+    def test_09_evidence_registry_preserves_verified_and_challenged_atoms(self):
+        doc_map = {"D1": {"norm": "Exact text of D1 showing 4.2C at 06:00Z", "norm_lower": "exact text of d1 showing 4.2c at 06:00z", "meta": {"sha256": "abc"}}}
+        reg = VerifiedEvidenceRegistry(doc_map)
+        a1 = reg.admit_atom("C1", {"atom_id": "A1", "doc_id": "D1", "quote_span": "4.2C at 06:00Z"}, "supporting")
+        a2 = reg.admit_atom("C1", {"atom_id": "A2", "doc_id": "BAD", "quote_span": "x"}, "supporting")
+        reg.mark_challenge("C1", "A1", "Semantic relevance challenged")
+        self.assertTrue(a1["verified"])
+        self.assertFalse(a2["verified"])
+        atoms = reg.atoms_for_claim("C1")
+        self.assertEqual(len(atoms), 2)
+        self.assertTrue(atoms[0]["semantic_challenged"])
+
+    def test_12_claim_indexed_schema_and_coverage_validator(self):
+        c1 = self._contract(claim_id="V1")
+        c2 = self._contract(claim_id="V2")
+        schema = build_claim_indexed_compile_schema([c1, c2])
+        self.assertEqual(schema["claims_by_id"]["required"], ["V1", "V2"])
+        reg = VerifiedEvidenceRegistry({"D1": {"norm": "Exact text of D1 4.2C at 06:00Z", "norm_lower": "exact text of d1 4.2c at 06:00z", "meta": {}}})
+        reg.admit_atom("V1", {"atom_id": "A1", "doc_id": "D1", "quote_span": "4.2C at 06:00Z"}, "supporting")
+        cov = validate_compilation_coverage([c1, c2], {"V1": {"evidence_discovery_status": "EVIDENCE_FOUND"}}, reg)
+        self.assertEqual(cov["V1"]["state"], "COMPLETE_WITH_EVIDENCE")
+        self.assertEqual(cov["V2"]["state"], "MISSING_COMPILER_OUTPUT")
+        st, _, _ = adjudicate_claim_contract(c2, self._assess(), {"challenges": []}, [], coverage_state=cov["V2"]["state"])
+        self.assertEqual(st, "UNRESOLVED")
 
     def test_10_insufficient_vs_unresolved_classification(self):
         c = self._contract(claim_type="existence")

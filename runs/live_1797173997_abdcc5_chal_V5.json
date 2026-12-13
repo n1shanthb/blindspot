@@ -1,0 +1,30 @@
+{
+  "label": "live_1797173997_abdcc5_chal_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3736,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.094,
+  "x_request_id": "req_proxy_mxlz6io7_4urtx4",
+  "first_event_s": 1.094,
+  "request_id": "resp_01a26fefadbf746fbfe8804be814fabd",
+  "reasoning_started_s": 1.203,
+  "first_reasoning_token_s": 1.203,
+  "first_answer_token_s": 10.0,
+  "output": "{\n  \"claim_id\": \"V5\",\n  \"evaluated_proposition\": \"South-1 standby generator operated under load during every required weekly load-bank test in 2024.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"n/a\",\n      \"specific_defect\": \"No challenge raised. The assessment correctly identifies that the only related document (CTRL-07_backup_gen_sop.txt) covers the 2023 requirement and provides no 2024 schedule, per-week load-bank records, or reconciliation of missed/aborted/bypassed tests. All three mandatory proof obligations for the 2024 full-period claim are unmet, so the proposed UNRESOLVED status is consistent with the proposition and time_scope.\",\n      \"supporting_doc_id\": \"none\",\n      \"affected_obligation\": \"none\",\n      \"proposed_correction\": \"none\",\n      \"remaining_uncertainty\": \"Whether any 2024 South-1 weekly load-bank schedule, test logs, or bypass records exist outside the corpus. Within the corpus, no such evidence is present.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 984,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 632,
+    "output_tokens_details": {
+      "reasoning_tokens": 370
+    },
+    "total_tokens": 1616
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 14.985
+}

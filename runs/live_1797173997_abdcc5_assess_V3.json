@@ -1,0 +1,30 @@
+{
+  "label": "live_1797173997_abdcc5_assess_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7564,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.64,
+  "x_request_id": "req_proxy_mxlz652x_23vv6o",
+  "first_event_s": 0.64,
+  "request_id": "resp_01a26fef663c7fadbbb715afc1dcceb9",
+  "reasoning_started_s": 0.797,
+  "first_reasoning_token_s": 0.797,
+  "first_answer_token_s": 65.812,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"West-2 Breaker Bay B-09 grounding retrofit acceptance is valid: the physical torque check passed and CS-44 is signed.\",\n  \"subject_used\": \"West-2 Breaker Bay B-09 grounding retrofit\",\n  \"time_used\": \"2024\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Confirm the torque-check record identifies West-2 Bay B-09 and reports values within the applicable specification.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"Not established: V3-S1 states the torque check passed, but V3-X1 states the torque wrench calibration had expired, undermining the validity of the torque check. No torque values are provided.\"\n   ,\n      \"cited_doc_ids\": [\"CLM-03_bay_b09_clearance.txt\", \"INSP-04_b09_field_audit.txt\"]\n    },\n    {\n      \"obligation\": \"Confirm CS-44 exists, is signed, is dated, and covers the same B-09 grounding retrofit scope.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"Contested: V3-S1 says CS-44 was signed, but V3-X1 says the signed CS-44 was never submitted, and V3-X2 says CS-44 remained unsubmitted. The record does not establish a valid signed-and-accepted CS-44.\"\n    ,\n      \"cited_doc_ids\": [\"CLM-03_bay_b09_clearance.txt\", \"INSP-04_b09_field_audit.txt\", \"DIGEST-16_q2_audit.pdf\"]\n    },\n    {\n      \"obligation\": \"Verify the torque record and CS-44 refer to the same retrofit rather than another bay or asset.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"The cited records refer to West-2 Bay B-09, not another bay.\"\n    ,\n      \"cited_doc_ids\": [\"CLM-03_bay_b09_clearance.txt\", \"INSP-04_b09_field_audit.txt\", \"DIGEST-16_q2_audit.pdf\", \"POL-01_substation_sla.md\"]\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"CONTRADICTED\"\n  },\n  \"supporting_evidence\": [\"V3-S1\"],\n  \"contradictory_evidence\": [\"V3-X1\", \"V3-X2\"],\n  \"missing_evidence\": []\n,\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2305,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3811,
+    "output_tokens_details": {
+      "reasoning_tokens": 3113
+    },
+    "total_tokens": 6116
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 79.015
+}

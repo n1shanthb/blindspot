@@ -1,29 +1,29 @@
 {
   "label": "phase8_oracle_recovery_assess_C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 29538,
+  "prompt_bytes": 19267,
   "max_output_tokens": 12000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.437,
-  "x_request_id": "req_proxy_mxlxetzb_uqwev9",
-  "first_event_s": 0.437,
-  "request_id": "resp_01a26fc2544a7ec09b563419b47cc9c2",
-  "reasoning_started_s": 1.078,
-  "first_answer_token_s": 15.719,
-  "output": "{\n  \"claim_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n  \"evaluated_proposition\": \"Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.\",\n  \"subject_used\": \"PI/DES/002; CS/PRO/128 (APS procedure); AP/IFS/048 referenced only\",\n  \"time_used\": \"PI/DES/002 dated 22/12/99 Draft; CS/PRO/128 dated 02/07/2001 Draft\"\n  ,\"obligation_answers\": [\n    {\n      \"obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"No. PI/DES/002 describes reconciliation controls and error reporting; CS/PRO/128 lists software faults affecting reconciliation and settlement within scope. Neither document establishes an actual software defect that corrupted individual branch accounts.\"\n    ,\n      \"cited_doc_ids\": [\"FUJ00001367\", \"FUJ00001567\"]\n    },\n    {\n      \"obligation\": \"Is runtime operation or branch-specific accounting corruption independently verified in this corpus?\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"No. No runtime logs, PEAK/KEL records, or branch-specific accounting records showing corruption are provided.\",\n      \"cited_doc_ids\": []\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"NOT_APPLICABLE\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n  },\n  \"supporting_evidence\": [\n    \"FUJ00001367: 'Status: Draft' \u2014 the EPOSS/TIP reconciliation design is a draft specification, not runtime proof.\",\n    \"FUJ00001367: 'The reconciliation processes will be split into two separate sets of activity,' \u2014 describes intended design.\",\n    \"FUJ00001367: 'Errors will be output to an error report.' \u2014 documents a reporting mechanism, not the cause of errors.\",\n    \"FUJ00001567: 'Software faults affecting reconciliation and settlement' \u2014 a scope item in an APS procedure, not proof of branch-account corruption.\"\n  ],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"AP/IFS/048 is referenced but not supplied.\",\n    \"No runtime or operational logs.\",\n    \"No branch-specific accounting records showing corruption.\",\n    \"No causal evidence linking any documented control or procedure to corruption of individual branch accounts.\"\n  ],\n  \"alternative_explanations\": [\n    \"The documents describe reconciliation controls and incident procedures; they do not adjudicate whether any particular discrepancy was caused by software defect, user error, or another cause.\"\n  ],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\"\n}",
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxlytf66_jopl1h",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26fe6581b72be9070365652912e3b",
+  "reasoning_started_s": 1.047,
+  "first_answer_token_s": 3.859,
+  "output": "{\n  \"claim_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n  \"evaluated_proposition\": \"Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.\",\n  \"subject_used\": \"EPOSS/TIP reconciliation controls (PI/DES/002)\",\n  \"time_used\": \"1999 design documentation\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"No. FUJ00001367 (PI/DES/002) is a Draft design specification describing reconciliation controls over EPOSS/TIP and cash account totals. Its passages describe how discrepancies are written to Exception Reports and the message store (C6-A2, C6-A3), and that reconciliation covers normal and extended cash accounts (C6-A4). Nothing in the cited passages establishes a software defect that corrupts individual branch accounts. AP/IFS/048 is not in the corpus.\"\n    ,\n      \"cited_doc_ids\": [\"FUJ00001367\"]\n    },\n    {\n      \"obligation\": \"Is runtime operation or branch-specific accounting corruption independently verified in this corpus?\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"No. The only cited document is a 1999 Draft logical design. There are no PEAK/KEL operational logs, runtime records, or branch-specific accounting data in the packet that verify corruption, and no counterevidence refuting user-error-only or no-fault closure.\",\n      \"cited_doc_ids\": [\"FUJ00001367\"]\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n  },\n  \"supporting_evidence\": [\"C6-A1\", \"C6-A2\", \"C6-A3\", \"C6-A4\", \"C6-C1\"],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"AP/IFS/048 specification content is absent from the corpus.\",\n    \"No runtime/operational logs or branch-level accounting records demonstrating corruption.\",\n    \"No independent verification of defect causation versus user error or no-fault closure.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\"\n\n}",
   "usage": {
-    "input_tokens": 7722,
+    "input_tokens": 5199,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 1897,
+    "output_tokens": 900,
     "output_tokens_details": {
-      "reasoning_tokens": 1169
+      "reasoning_tokens": 252
     },
-    "total_tokens": 9619
+    "total_tokens": 6099
   },
   "finish_reason": "completed",
-  "elapsed_s": 21.641
+  "elapsed_s": 10.468
 }

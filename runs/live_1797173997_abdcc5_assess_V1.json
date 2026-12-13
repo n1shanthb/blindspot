@@ -1,0 +1,30 @@
+{
+  "label": "live_1797173997_abdcc5_assess_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 8975,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.469,
+  "x_request_id": "req_proxy_mxlz64yj_4uve1y",
+  "first_event_s": 0.469,
+  "request_id": "resp_01a26fef65a5731b96be38b96349feaa",
+  "reasoning_started_s": 0.64,
+  "first_reasoning_token_s": 0.64,
+  "first_answer_token_s": 21.047,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"North-4 transformer oil temperature telemetry for 2024-04-12 contains no sample above 85.0\u00b0C.\",\n  \"subject_used\": \"Substation North-4 transformer oil temperature (no substitution made)\",\n  \"time_used\": \"2024-04-12\",\n\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Confirm telemetry samples are timestamped 2024-04-12 and mapped specifically to North-4 transformer oil temperature.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"SUPPORTED\",\n      \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\", \"SPEC-15_scada_telemetry.docx\", \"POL-01_substation_sla.md\"]\n    },\n    {\n      \"obligation\": \"Compute the maximum recorded value, including unit and sensor-calibration metadata, and check it against 85.0\u00b0C.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"SUPPORTED_PARTIALLY\",\n      \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\", \"DIGEST-16_q2_audit.pdf\"]\n    },\n    {\n      \"obligation\": \"Reconcile duplicate or missing intervals that could hide an exceedance on that date.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"INSUFFICIENT_EVIDENCE\",\n      \"cited_doc_ids\": [\"SPEC-15_scada_telemetry.docx\", \"LOG-02_north4_telemetry.csv\"]\n    }\n  ],\n\n  \"additional_evidence_atoms\": [],\n\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"NOT_APPLICABLE\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n\n  \"supporting_evidence\": [\n    \"LOG-02_north4_telemetry.csv: 2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\",\n    \"LOG-02_north4_telemetry.csv: 2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\",\n    \"LOG-02_north4_telemetry.csv: 2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11\",\n    \"DIGEST-16_q2_audit.pdf: \\\"North-4 stayed below 85C on 2024-04-12\\\"\"\n  ],\n\n  \"contradictory_evidence\": [],\n\n  \"missing_evidence\": [\n    \"No 00:00Z, 04:00Z, 08:00Z, or 20:00Z (and any 22:00Z) snapshats are present, although SPEC-15 specifies 4-hour SCADA snapshats (~6 per day).\",\n    \"No sensor calibration or unit-verification record for North-4 oil temperature is in the corpus.\",\n    \"No reconciliation of the expected vs. actual snapshat count for 2024-04-12.\"\n  ],\n\n  \"alternative_explanations\": [\n    \"The three available samples and the Q2 audit digest are consistent with the claim, but an unlogged interval could in principle contain an exceedance; nothing in the corpus rules that out or confirms it.\"\n  ],\n\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 3051,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2036,
+    "output_tokens_details": {
+      "reasoning_tokens": 1184
+    },
+    "total_tokens": 5087
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 37.156
+}

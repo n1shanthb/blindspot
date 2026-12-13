@@ -1,0 +1,30 @@
+{
+  "label": "live_1797173997_abdcc5_chal_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5166,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxlz7lly_3i27mn",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26ff0702c785fb6208d70c7ccb083",
+  "reasoning_started_s": 0.719,
+  "first_reasoning_token_s": 0.719,
+  "first_answer_token_s": 3.125,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test is applicable evidence for the North-4 2024 oil-temperature SLA.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V6-A1\",\n      \"specific_defect\": \"none\",\n      \"supporting_doc_id\": \"\",\n      \"affected_obligation\": \"\",\n      \"proposed_correction\": \"\",\n      \"remaining_uncertainty\": \"\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1412,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 226,
+    "output_tokens_details": {
+      "reasoning_tokens": 92
+    },
+    "total_tokens": 1638
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 7.422
+}

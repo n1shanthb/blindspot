@@ -1,30 +1,29 @@
 {
   "label": "phase8_oracle_recovery_chal_C4_PHANTOM_TRANSACTIONS_111025",
   "model": "subq-savant-1.4",
-  "prompt_bytes": 41287,
+  "prompt_bytes": 41491,
   "max_output_tokens": 8000,
   "strict": true,
   "status": "completed",
   "http": 200,
-  "headers_s": 0.547,
-  "x_request_id": "req_proxy_mxlxfxck_l2mhzb",
-  "first_event_s": 0.547,
-  "request_id": "resp_01a26fc31bb57e4ab968cd75d42cf547",
-  "reasoning_started_s": 0.688,
-  "first_reasoning_token_s": 0.688,
-  "first_answer_token_s": 80.141,
-  "output": "{\n \"claim_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect): Whether continual phantom transactions at FAD111025 (2001, PC0068327) and related 2001 branches (PC0065021/PC0066391) are satisfactorily resolved by the 'Closed -- No fault in product' status and hardware swaps.\",\n \"challenges\": [\n  {\n   \"evidence_atom_id\": \"C4_A2_time_scope\",\n   \"specific_defect\": \"Descriptive temporal range understates the span of the records actually relied on: the assessment states 'time_used: 24-Jul-2001 through 21-Nov-2001', but FUJ00086579 contains entries from 15-Feb-2001 and specifically a 16-May-2001 entry ('PM is experiencing phantom transactions'), and FUJ00086680 contains entries from 17-Apr-2001 (transaction-ID skip 1-221177, PM loss claims).\",\n   \"supporting_doc_id\": \"FUJ00086579\",\n   \"affected_obligation\": \"temporal_applicable\",\n   \"proposed_correction\": \"State the contemporaneous record span as Feb-2001 through 21-Nov-2001 (with the FAD111025 phantom call itself opening 24-Jul-2001), not 24-Jul to 21-Nov.\",\n   \"remaining_uncertainty\": \"None on the substantive finding: all records are contemporaneous 2001 PEAK entries, so the temporal applicability of the claim is unaffected.\",\n   \"invalidates_inference\": false\n  }\n ]\n}",
+  "headers_s": 0.328,
+  "x_request_id": "req_proxy_mxlywal8_xggxes",
+  "first_event_s": 0.328,
+  "request_id": "resp_01a26fe863b0757db6dfe396eaed1238",
+  "reasoning_started_s": 0.86,
+  "first_answer_token_s": 55.422,
+  "output": "{\n  \"claim_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n  \"evaluated_proposition\": \"Whether continual phantom transactions at FAD111025 / PC0068327 and related 2001 branches are satisfactorily resolved by 'Closed -- No fault in product' and hardware swaps.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C4_PHANTOM_TRANSACTIONS_111025\",\n      \"specific_defect\": \"Concrete reasoning defect: the assessment's proof-obligation answer for \\\"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\\\" is classified as `contradicted_proposition`, but its own answer concludes UNRESOLVED as to individual causation and satisfactory explanation of each phantom event. The cited records (FUJ00086578, FUJ00086579, FUJ00086680, FUJ00086682) support unresolved/conflicting evidence, including persistence after swaps, skipped/disappearing transactions, wrong item types, and attribution by assumption or \\\"no logical explanation.\\\" They do not establish a clearly contradicted resolution.\",\n      \"supporting_doc_id\": \"FUJ00086680\",\n      \"affected_obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n      \"proposed_correction\": \"Keep the proposed overall status as UNRESOLVED, but correct the obligation classification from `contradicted_proposition` to an unresolved/conflicting-evidence finding consistent with the answer text.\",\n      \"remaining_uncertainty\": \"Whether any individual phantom-transaction event has independent ARQ/ledger reconstruction proving a specific cause remains unanswered.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
   "usage": {
-    "input_tokens": 11501,
+    "input_tokens": 11682,
     "input_tokens_details": {
       "cached_tokens": 0
     },
-    "output_tokens": 4492,
+    "output_tokens": 5386,
     "output_tokens_details": {
-      "reasoning_tokens": 4102
+      "reasoning_tokens": 4999
     },
-    "total_tokens": 15993
+    "total_tokens": 17068
   },
   "finish_reason": "completed",
-  "elapsed_s": 90.11
+  "elapsed_s": 59.297
 }

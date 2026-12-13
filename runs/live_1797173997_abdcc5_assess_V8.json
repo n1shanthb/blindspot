@@ -1,0 +1,29 @@
+{
+  "label": "live_1797173997_abdcc5_assess_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6947,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 2.187,
+  "x_request_id": "req_proxy_mxlz652z_sz5lut",
+  "first_event_s": 2.187,
+  "request_id": "resp_01a26fef695e727bb34dcf480933db97",
+  "reasoning_started_s": 2.187,
+  "first_answer_token_s": 24.453,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU and breaker event-recorder logs prove that RLY-410 caused the East-7 Feeder F-12 trip.\",\n  \"subject_used\": \"East-7 Feeder F-12 trip\",\n  \"time_used\": \"2024-06-11\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Establish that the PMU and breaker event-recorder logs are independent of RLY-410 and time-synchronized to the trip.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"NOT_ESTABLISHED\",\n      \"cited_doc_ids\": [\n        \"MEMO-11_south8_causation.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Show RLY-410 operation or trip signal precedes and aligns with the F-12 breaker trip.\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"NOT_ESTABLISHED\",\n      \"cited_doc_ids\": [\n        \"INC-05_relay_trip_bug.txt\",\n        \"REL-06_relayfw_patch.json\"\n      ]\n    },\n    {\n      \"obligation\": \"Use the independent logs to exclude competing causes such as operator action, another relay, or firmware defect.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"NOT_ESTABLISHED\",\n      \"cited_doc_ids\": [\n        \"MEMO-11_south8_causation.txt\"\n      ]\n    }\n  ],\n  \"additional_evidence_atoms\": [],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"SUPPORTED\",\n    \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n  },\n  \"supporting_evidence\": [\n    \"V8-S1: East-7 Feeder F-12 trip is tied to Incident INC-502 on 2024-06-11.\",\n    \"V8-S2: RelayFW v4.1.0 bug can falsely trigger RLY-410 overcurrent trip on a 20ms sag.\",\n    \"V8-S3: RelayFW v4.1.2 fixes the RLY-410 false overcurrent trip.\"\n  ],\n  \"contradictory_evidence\": [\n    \"V8-C1: No breaker event recorder or PMU trace was retrieved for East-7 Feeder F-12.\"\n  ],\n  \"missing_evidence\": [\n    \"Independent PMU log time-synchronized to the F-12 trip\",\n    \"Independent breaker event-recorder log time-synchronized to the F-12 trip\",\n    \"Independent-log exclusion of operator action, another relay, or firmware defect\"\n  ],\n  \"alternative_explanations\": [\n    \"Operator switching error was initially blamed in the dispatch log.\"\n  ],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2319,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2407,
+    "output_tokens_details": {
+      "reasoning_tokens": 1703
+    },
+    "total_tokens": 4726
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 30.937
+}
