@@ -43,11 +43,15 @@ let liveTitle = 'Operational Evidence Audit';
 let liveObjective = 'Audit whether the reported operational conclusion or discrepancy is independently supported, contradicted, unresolved, or lacks sufficient evidence across the supplied records.';
 let livePaste = '';
 let liveKey = '';
-let liveController = null;
+let liveJobId = null;
+let liveStage = '';
+let liveEvents = [];
+let liveUsage = null;
 let liveRunning = false;
 let liveElapsed = 0;
 let liveTimerId = null;
 let liveErrorMsg = '';
+let savedInvestigations = [];
 
 const app = document.querySelector('#app');
 
@@ -60,9 +64,13 @@ function activeDataset() {
 }
 
 function caseMeta(c, idx) {
-  const m = CASE_META[c.case_id];
-  if (m) return m;
-  return { code: `Case ${idx + 1}`, title: c.entity_and_software_version_scope || c.case_id, ver: 'Operational', year: c.relevant_time_interval || 'Recorded' };
+  if (ACTIVE_MODE === 'recorded' && CASE_META[c.case_id]) return CASE_META[c.case_id];
+  return {
+    code: c.case_id || `Case ${idx + 1}`,
+    title: c.entity_and_software_version_scope || c.case_id || `Claim ${idx + 1}`,
+    ver: c.entity_and_software_version_scope || 'Operational',
+    year: c.relevant_time_interval || 'Unspecified',
+  };
 }
 
 function armDisplay(armKey) {
@@ -89,9 +97,10 @@ function updateModeChrome() {
   const badge = document.querySelector('#mode-badge');
   const foot = document.querySelector('#footer-mode');
   if (ACTIVE_MODE === 'live' && LIVE_DATA) {
-    badge.textContent = 'Live Investigation';
+    const cs = LIVE_DATA.corpus_summary || {};
+    badge.textContent = `Live · ${LIVE_DATA.status || 'completed'}`;
     badge.classList.add('live');
-    foot.textContent = `Live Savant investigation · ${LIVE_DATA.ingest_summary.accepted_count} imported records · ${LIVE_DATA.elapsed_s}s`;
+    foot.textContent = `Live Savant investigation (${LIVE_DATA.id}) · ${cs.accepted_count || 0} imported records · ${LIVE_DATA.elapsed_s || 0}s · local prototype`;
   } else {
     badge.textContent = 'Recorded Horizon';
     badge.classList.remove('live');
@@ -123,19 +132,34 @@ function buildOverviewAtlas() {
     }
   }
 
-  const years = ['1999','2000','2001','2002','2003','2004','2005','2006','2007','2008','2009','2010','2011','2012','2013','2014','2015'];
-  const hasUnknown = docs.some(x => !x.detected_years || !x.detected_years.length || !years.includes(String(x.detected_years[0])));
-  const cols = hasUnknown ? [...years, 'Unknown'] : years;
-
-  const byColFuj = Object.fromEntries(cols.map(y => [y, []]));
-  const byColPol = Object.fromEntries(cols.map(y => [y, []]));
+  const isRec = ACTIVE_MODE === 'recorded';
+  const recYears = ['1999','2000','2001','2002','2003','2004','2005','2006','2007','2008','2009','2010','2011','2012','2013','2014','2015'];
+  const detectedSet = new Set();
   for (const doc of docs) {
-    const yr = (doc.detected_years && years.includes(String(doc.detected_years[0]))) ? String(doc.detected_years[0]) : 'Unknown';
-    const isFuj = doc.prefix === 'FUJ' || String(doc.id).startsWith('FUJ');
-    (isFuj ? byColFuj[yr] : byColPol[yr]).push(doc);
+    for (const y of (doc.detected_years || doc.years || [])) detectedSet.add(String(y));
+  }
+  const years = isRec ? recYears : Array.from(detectedSet).sort();
+  const hasUnknown = docs.some(x => {
+    const ys = x.detected_years || x.years || [];
+    return !ys.length || !years.includes(String(ys[0]));
+  });
+  const cols = hasUnknown ? [...years, 'Unknown'] : (years.length ? years : ['Unknown']);
+
+  const topLabel = isRec ? 'FUJ' : 'Technical / Spec';
+  const botLabel = isRec ? 'POL' : 'Operational / Audit';
+  const isTopDoc = doc => isRec
+    ? (doc.prefix === 'FUJ' || String(doc.id).startsWith('FUJ'))
+    : ['SPEC', 'TECH', 'CTRL', 'SOP', 'POL', 'POLICY'].some(p => String(doc.id).toUpperCase().startsWith(p));
+
+  const byColTop = Object.fromEntries(cols.map(y => [y, []]));
+  const byColBot = Object.fromEntries(cols.map(y => [y, []]));
+  for (const doc of docs) {
+    const ys = doc.detected_years || doc.years || [];
+    const yr = (ys.length && years.includes(String(ys[0]))) ? String(ys[0]) : 'Unknown';
+    (isTopDoc(doc) ? byColTop[yr] : byColBot[yr]).push(doc);
   }
 
-  const W = 1120, H = 356, xStart = 112, colW = (W - xStart - 18) / cols.length;
+  const W = 1120, H = 356, xStart = 128, colW = (W - xStart - 18) / cols.length;
   const axisY = 178;
   const marks = [];
   const colLabels = [];
@@ -143,17 +167,17 @@ function buildOverviewAtlas() {
 
   cols.forEach((yr, ci) => {
     const cx = xStart + ci * colW + colW / 2;
-    const fujList = byColFuj[yr] || [];
-    const polList = byColPol[yr] || [];
+    const fujList = byColTop[yr] || [];
+    const polList = byColBot[yr] || [];
     const total = fujList.length + polList.length;
-    const isKeyYear = yr === '2008' || yr === '2010';
+    const isKeyYear = isRec && (yr === '2008' || yr === '2010');
     colLabels.push(`
       <line x1="${(xStart + ci * colW).toFixed(1)}" y1="22" x2="${(xStart + ci * colW).toFixed(1)}" y2="${H - 12}" stroke="#eef1f3" stroke-width="1"/>
       <text x="${cx.toFixed(1)}" y="${axisY + 4}" text-anchor="middle" font-size="${isKeyYear ? '11' : '10'}" font-weight="${isKeyYear ? '700' : '600'}" fill="${isKeyYear ? '#c94d16' : '#17283b'}">${yr === 'Unknown' ? 'Undated' : yr}</text>
       <text x="${cx.toFixed(1)}" y="16" text-anchor="middle" font-size="9.5" fill="#596975">${total}</text>
     `);
 
-    const subCols = 4;
+    const subCols = isRec ? 4 : Math.min(8, Math.max(4, Math.floor((colW - 14) / 12)));
     const placeStack = (list, dir) => {
       list.forEach((doc, idx) => {
         const sc = idx % subCols;
@@ -169,7 +193,7 @@ function buildOverviewAtlas() {
         const w = isHi ? 10 : 8.5;
         const h = isHi ? 9 : 7.5;
         if (isHi) hiPoints.push({ x: mx + w / 2, y: my + h / 2, doc, yr });
-        marks.push(`<rect class="${cls}" x="${mx.toFixed(1)}" y="${my.toFixed(1)}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" ${isHi ? 'stroke="#17283b" stroke-width="1.4"' : ''} data-atlas-id="${esc(doc.id)}" data-atlas-title="${esc(doc.title)}" data-atlas-years="${esc((doc.detected_years || []).join(', ') || 'Unknown')}" data-atlas-tok="${doc.o200k_tokens || 0}" data-atlas-type="${dir === 'up' ? 'Fujitsu Technical (FUJ)' : 'Post Office Operational (POL)'}"/>`);
+        marks.push(`<rect class="${cls}" x="${mx.toFixed(1)}" y="${my.toFixed(1)}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" ${isHi ? 'stroke="#17283b" stroke-width="1.4"' : ''} data-atlas-id="${esc(doc.id)}" data-atlas-title="${esc(doc.title)}" data-atlas-years="${esc((doc.detected_years || doc.years || []).join(', ') || 'Unknown')}" data-atlas-tok="${doc.o200k_tokens || 0}" data-atlas-type="${dir === 'up' ? topLabel : botLabel}"/>`);
       });
     };
     placeStack(fujList, 'up');
@@ -184,15 +208,15 @@ function buildOverviewAtlas() {
     const my = goDown ? (Math.max(a.y, b.y) + 52) : (Math.min(a.y, b.y) - 52);
     arcs.push(`<path d="M${a.x.toFixed(1)},${a.y.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${b.x.toFixed(1)},${b.y.toFixed(1)}" fill="none" stroke="#c94d16" stroke-width="1.8" stroke-dasharray="4 3"/>`);
     if (i === 0) {
-      const label = atlasCaseFilter === 0 ? '2008 T80 ↔ 2010 HNG-X' : 'Verified link';
-      const pillY = goDown ? my - 10 : my - 10;
+      const label = (isRec && atlasCaseFilter === 0) ? '2008 T80 ↔ 2010 HNG-X' : 'Verified link';
+      const pillY = my - 10;
       arcs.push(`<rect x="${(mx - 62).toFixed(1)}" y="${pillY.toFixed(1)}" width="124" height="18" rx="9" fill="#fdfaf6" stroke="#c94d16" stroke-width="1"/>`);
       arcs.push(`<text x="${mx.toFixed(1)}" y="${(pillY + 12.5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c94d16">${esc(label)}</text>`);
     }
   }
 
-  const fujCount = docs.filter(x => x.prefix === 'FUJ' || String(x.id).startsWith('FUJ')).length;
-  const polCount = docs.length - fujCount;
+  const topCount = docs.filter(isTopDoc).length;
+  const botCount = docs.length - topCount;
 
   const annoCards = hiPoints.slice(0, 3).map(hp => {
     const q = quoteByDoc[hp.doc.id];
@@ -212,35 +236,32 @@ function buildOverviewAtlas() {
     <div class="atlas-wrap">
       <div class="atlas-head">
         <div>
-          <strong style="font-family:var(--serif);font-size:19px">Chronological Evidence Landscape — ${docs.length} Pre-2016 Records</strong>
-          <div class="muted" style="font-size:12.5px">Stacked by actual earliest detected year (1999–2015). Select a finding to focus its cited records; click any mark to inspect.</div>
+          <strong style="font-family:var(--serif);font-size:19px">Chronological Evidence Landscape — ${docs.length} ${isRec ? 'Pre-2016 ' : ''}Records</strong>
+          <div class="muted" style="font-size:12.5px">Stacked by actual earliest detected year. Select a finding to focus its cited records; click any mark to inspect.</div>
         </div>
         <div class="atlas-controls">
-          <select id="atlas-case-select" aria-label="Highlight finding in Evidence Atlas">
+          ${certs.length ? `<select id="atlas-case-select" aria-label="Highlight finding in Evidence Atlas">
             ${certs.map((c, i) => `<option value="${i}" ${i === atlasCaseFilter ? 'selected' : ''}>${esc(caseMeta(c, i).code)}: ${esc(caseMeta(c, i).title)}</option>`).join('')}
-          </select>
+          </select>` : ''}
         </div>
       </div>
       <div class="atlas-legend">
-        <span><i class="swatch" style="background:#477e9d;border-radius:4px"></i>PEAK / KEL technical (${fujCount} FUJ total)</span>
-        <span><i class="swatch" style="background:#607d94;border-radius:0"></i>Specs &amp; CCN</span>
-        <span><i class="swatch" style="background:#7a8f9e"></i>Post Office operational (${polCount} POL)</span>
+        <span><i class="swatch" style="background:#477e9d;border-radius:4px"></i>${esc(topLabel)} (${topCount})</span>
+        <span><i class="swatch" style="background:#7a8f9e"></i>${esc(botLabel)} (${botCount})</span>
         <span><i class="swatch" style="background:#c94d16"></i>Cited in selected finding (${highlightedIds.size})</span>
       </div>
-      <svg class="atlas-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chronological 434-document Evidence Landscape 1999 to 2015">
-        <text x="10" y="92" font-size="11" font-weight="700" fill="#17283b">FUJ (${fujCount})</text>
-        <text x="10" y="107" font-size="9.5" fill="#596975">Technical / PEAK / KEL</text>
-        <text x="10" y="246" font-size="11" font-weight="700" fill="#17283b">POL (${polCount})</text>
-        <text x="10" y="261" font-size="9.5" fill="#596975">Branch / Operational</text>
-        <line x1="106" y1="${axisY - 12}" x2="${W - 10}" y2="${axisY - 12}" stroke="#d9dfe1"/>
-        <line x1="106" y1="${axisY + 10}" x2="${W - 10}" y2="${axisY + 10}" stroke="#d9dfe1"/>
+      <svg class="atlas-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chronological Evidence Landscape">
+        <text x="10" y="92" font-size="11" font-weight="700" fill="#17283b">${esc(topLabel)} (${topCount})</text>
+        <text x="10" y="246" font-size="11" font-weight="700" fill="#17283b">${esc(botLabel)} (${botCount})</text>
+        <line x1="120" y1="${axisY - 12}" x2="${W - 10}" y2="${axisY - 12}" stroke="#d9dfe1"/>
+        <line x1="120" y1="${axisY + 10}" x2="${W - 10}" y2="${axisY + 10}" stroke="#d9dfe1"/>
         ${colLabels.join('')}
         ${marks.join('')}
         ${arcs.join('')}
       </svg>
       ${annoCards ? `<div class="atlas-annotations">${annoCards}</div>` : ''}
       <div class="fig-caption">
-        <span>Figure 1. Actual yearly distribution across ${docs.length} deduplicated pre-2016 records (155 post-2015/litigation files excluded).</span>
+        <span>Figure 1. Actual yearly distribution across ${docs.length} deduplicated records${isRec ? ' (155 post-2015/litigation files excluded)' : ''}.</span>
         <span>Hover any mark for metadata · Click to open archival reader</span>
       </div>
     </div>
@@ -249,38 +270,51 @@ function buildOverviewAtlas() {
 
 function overview() {
   const d = activeDataset();
-  const cs = d.corpus_summary || d.ingest_summary || {};
+  const isRec = ACTIVE_MODE === 'recorded';
+  const cs = d.corpus_summary || {};
   const u = d.run_usage || d.usage || {};
-  const docCount = cs.frozen_doc_count || cs.accepted_count || 434;
-  const inTok = u.input_tokens ? `${(u.input_tokens / 1e6).toFixed(2)}M` : `${((cs.total_o200k_tokens || 0) / 1e3).toFixed(1)}K`;
+  const docCount = cs.frozen_doc_count || cs.accepted_count || 0;
+  const tokRaw = u.input_tokens || cs.total_o200k_tokens || 0;
+  const inTok = tokRaw >= 1e6 ? `${(tokRaw / 1e6).toFixed(2)}M` : `${(tokRaw / 1e3).toFixed(1)}K`;
+  const certs = d.certificates || [];
+
+  const timelineHtml = isRec
+    ? `
+      <div class="event"><b>2008</b><div>Legacy Horizon (T80)</div><small>POL00001313 · Known software problem PC0153498 (+186.73)</small></div>
+      <div class="event"><b>2010</b><div>Horizon Online (HNG-X 01.00)</div><small>POL00028898 · Rollover defect KEL wrightm33145J (23.97)</small></div>
+      <div class="event"><b>Review</b><div>Adversarial adjudication</div><small>Recurring symptoms verified; identical defect &amp; individual causation unknown</small></div>`
+    : (certs.slice(0, 3).map((c, i) => {
+        const m = caseMeta(c, i);
+        const st = (c.stage_cd_review && c.stage_cd_review.derived_status) || c.final_epistemic_status || 'UNKNOWN';
+        return `<div class="event"><b>${esc(m.year)}</b><div>${esc(m.code)} · ${esc(st)}</div><small>${esc((c.claim_under_investigation || '').slice(0, 110))}</small></div>`;
+      }).join('') || `<div class="event"><b>${esc(d.status || 'Audit')}</b><div>${esc(d.title || 'Live Investigation')}</div><small>${esc(d.executive_summary || '')}</small></div>`);
+
   return `
     <div class="eyebrow">
-      ${ACTIVE_MODE === 'live' ? 'Live Investigation' : 'Horizon investigation · 1999–2015 · Recorded research case'}
+      ${isRec ? 'Horizon investigation · 1999–2015 · Recorded research case' : `Live Investigation · ${esc(d.id || '')} · ${esc(d.status || 'completed')}`}
       <span class="savant-pill"><i></i>Powered by Savant</span>
     </div>
     <div class="hero">
       <div>
-        <h1>How the evidence connects across 2008 and 2010.</h1>
-        <p>Blindspot ingests entire operational archives in one ${inTok}-token Savant context pass, locating rare cross-year evidence while rejecting unsupported causal leaps.</p>
+        <h1>${isRec ? 'How the evidence connects across 2008 and 2010.' : esc(d.title || 'Live Operational Investigation')}</h1>
+        <p>${isRec
+          ? `Blindspot ingests entire operational archives in one ${inTok}-token Savant context pass, locating rare cross-year evidence while rejecting unsupported causal leaps.`
+          : esc(d.executive_summary || d.objective || '')}</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
           <button class="primary" data-view="workspace">Explore the investigation →</button>
-          <button class="outline" id="open-flagship-wt">Launch C1 guided walkthrough</button>
+          ${isRec ? `<button class="outline" id="open-flagship-wt">Launch C1 guided walkthrough</button>` : `<button class="outline" data-view="report">Open investigation report →</button>`}
         </div>
       </div>
       <aside class="stats">
-        <div class="stat"><b>${docCount}</b><small>Screened pre-2016 records</small></div>
-        <div class="stat"><b>${inTok}</b><small>Provider-reported input tokens</small></div>
-        <div class="stat"><b>${(d.certificates || []).length}</b><small>Investigated claims</small></div>
+        <div class="stat"><b>${docCount}</b><small>${isRec ? 'Screened pre-2016 records' : 'Deduplicated records'}</small></div>
+        <div class="stat"><b>${inTok}</b><small>${u.input_tokens ? 'Provider-reported input tokens' : 'Estimated o200k tokens'}</small></div>
+        <div class="stat"><b>${certs.length}</b><small>Investigated claims</small></div>
       </aside>
     </div>
-    ${ACTIVE_MODE === 'recorded' ? buildOverviewAtlas() : ''}
+    ${buildOverviewAtlas()}
     <div class="section">
       <h2>Key finding &amp; chronological framing</h2>
-      <div class="timeline">
-        <div class="event"><b>2008</b><div>Legacy Horizon (T80)</div><small>POL00001313 · Known software problem PC0153498 (+186.73)</small></div>
-        <div class="event"><b>2010</b><div>Horizon Online (HNG-X 01.00)</div><small>POL00028898 · Rollover defect KEL wrightm33145J (23.97)</small></div>
-        <div class="event"><b>Review</b><div>Adversarial adjudication</div><small>Recurring symptoms verified; identical defect &amp; individual causation unknown</small></div>
-      </div>
+      <div class="timeline">${timelineHtml}</div>
     </div>`;
 }
 
@@ -401,7 +435,7 @@ function buildGraphDataForCase(c, idx) {
       id: q.doc_id, x, y, w: 216, h: 166,
       type: isFuj ? 'Technical Incident' : 'Source Document',
       cls: isFuj ? 'node-tech' : 'node-doc',
-      ver: String(q.quote || q.matched_text || '').includes('HNG-X') ? 'Horizon Online' : 'Legacy Horizon',
+      ver: ACTIVE_MODE === 'recorded' ? (String(q.quote || q.matched_text || '').includes('HNG-X') ? 'Horizon Online' : 'Legacy Horizon') : meta.ver,
       title: rawTitle.length > 54 ? rawTitle.slice(0, 52).trim() + '…' : rawTitle,
       date: (dm && dm.detected_years && dm.detected_years.join(', ')) || meta.year,
       docId: q.doc_id,
@@ -840,30 +874,29 @@ function getCitedDocsForActiveDataset() {
       if (q.verified && q.offset_norm >= 0) seen.get(q.doc_id).spans.push(q);
     }
   }
-  if (ACTIVE_MODE === 'recorded' && RECORDED.corpus_summary.documents_sample) {
-    for (const doc of RECORDED.corpus_summary.documents_sample.slice(0, 18)) {
-      if (!seen.has(doc.id)) seen.set(doc.id, { id: doc.id, spans: [], title: doc.title });
-    }
+  const pool = d.corpus_summary?.documents_all || d.corpus_summary?.documents_sample || [];
+  for (const doc of pool.slice(0, 36)) {
+    if (!seen.has(doc.id)) seen.set(doc.id, { id: doc.id, spans: [], title: doc.title });
   }
   return Array.from(seen.values());
 }
 
 async function ensureDocLoaded(docId, jumpOffset = -1, jumpLen = 0) {
-  if (ACTIVE_MODE === 'live' && LIVE_DATA) {
-    const found = (LIVE_DATA.ingest_summary.documents || []).find(x => x.id === docId);
-    activeDocData = found ? { id: docId, meta: found, norm: found.text, raw: found.text } : null;
-    render('documents');
-    return;
-  }
-  const resp = await fetch('/api/doc?id=' + encodeURIComponent(docId));
+  const d = activeDataset();
+  const invParam = (ACTIVE_MODE === 'live' && d && d.id) ? `&inv_id=${encodeURIComponent(d.id)}` : '';
+  const resp = await fetch('/api/doc?id=' + encodeURIComponent(docId) + invParam);
   if (resp.ok) {
     activeDocData = await resp.json();
     activeDocData._jumpOffset = jumpOffset;
     activeDocData._jumpLen = jumpLen;
-    render('documents');
-    const mk = document.querySelector('#reader-body mark');
-    if (mk) mk.scrollIntoView({ block: 'center' });
+  } else {
+    let errText = 'Document unavailable.';
+    try { errText = (await resp.json()).error || errText; } catch (_) {}
+    activeDocData = { id: docId, meta: { title: docId }, norm: errText, raw: errText, _missing: true };
   }
+  render('documents');
+  const mk = document.querySelector('#reader-body mark');
+  if (mk) mk.scrollIntoView({ block: 'center' });
 }
 
 function segmentArchivalText(srcText) {
@@ -949,7 +982,7 @@ function documents() {
   }
 
   return `
-    <div class="eyebrow">Horizon / Archival source reader</div>
+    <div class="eyebrow">${ACTIVE_MODE === 'live' ? `Live Investigation · ${esc(activeDataset().id || '')}` : 'Horizon'} / Archival source reader</div>
     <div class="reader-layout">
       <aside class="reader-outline">
         <small>DOCUMENT OUTLINE</small>
@@ -1099,16 +1132,18 @@ function benchmark() {
 /* ---------------- 5. PUBLICATION REPORT ---------------- */
 function report() {
   const d = activeDataset();
-  const cs = d.corpus_summary || d.ingest_summary || {};
+  const isRec = ACTIVE_MODE === 'recorded';
+  const cs = d.corpus_summary || {};
   const u = d.run_usage || d.usage || {};
   const certs = d.certificates || [];
   return `
-    <div class="eyebrow">${ACTIVE_MODE === 'live' ? 'Live Investigation Report' : 'Horizon / Investigation report'}</div>
-    <h1>Investigation report.</h1>
-    <p class="muted">${cs.frozen_doc_count || cs.accepted_count || 0} operational records · ${(u.input_tokens || 0).toLocaleString('en-US')} provider input tokens · ${d.elapsed_s || 0}s</p>
+    <div class="eyebrow">${isRec ? 'Horizon / Investigation report' : `Live Investigation Report · ${esc(d.id || '')}`}</div>
+    <h1>${isRec ? 'Investigation report.' : esc(d.title || 'Investigation report.')}</h1>
+    <p class="muted">${cs.frozen_doc_count || cs.accepted_count || 0} operational records · ${(u.input_tokens || 0).toLocaleString('en-US')} provider input tokens · ${d.elapsed_s || 0}s · status: ${esc(d.status || 'completed')}</p>
+    ${!isRec && d.objective ? `<p><strong>Objective:</strong> ${esc(d.objective)}</p>` : ''}
     <div class="section">
       <h2>Executive findings</h2>
-      <p>Contemporaneous operational records document software-related accounting discrepancies across Legacy Horizon (2008) and Horizon Online (2010). Similar symptoms do not prove identical underlying code defects, and individual financial causation remains unverified across the closed corpus.</p>
+      <p>${esc(d.executive_summary || '')}</p>
     </div>
     <div class="section">
       <h2>Findings by case</h2>
@@ -1123,7 +1158,7 @@ function report() {
     </div>
     <div class="section">
       <h2>Methodology &amp; limitations</h2>
-      <p>Deterministic verification checks document IDs, SHA-256 hashes, and exact verbatim span offsets separately from model semantic entailment. Absence from a closed corpus does not prove an event never occurred. This is a retrospective research demonstration, not a legal determination.</p>
+      <p>Deterministic verification checks document IDs, SHA-256 hashes, and exact verbatim span offsets separately from model semantic entailment. Absence from a closed corpus does not prove an event never occurred. ${isRec ? 'This is a retrospective research demonstration, not a legal determination.' : 'Live results are persisted locally without API credentials; treat outputs as decision-support requiring human audit.'}</p>
       <div class="no-print" style="display:flex;gap:12px;flex-wrap:wrap">
         <button class="primary" id="export-md">Export Markdown report</button>
         <button class="outline" onclick="window.print()">Print report</button>
@@ -1132,12 +1167,33 @@ function report() {
 }
 
 /* ---------------- 6. TWO-COLUMN NEW / LIVE INVESTIGATION ---------------- */
+function fileToPayload(file) {
+  return new Promise((resolve, reject) => {
+    const ext = (file.name.split('.').pop() || '').toLowerCase();
+    const isBinary = ext === 'pdf' || ext === 'docx';
+    if (!isBinary) {
+      file.text().then(txt => resolve({ id: file.name, filename: file.name, title: file.name, text: txt })).catch(reject);
+      return;
+    }
+    const r = new FileReader();
+    r.onload = () => {
+      const res = String(r.result || '');
+      const b64 = res.includes(',') ? res.split(',', 2)[1] : res;
+      resolve({ id: file.name, filename: file.name, title: file.name, content_base64: b64 });
+    };
+    r.onerror = () => reject(r.error);
+    r.readAsDataURL(file);
+  });
+}
+
 function newView() {
   let totalBytes = livePaste.length;
   for (const f of liveFilesList) totalBytes += f.size;
   const estTokens = Math.round(totalBytes / 4);
   const capPct = Math.min(100, (estTokens / 2500000) * 100);
   const ready = Boolean(liveKey.trim() && liveObjective.trim() && (liveFilesList.length > 0 || livePaste.trim()));
+  const stOrder = ['ingesting', 'stage_a_discovery', 'stage_b_verification', 'stage_cd_review', 'persisting'];
+  const curIdx = stOrder.indexOf(liveStage);
 
   return `
     <div class="eyebrow">Live investigation workspace</div>
@@ -1146,15 +1202,27 @@ function newView() {
       <div>
         <label>Investigation title<input id="live-title" type="text" value="${esc(liveTitle)}"></label>
         <label>Investigation objective<textarea id="live-obj" rows="3">${esc(liveObjective)}</textarea></label>
-        <label>Import operational records (.txt, .md, .rst, .json, .csv)</label>
+        <label>Import operational records (.txt, .md, .rst, .json, .csv, .log, .pdf, .docx)</label>
         <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Drop files or click to select">
           <strong>Drag &amp; drop operational documents here</strong> or click to browse
-          <input id="files" type="file" multiple accept=".txt,.md,.rst,.json,.csv,.log" style="display:none">
+          <input id="files" type="file" multiple accept=".txt,.md,.rst,.json,.csv,.log,.pdf,.docx" style="display:none">
         </div>
         <div id="file-list">
           ${liveFilesList.map((f, i) => `<div class="file-pill"><span>${esc(f.name)} <small class="muted">(${(f.size / 1024).toFixed(1)} KB)</small></span><button class="outline" style="padding:3px 8px;font-size:12px" data-rmfile="${i}">Remove</button></div>`).join('')}
         </div>
-        <label>Or paste operational record text<textarea id="live-paste" rows="5" placeholder="Paste contemporaneous incident, PEAK, or reconciliation text...">${esc(livePaste)}</textarea></label>
+        <label>Or paste operational record text<textarea id="live-paste" rows="5" placeholder="Paste contemporaneous incident, audit, or reconciliation text...">${esc(livePaste)}</textarea></label>
+        ${savedInvestigations.length ? `
+          <div class="section" style="margin-top:24px;padding-top:18px">
+            <h3>Saved Live Investigations</h3>
+            ${savedInvestigations.map(inv => `
+              <div class="file-pill" style="padding:10px 14px">
+                <div>
+                  <strong>${esc(inv.title)}</strong> <span class="tag">${esc(inv.status)}</span><br>
+                  <small class="muted">${inv.doc_count} docs · ${(inv.input_tokens || 0).toLocaleString()} tokens · ${inv.claim_count} claims · ${inv.elapsed_s}s</small>
+                </div>
+                <button class="outline" data-load-inv="${esc(inv.id)}">Open →</button>
+              </div>`).join('')}
+          </div>` : ''}
       </div>
       <aside class="inspector">
         <small>PIPELINE CONFIGURATION</small>
@@ -1167,18 +1235,22 @@ function newView() {
         <small class="muted">${liveFilesList.length + (livePaste.trim() ? 1 : 0)} record(s) · 2.5M context capacity</small>
         <hr>
         <label style="font-size:12px">Private SubQ API Key (memory-only)<input id="live-key" type="password" value="${esc(liveKey)}" placeholder="sk-proj-..." autocomplete="off"></label>
+        <p class="muted" style="font-size:11.5px;margin-top:-8px">Local single-user prototype: uploaded text is sent to <code>api.subq.ai</code> during inference; keys are never persisted or logged.</p>
         <div style="margin-bottom:10px"><span class="${ready ? 'tag verified' : 'tag amber'}">${ready ? 'Ready to investigate' : 'Awaiting key & evidence'}</span></div>
         <button class="primary" style="width:100%" id="live-start" ${ready && !liveRunning ? '' : 'disabled'}>${liveRunning ? `Running (${liveElapsed.toFixed(1)}s)...` : 'Start investigation'}</button>
         ${liveRunning ? `<button class="outline" style="width:100%;margin-top:8px" id="live-cancel">Cancel investigation</button>` : ''}
         ${LIVE_DATA ? `<button class="outline" style="width:100%;margin-top:8px" id="switch-recorded">Return to Recorded Horizon</button>` : ''}
         ${liveErrorMsg ? `<div class="notice" style="margin-top:10px">${esc(liveErrorMsg)}</div>` : ''}
-        ${liveRunning ? `
+        ${liveRunning || liveEvents.length ? `
           <ul class="stage-list">
-            <li class="done">1. Document ingestion &amp; dedup</li>
-            <li class="active">2. Global Savant reasoning (streaming...)</li>
-            <li>3. Deterministic span verification</li>
-            <li>4. Adversarial review &amp; adjudication</li>
-          </ul>` : ''}
+            <li class="${curIdx > 0 || !liveRunning ? 'done' : (curIdx === 0 ? 'active' : '')}">1. Ingestion &amp; deduplication</li>
+            <li class="${curIdx > 1 ? 'done' : (curIdx === 1 ? 'active' : '')}">2. Global Savant discovery (Stage A)</li>
+            <li class="${curIdx > 2 ? 'done' : (curIdx === 2 ? 'active' : '')}">3. Deterministic span verification (Stage B)</li>
+            <li class="${curIdx > 3 ? 'done' : (curIdx === 3 ? 'active' : '')}">4. Adversarial review &amp; adjudication (Stage C/D)</li>
+          </ul>
+          <div style="font-size:11.5px;color:var(--muted);max-height:110px;overflow-y:auto">
+            ${liveEvents.map(ev => `<div>· ${esc(ev)}</div>`).join('')}
+          </div>` : ''}
       </aside>
     </div>`;
 }
@@ -1283,11 +1355,9 @@ function render(v) {
   // Report export
   const expBtn = document.querySelector('#export-md');
   if (expBtn) expBtn.onclick = () => {
-    if (ACTIVE_MODE === 'recorded') window.location.href = '/api/export';
-    else {
-      const u = URL.createObjectURL(new Blob([JSON.stringify(LIVE_DATA, null, 2)], { type: 'application/json' }));
-      const a = document.createElement('a'); a.href = u; a.download = 'blindspot-live-investigation.json'; a.click(); URL.revokeObjectURL(u);
-    }
+    const d = activeDataset();
+    const invParam = (ACTIVE_MODE === 'live' && d && d.id) ? `?inv_id=${encodeURIComponent(d.id)}` : '';
+    window.location.href = '/api/export' + invParam;
   };
 
   // New / Live investigation setup
@@ -1313,41 +1383,98 @@ function render(v) {
   const cancelBtn = document.querySelector('#live-cancel');
   if (startBtn) startBtn.onclick = async () => {
     liveErrorMsg = '';
+    liveEvents = [];
+    liveStage = 'ingesting';
     const docs = [];
-    for (const f of liveFilesList) docs.push({ id: f.name, title: f.name, text: await f.text() });
+    for (const f of liveFilesList) docs.push(await fileToPayload(f));
     if (livePaste.trim()) docs.push({ id: 'PASTED_RECORD_01', title: liveTitle || 'Pasted Record', text: livePaste.trim() });
-    liveController = new AbortController();
     liveRunning = true;
     liveElapsed = 0;
     const t0 = performance.now();
-    liveTimerId = setInterval(() => { liveElapsed = (performance.now() - t0) / 1000; const b = document.querySelector('#live-start'); if (b) b.textContent = `Running (${liveElapsed.toFixed(1)}s)...`; }, 200);
+    liveTimerId = setInterval(() => {
+      liveElapsed = (performance.now() - t0) / 1000;
+      const b = document.querySelector('#live-start');
+      if (b) b.textContent = `Running (${liveElapsed.toFixed(1)}s)...`;
+    }, 250);
     render('new');
     try {
-      const resp = await fetch('/api/investigate/live', {
+      const startResp = await fetch('/api/investigate/start', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ api_key: liveKey.trim(), objective: liveObjective.trim(), documents: docs }),
-        signal: liveController.signal,
+        body: JSON.stringify({ api_key: liveKey.trim(), title: liveTitle.trim(), objective: liveObjective.trim(), documents: docs }),
       });
-      const out = await resp.json();
-      if (!resp.ok) { liveErrorMsg = `Error: ${out.error || resp.status}`; return; }
-      LIVE_DATA = out;
-      ACTIVE_MODE = 'live';
-      selectedCase = 0;
-      workspaceTab = 'narrative';
-      navigate('workspace');
+      const startOut = await startResp.json();
+      if (!startResp.ok) { liveErrorMsg = `Error: ${startOut.error || startResp.status}`; return; }
+      liveJobId = startOut.job_id;
+      while (liveRunning) {
+        await new Promise(r => setTimeout(r, 600));
+        const stResp = await fetch('/api/investigate/status?job_id=' + encodeURIComponent(liveJobId));
+        if (!stResp.ok) break;
+        const st = await stResp.json();
+        liveStage = st.stage || '';
+        liveEvents = st.events || [];
+        liveUsage = st.usage || null;
+        if (st.status !== 'running') {
+          const out = st.result || {};
+          if (out.status === 'failed') { liveErrorMsg = `Error: ${out.error || 'Investigation failed'}`; break; }
+          if (out.status === 'cancelled') { liveErrorMsg = 'Investigation cancelled by user.'; break; }
+          LIVE_DATA = out;
+          ACTIVE_MODE = 'live';
+          selectedCase = 0;
+          atlasCaseFilter = 0;
+          activeDocId = null;
+          activeDocData = null;
+          workspaceTab = 'graph';
+          sessionStorage.setItem('blindspot_active_inv', out.id);
+          fetch('/api/investigations').then(r => r.json()).then(j => { savedInvestigations = j.investigations || []; });
+          navigate('overview');
+          return;
+        }
+        render('new');
+      }
     } catch (err) {
-      liveErrorMsg = err.name === 'AbortError' ? 'Investigation cancelled by user.' : `Request failed: ${err.message}`;
+      liveErrorMsg = `Request failed: ${err.message}`;
     } finally {
       clearInterval(liveTimerId);
       liveRunning = false;
-      liveController = null;
+      liveJobId = null;
       if (ACTIVE_MODE !== 'live') render('new');
     }
   };
-  if (cancelBtn) cancelBtn.onclick = () => { if (liveController) liveController.abort(); };
+  if (cancelBtn) cancelBtn.onclick = async () => {
+    if (liveJobId) {
+      await fetch('/api/investigate/cancel', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ job_id: liveJobId }),
+      });
+    }
+  };
   const swBtn = document.querySelector('#switch-recorded');
-  if (swBtn) swBtn.onclick = () => { ACTIVE_MODE = 'recorded'; selectedCase = 0; navigate('overview'); };
+  if (swBtn) swBtn.onclick = () => {
+    ACTIVE_MODE = 'recorded';
+    sessionStorage.removeItem('blindspot_active_inv');
+    selectedCase = 0;
+    activeDocId = null;
+    activeDocData = null;
+    navigate('overview');
+  };
+  document.querySelectorAll('[data-load-inv]').forEach(btn => {
+    btn.onclick = async () => {
+      const r = await fetch('/api/investigation?id=' + encodeURIComponent(btn.dataset.loadInv));
+      if (r.ok) {
+        LIVE_DATA = await r.json();
+        ACTIVE_MODE = 'live';
+        selectedCase = 0;
+        atlasCaseFilter = 0;
+        activeDocId = null;
+        activeDocData = null;
+        workspaceTab = 'graph';
+        sessionStorage.setItem('blindspot_active_inv', LIVE_DATA.id);
+        navigate('overview');
+      }
+    };
+  });
 }
 
 function navigate(v) {
@@ -1386,7 +1513,19 @@ document.addEventListener('keydown', e => {
 window.addEventListener('hashchange', () => render(location.hash.slice(1)));
 
 (async () => {
-  const resp = await fetch('/api/recorded');
-  RECORDED = await resp.json();
+  const [recR, invR] = await Promise.all([fetch('/api/recorded'), fetch('/api/investigations')]);
+  RECORDED = await recR.json();
+  if (invR.ok) {
+    const j = await invR.json();
+    savedInvestigations = j.investigations || [];
+  }
+  const lastInv = sessionStorage.getItem('blindspot_active_inv');
+  if (lastInv) {
+    const r = await fetch('/api/investigation?id=' + encodeURIComponent(lastInv));
+    if (r.ok) {
+      LIVE_DATA = await r.json();
+      ACTIVE_MODE = 'live';
+    }
+  }
   render(location.hash.slice(1) || 'overview');
 })();

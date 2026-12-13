@@ -3,3 +3,4 @@ benchmark/corpus_frozen.txt
 /*.html
 __pycache__/
 *.tmp
+runs/investigations/

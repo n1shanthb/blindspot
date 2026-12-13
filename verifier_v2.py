@@ -4,7 +4,7 @@ import json
 import re
 from pathlib import Path
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent
 CORPUS_PATH = BASE / "benchmark" / "corpus_frozen.txt"
 MANIFEST_PATH = BASE / "benchmark" / "corpus_manifest.json"
 GT_V2_PATH = BASE / "benchmark" / "frozen_ground_truth_v2.json"
@@ -12,6 +12,8 @@ RUNS_DIR = BASE / "runs"
 
 
 def load_corpus_records() -> dict[str, dict]:
+    if not CORPUS_PATH.exists() or not MANIFEST_PATH.exists():
+        return {}
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     meta_by_id = {d["id"]: d for d in manifest["documents"]}
     txt = CORPUS_PATH.read_text(encoding="utf-8")

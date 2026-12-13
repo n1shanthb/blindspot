@@ -1,0 +1,30 @@
+{
+  "label": "live_1797153917_148f58",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5742,
+  "max_output_tokens": 48000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.578,
+  "x_request_id": "req_proxy_mxln1i2c_h25j47",
+  "first_event_s": 0.578,
+  "request_id": "resp_01a26eb88cc37cd7ada68a5c42c28cf6",
+  "reasoning_started_s": 0.672,
+  "first_reasoning_token_s": 0.672,
+  "first_answer_token_s": 112.469,
+  "output": "{\"certificates\":[]}",
+  "usage": {
+    "input_tokens": 1741,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 6545,
+    "output_tokens_details": {
+      "reasoning_tokens": 6535
+    },
+    "total_tokens": 8286
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 112.594
+}

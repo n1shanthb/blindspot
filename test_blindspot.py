@@ -27,9 +27,27 @@ class BlindspotTests(unittest.TestCase):
         self.assertEqual(res["accepted_count"], 2)
         self.assertEqual(res["duplicate_count"], 1)
         self.assertGreater(res["total_o200k_tokens"], 50)
-        packed, meta = assemble_global_context(res["documents"])
+        packed, meta, omitted = assemble_global_context(res["documents"])
         self.assertIn("DOCUMENT D1", packed)
         self.assertEqual(len(meta), 2)
+        self.assertEqual(omitted, [])
+
+    def test_ingest_formats_and_edge_cases(self):
+        import base64, io, docx
+        buf = io.BytesIO()
+        d = docx.Document()
+        d.add_paragraph("Contract REQ-901 requires daily cold-chain telemetry checks in 2024.")
+        d.save(buf)
+        b64_docx = base64.b64encode(buf.getvalue()).decode("ascii")
+        res = ingest_documents([
+            {"id": "REC_JSON", "filename": "ledger.json", "text": '{"batch": "B-42", "delta": -14.5}'},
+            {"id": "REC_CSV", "filename": "ops.csv", "text": "date,event\n2024-05-01,valve_reset\n"},
+            {"id": "REC_DOCX", "filename": "sop.docx", "content_base64": b64_docx},
+            {"id": "REC_EMPTY", "filename": "blank.txt", "text": "   "},
+            {"id": "REC_BAD_PDF", "filename": "scan.pdf", "content_base64": base64.b64encode(b"%PDF-1.4 invalid").decode()},
+        ])
+        self.assertEqual(res["accepted_count"], 3)
+        self.assertEqual(res["skipped_count"], 2)
 
     def test_span_verifier_positive_and_negative(self):
         docs = load_corpus_records()
@@ -60,7 +78,10 @@ class BlindspotTests(unittest.TestCase):
             doc = json.loads(urllib.request.urlopen(f"http://127.0.0.1:{port}/api/doc?id=POL00001313").read())
             self.assertEqual(doc["id"], "POL00001313")
             export = urllib.request.urlopen(f"http://127.0.0.1:{port}/api/export").read().decode("utf-8")
-            self.assertIn("Blindspot Evidence Integrity Report", export)
+            self.assertIn("Evidence Certificates", export)
+            self.assertIn("Post Office Horizon Inquiry", export)
+            invs = json.loads(urllib.request.urlopen(f"http://127.0.0.1:{port}/api/investigations").read())
+            self.assertIn("investigations", invs)
         finally:
             srv.shutdown()
             srv.server_close()

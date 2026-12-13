@@ -1,0 +1,1 @@
+SOP-DW-09 (2023): Automated chlorine dosing lockout triggers whenever turbidity > 1.50 NTU. Operators must record manual overrides.

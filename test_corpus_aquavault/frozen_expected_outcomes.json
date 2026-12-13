@@ -1,0 +1,38 @@
+{
+  "claims": [
+    {
+      "topic": "Zone North-7 turbidity lockout (Mar 2024)",
+      "expected": "SUPPORTED",
+      "key_docs": [
+        "REQ-101_sla_contract.md",
+        "CTRL-201_dosing_sop.txt",
+        "LOG-301_zone_north7_telemetry.csv"
+      ]
+    },
+    {
+      "topic": "Zone South-4 420L evaporation sign-off vs FW-882",
+      "expected": "CONTRADICTED",
+      "key_docs": [
+        "INC-401_override_discrepancy.txt",
+        "TECH-402_firmware_release_notes.md",
+        "ACC-403_reconciliation_june2024.json"
+      ]
+    },
+    {
+      "topic": "Station B-12 WO-9941 completion claim",
+      "expected": "CONTRADICTED",
+      "key_docs": [
+        "REQ-101_sla_contract.md",
+        "CLM-501_valve_retrofit_claim.txt",
+        "DOC-502_site_inspection_b12.txt"
+      ]
+    },
+    {
+      "topic": "Zone West-9 Nov 2023 meter under-reads",
+      "expected": "INSUFFICIENT_CORPUS",
+      "key_docs": [
+        "DOC-601_zone_west9_audit_memo.txt"
+      ]
+    }
+  ]
+}

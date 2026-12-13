@@ -7,7 +7,7 @@ from pathlib import Path
 import transport
 from verifier_v2 import load_corpus_records, verify_quote_span
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent
 RUNS = BASE / "runs"
 transport.OUTPUT = RUNS
 

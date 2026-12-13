@@ -1,0 +1,3 @@
+Incident INC-401 (2024-06-18) — Zone South-4
+Reported 420-liter chlorine dosing variance during midnight rollover on DoserOS v3.1.0.
+Maintenance engineer note: matches firmware bug FW-882.

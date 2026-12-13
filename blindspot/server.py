@@ -6,10 +6,19 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
-from blindspot.engine import load_recorded_investigation, run_live_investigation
+from blindspot.engine import (
+    cancel_live_job,
+    get_job_status,
+    list_saved_investigations,
+    load_recorded_investigation,
+    load_saved_investigation,
+    load_saved_investigation_doc,
+    run_live_investigation,
+    start_live_investigation_job,
+)
 from verifier_v2 import load_corpus_records
 
 UI_PATH = BASE / "blindspot" / "ui" / "index.html"
@@ -24,34 +33,57 @@ def get_corpus_cache() -> dict[str, dict]:
 
 
 def build_markdown_export(data: dict) -> str:
+    title = data.get("title") or "Blindspot Evidence Integrity Report"
     lines = [
-        "# Blindspot Evidence Integrity Report",
+        f"# {title}",
+        f"- Investigation ID: `{data.get('id', 'N/A')}`",
         f"- Mode: `{data.get('mode')}`",
+        f"- Status: `{data.get('status', 'completed')}`",
+        f"- Objective: {data.get('objective', '')}",
         f"- Model: `{data.get('model', 'subq-savant-1.4')}`",
-        f"- Usage: `{json.dumps(data.get('run_usage') or data.get('usage'))}`",
+        f"- Stage A Usage: `{json.dumps(data.get('run_usage') or data.get('usage'))}`",
+        f"- Stage C/D Usage: `{json.dumps(data.get('stage_cd_usage'))}`",
         f"- Elapsed: `{data.get('elapsed_s')}s`",
+        "",
+        "## Executive Findings",
+        data.get("executive_summary", ""),
         "",
         "## Evidence Certificates",
     ]
     for c in data.get("certificates", []):
-        lines.append(f"### {c.get('case_id')} — {c.get('final_epistemic_status')}")
+        scd = c.get("stage_cd_review") or {}
+        final_st = scd.get("derived_status") or c.get("final_epistemic_status")
+        caus = (scd.get("dimensions") or {}).get("individual_causation_established") or (
+            "SUPPORTED" if c.get("individual_causation_proven") else "UNKNOWN"
+        )
+        lines.append(f"### {c.get('case_id')} — {final_st} (Stage A: {c.get('final_epistemic_status')})")
         lines.append(f"- **Claim:** {c.get('claim_under_investigation')}")
         lines.append(f"- **Scope:** {c.get('entity_and_software_version_scope')} ({c.get('relevant_time_interval')})")
-        lines.append(f"- **Individual Causation Proven:** {c.get('individual_causation_proven')}")
-        lines.append(f"- **Supporting:** {'; '.join(c.get('supporting_evidence', []))}")
-        lines.append(f"- **Contradictory:** {'; '.join(c.get('contradictory_evidence', []))}")
-        lines.append(f"- **Missing:** {'; '.join(c.get('missing_evidence', []))}")
+        lines.append(f"- **Individual Causation Established:** {caus}")
+        lines.append(f"- **Supporting:** {'; '.join(scd.get('supporting_evidence') or c.get('supporting_evidence') or [])}")
+        lines.append(f"- **Contradictory:** {'; '.join(scd.get('contradictory_evidence') or c.get('contradictory_evidence') or [])}")
+        lines.append(f"- **Missing:** {'; '.join(scd.get('missing_evidence') or c.get('missing_evidence') or [])}")
+        if scd.get("revised_or_rejected_notes"):
+            lines.append(f"- **Adversarial Review:** {scd.get('revised_or_rejected_notes')}")
         lines.append("")
     return "\n".join(lines)
 
 
 class Handler(BaseHTTPRequestHandler):
+    def log_message(self, format, *args):
+        # Never log query secrets or payloads; standard request line only
+        super().log_message(format, *args)
+
     def _send(self, code: int, body: bytes, ctype: str):
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
+
+    def _read_json(self) -> dict:
+        ln = int(self.headers.get("Content-Length", "0"))
+        return json.loads(self.rfile.read(ln).decode("utf-8"))
 
     def do_GET(self):
         parsed = urlparse(self.path)
@@ -75,31 +107,64 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/recorded":
             data = load_recorded_investigation()
             return self._send(200, json.dumps(data).encode("utf-8"), "application/json")
+        if parsed.path == "/api/investigations":
+            return self._send(200, json.dumps({"investigations": list_saved_investigations()}).encode("utf-8"), "application/json")
+        if parsed.path == "/api/investigation":
+            qs = parse_qs(parsed.query)
+            inv_id = (qs.get("id") or [""])[0].strip()
+            data = load_saved_investigation(inv_id)
+            if not data:
+                return self._send(404, json.dumps({"error": "Investigation not found"}).encode(), "application/json")
+            return self._send(200, json.dumps(data).encode("utf-8"), "application/json")
         if parsed.path == "/api/doc":
             qs = parse_qs(parsed.query)
             did = (qs.get("id") or [""])[0].strip()
-            rec = get_corpus_cache().get(did)
+            inv_id = (qs.get("inv_id") or [""])[0].strip()
+            rec = load_saved_investigation_doc(inv_id, did) if (inv_id and inv_id != "horizon_recorded") else get_corpus_cache().get(did)
             if not rec:
-                return self._send(404, json.dumps({"error": "Document not found"}).encode(), "application/json")
+                return self._send(
+                    404,
+                    json.dumps({"error": "Document not found (if using a fresh checkout without raw Horizon texts, see README.md to download the corpus)."}).encode(),
+                    "application/json",
+                )
             return self._send(200, json.dumps({"id": did, "meta": rec["meta"], "raw": rec["raw"], "norm": rec["norm"]}).encode("utf-8"), "application/json")
         if parsed.path == "/api/export":
-            data = load_recorded_investigation()
+            qs = parse_qs(parsed.query)
+            inv_id = (qs.get("inv_id") or [""])[0].strip()
+            data = load_saved_investigation(inv_id) if (inv_id and inv_id != "horizon_recorded") else load_recorded_investigation()
+            if not data:
+                return self._send(404, b"Investigation not found", "text/plain")
             md = build_markdown_export(data)
             return self._send(200, md.encode("utf-8"), "text/markdown; charset=utf-8")
+        if parsed.path == "/api/investigate/status":
+            qs = parse_qs(parsed.query)
+            jid = (qs.get("job_id") or [""])[0].strip()
+            st = get_job_status(jid)
+            if not st:
+                return self._send(404, json.dumps({"error": "Job not found"}).encode(), "application/json")
+            return self._send(200, json.dumps(st).encode("utf-8"), "application/json")
         self._send(404, b"Not found", "text/plain")
 
     def do_POST(self):
         parsed = urlparse(self.path)
-        if parsed.path == "/api/investigate/live":
-            ln = int(self.headers.get("Content-Length", "0"))
-            payload = json.loads(self.rfile.read(ln).decode("utf-8"))
+        if parsed.path in ("/api/investigate/live", "/api/investigate/start"):
+            payload = self._read_json()
             api_key = (payload.get("api_key") or "").strip()
             objective = (payload.get("objective") or "").strip()
+            title = (payload.get("title") or "Live Operational Investigation").strip()
             docs = payload.get("documents") or []
             if not api_key or not objective or not docs:
                 return self._send(400, json.dumps({"error": "api_key, objective, and documents are required"}).encode(), "application/json")
-            res = run_live_investigation(docs, objective, api_key)
+            if parsed.path == "/api/investigate/start":
+                job = start_live_investigation_job(docs, objective, api_key, title=title)
+                return self._send(202, json.dumps(job).encode("utf-8"), "application/json")
+            res = run_live_investigation(docs, objective, api_key, title=title)
             return self._send(200, json.dumps(res).encode("utf-8"), "application/json")
+        if parsed.path == "/api/investigate/cancel":
+            payload = self._read_json()
+            jid = (payload.get("job_id") or "").strip()
+            ok = cancel_live_job(jid)
+            return self._send(200 if ok else 404, json.dumps({"cancelled": ok}).encode(), "application/json")
         self._send(404, b"Not found", "text/plain")
 
 

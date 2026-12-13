@@ -1,0 +1,4 @@
+timestamp,zone,turbidity_ntu,lockout_triggered,operator_ack
+2024-03-14T08:00Z,Zone North-7,1.12,false,n/a
+2024-03-14T09:00Z,Zone North-7,1.62,true,OP-19_VERIFIED
+2024-03-14T10:00Z,Zone North-7,1.21,false,n/a

@@ -4,9 +4,10 @@ import json
 import re
 from pathlib import Path
 
-CORPUS_PATH = Path(r"e:\avent\blindspot_gate\benchmark\corpus_frozen.txt")
-MANIFEST_PATH = Path(r"e:\avent\blindspot_gate\benchmark\corpus_manifest.json")
-GT_PATH = Path(r"e:\avent\blindspot_gate\benchmark\frozen_ground_truth.json")
+BASE = Path(__file__).resolve().parent
+CORPUS_PATH = BASE / "benchmark" / "corpus_frozen.txt"
+MANIFEST_PATH = BASE / "benchmark" / "corpus_manifest.json"
+GT_PATH = BASE / "benchmark" / "frozen_ground_truth.json"
 
 VALID_STATUSES = ["SATISFIED", "CONTRADICTED", "UNRESOLVED", "INSUFFICIENT_CORPUS"]
 
