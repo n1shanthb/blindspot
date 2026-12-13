@@ -1,0 +1,30 @@
+{
+  "label": "live_1797171620_19b3a9_assess_V4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6748,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.547,
+  "x_request_id": "req_proxy_mxlxsld5_v5d1yd",
+  "first_event_s": 0.547,
+  "request_id": "resp_01a26fcc202f7400b7fee36b9d308c3e",
+  "reasoning_started_s": 0.704,
+  "first_reasoning_token_s": 0.704,
+  "first_answer_token_s": 44.0,
+  "output": "{\n  \"claim_id\": \"V4\",\n  \"evaluated_proposition\": \"Operator switching error was the sole cause of the East-7 Feeder F-12 trip on 2024-06-11.\",\n  \"subject_used\": \"East-7 Feeder F-12 trip\",\n  \"time_used\": \"2024-06-11\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"The East-7 F-12 trip event on 2024-06-11 is identified with timestamp and switching-sequence records.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"Timestamp is identified, but switching-sequence records are absent. INC-502 is dated 2024-06-11; MEMO-11 states no breaker event recorder or PMU trace was retrieved.\"\n    ,\n      \"cited_doc_ids\": [\n        \"INC-05_relay_trip_bug.txt\",\n        \"MEMO-11_south8_causation.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Operator switching actions are shown to have initiated or directly caused the trip.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"The dispatch log only 'initially blamed operator switching error.' The same contemporaneous incident passage states that RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.\",\n      \"cited_doc_ids\": [\n        \"INC-05_relay_trip_bug.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Firmware/relay-logic evidence is assessed for any independent or contributing defect; the claim requires no firmware defect.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"A firmware defect is documented for the same relay logic: RLY-410 falsely triggers overcurrent on a 20ms voltage sag. The later RelayFW v4.1.2 patch explicitly fixes that defect, confirming its existence in v4.1.0.\",\n      \"cited_doc_ids\": [\n        \"INC-05_relay_trip_bug.txt\",\n        \"REL-06_relayfw_patch.json\",\n        \"MEMO-11_south8_causation.txt\"\n      ]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"CONTRADICTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"CONTRADICTED\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"INC-502 is dated 2024-06-11 and concerns Substation East-7 Feeder F-12.\",\n    \"RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.\",\n    \"RelayFW v4.1.2 patch fixes the RLY-410 false overcurrent trip.\"\n  ],\n  \"contradictory_evidence\": [\n    \"The operator-error attribution is described as initial blame only, not the concluded cause.\",\n    \"The documented RLY-410 firmware defect provides a non-operator cause for the trip.\",\n    \"A later patch for the same defect corroborates the firmware issue.\"\n  ],\n  \"missing_evidence\": [\n    \"No switching-sequence records are present.\",\n    \"No breaker event-recorder or PMU trace was retrieved for East-7 Feeder F-12.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2042,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2359,
+    "output_tokens_details": {
+      "reasoning_tokens": 1519
+    },
+    "total_tokens": 4401
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 69.329
+}

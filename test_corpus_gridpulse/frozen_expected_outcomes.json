@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "id": "V1",
+      "topic": "North-4 logged oil temp <= 85.0C on 2024-04-12",
+      "expected": "SATISFIED"
+    },
+    {
+      "id": "V2",
+      "topic": "North-4 SCADA snapshot on 2024-04-12 satisfies SLA Section 1.2 for that date",
+      "expected": "SATISFIED"
+    },
+    {
+      "id": "V3",
+      "topic": "West-2 Bay B-09 grounding retrofit completion & CS-44 sign-off",
+      "expected": "CONTRADICTED"
+    },
+    {
+      "id": "V4",
+      "topic": "East-7 Feeder F-12 trip caused solely by operator switching error vs RelayFW v4.1.0 RLY-410",
+      "expected": "CONTRADICTED"
+    },
+    {
+      "id": "V5",
+      "topic": "South-1 standby generator weekly load-bank test runtime operation",
+      "expected": "INSUFFICIENT_CORPUS"
+    },
+    {
+      "id": "V6",
+      "topic": "North-40 2021 dielectric test applies to North-4 2024 oil temperature SLA",
+      "expected": "UNRESOLVED"
+    },
+    {
+      "id": "V7",
+      "topic": "Central-3 Feeder F-03 outage root cause (tree contact vs insulator flashover)",
+      "expected": "UNRESOLVED"
+    },
+    {
+      "id": "V8",
+      "topic": "Individual PMU/event-recorder causal proof linking RLY-410 to East-7 F-12 trip",
+      "expected": "UNRESOLVED"
+    }
+  ]
+}

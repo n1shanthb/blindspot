@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4675,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.328,
+  "x_request_id": "req_proxy_mxly04z9_3bj6xk",
+  "first_event_s": 0.328,
+  "request_id": "resp_01a26fd17f387e89993d174c573b5000",
+  "reasoning_started_s": 0.812,
+  "first_answer_token_s": 5.765,
+  "output": "{\n  \"claim_id\": \"V5\",\n  \"evaluated_proposition\": \"The South-1 standby generator weekly load-bank test actually operated in 2024.\",\n  \"challenges\":  []  }",
+  "usage": {
+    "input_tokens": 1340,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 414,
+    "output_tokens_details": {
+      "reasoning_tokens": 364
+    },
+    "total_tokens": 1754
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 6.609
+}

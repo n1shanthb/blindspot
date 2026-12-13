@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5139,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.641,
+  "x_request_id": "req_proxy_mxly6r64_0ynqat",
+  "first_event_s": 0.641,
+  "request_id": "resp_01a26fd6350f708cb744d0614d56c714",
+  "reasoning_started_s": 1.281,
+  "first_answer_token_s": 6.078,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 definitively caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V7-E2\",\n      \"specific_defect\": \"The record contains no physical or photographic verification of tree contact on span 14; Protection Memo B instead reports no tree debris on the span 14 patrol and attributes the outage to insulator flashover, while relay, SCADA, fault, and field records are absent. Definitive tree-contact causation is therefore not established.\",\n      \"supporting_doc_id\": \"Protection Memo B\",\n      \"affected_obligation\": \"Verify physical or photographic evidence of tree contact specifically on span 14; evaluate alternative causes before calling tree contact definitive.\",\n      \"proposed_correction\": \"Keep the causal-attribution dimension CONTRADICTED and the evidence-sufficiency dimension UNKNOWN; no change to the proposition is required.\",\n      \"remaining_uncertainty\": \"Insulator flashover vs. another fault cause is not independently resolved by the cited records.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1452,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 764,
+    "output_tokens_details": {
+      "reasoning_tokens": 488
+    },
+    "total_tokens": 2216
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 8.594
+}

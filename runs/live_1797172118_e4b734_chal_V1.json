@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4661,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.312,
+  "x_request_id": "req_proxy_mxly0j86_p4312w",
+  "first_event_s": 1.312,
+  "request_id": "resp_01a26fd1cb417b64b90caaeed45cdd09",
+  "reasoning_started_s": 2.484,
+  "first_answer_token_s": 18.062,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"Substation North-4 logged transformer oil temperature less than or equal to 85.0C on 2024-04-12.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V1\",\n      \"specific_defect\": \"none\",\n      \"supporting_doc_id\": \"LOG-02_north4_telemetry.csv\",\n      \"affected_obligation\": \"none\",\n      \"proposed_correction\": \"affirm proposed status UNRESOLVED\",\n      \"remaining_uncertainty\": \"Sensor identifiers, calibration/validity records, and complete-day telemetry coverage are absent, so telemetry validity remains unproven.\"\n    ,\"invalidates_inference\": false}\n  ]\n}",
+  "usage": {
+    "input_tokens": 1439,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1604,
+    "output_tokens_details": {
+      "reasoning_tokens": 1413
+    },
+    "total_tokens": 3043
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 20.593
+}

@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_assess_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4839,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.5,
+  "x_request_id": "req_proxy_mxlxzvi2_ziivk7",
+  "first_event_s": 0.5,
+  "request_id": "resp_01a26fd14f3d762f8cc5e59d2b9a5dee",
+  "reasoning_started_s": 1.047,
+  "first_answer_token_s": 6.015,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 definitively caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"subject_used\": \"Central-3 Feeder F-03 outage on 2024-07-08\",\n  \"time_used\": \"2024-07-08\",\n  \"obligation_answers\": [\n    {\n      \"obligation\":  \"F-03 outage start/end times and protection targets for 2024-07-08\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"UNKNOWN\",\n      \"cited_doc_ids\": [\n        \"CONF-08_feeder_f03_a.txt\",\n        \"CONF-09_feeder_f03_b.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Tree contact on span 14 at or before the outage, shown by physical, field, or event evidence\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"CONTRADICTED\",\n      \"cited_doc_ids\": [\n        \"CONF-09_feeder_f03_b.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Rule out equipment failure, relay misoperation, operator error, animal contact, or conductor failure\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"CONTRADICTED\",\n      \"cited_doc_ids\": [\n        \"CONF-09_feeder_f03_b.txt\"\n      ]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"CONTRADICTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"CONTRADICTED\",\n    \"causal_attribution\": \"CONTRADICTED\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"CONF-08: Shift Log A attributes the F-03 outage to tree contact on span 14 (attribution only; no physical tree-contact evidence recorded).\"\n  ],\n  \"contradictory_evidence\": [\n    \"CONF-09: Protection Memo B attributes the same outage to insulator flashover and reports a span 14 line patrol that found no tree debris.\"\n  ],\n  \"missing_evidence\": [\n    \"Outage start/end times and protection target records\",\n    \"Field patrol report or physical tree-contact evidence\",\n    \"Tests ruling out insulator flashover or other causes\"\n  ],\n  \"alternative_explanations\": [\n    \"Insulator flashover (asserted in Protection Memo B)\"\n  ],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 1457,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1128,
+    "output_tokens_details": {
+      "reasoning_tokens": 494
+    },
+    "total_tokens": 2585
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 10.64
+}

@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_chal_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4732,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.297,
+  "x_request_id": "req_proxy_mxlxtcb0_h00vxz",
+  "first_event_s": 0.297,
+  "request_id": "resp_01a26fcca88f71d58285cf70d115f3d7",
+  "reasoning_started_s": 0.609,
+  "first_answer_token_s": 16.859,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"EA-003\",\n      \"specific_defect\": \"No specification in the record defines a torque tolerance for the B-09 grounding retrofit; the only numeric temperature limit (POL-01 \u00a71.2, <=85.0C) applies to North-4 transformer oil, not to B-09 torque.\",\n      \"supporting_doc_id\": \"POL-01_substation_sla.md\",\n      \"affected_obligation\": \"Torque-check measurements for the B-09 grounding retrofit are documented and within the specified tolerance.\",\n      \"proposed_correction\": \"Change the obligation basis from 'within the specified tolerance' to 'within an unspecified tolerance' or mark the tolerance dimension as not defined in the record; keep the finding UNKNOWN.\",\n      \"remaining_uncertainty\": \"Even with a defined tolerance, no torque measurement values are in the record, so the pass/fail determination would remain unproven.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1379,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2060,
+    "output_tokens_details": {
+      "reasoning_tokens": 1783
+    },
+    "total_tokens": 3439
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 20.406
+}

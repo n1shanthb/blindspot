@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4789,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.469,
+  "x_request_id": "req_proxy_mxly17ns_o7bfer",
+  "first_event_s": 0.469,
+  "request_id": "resp_01a26fd2430b717790ecd79fad0a4a80",
+  "reasoning_started_s": 1.328,
+  "first_answer_token_s": 38.844,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU/breaker event-recorder logs prove RLY-410 caused the East-7 Feeder F-12 trip.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V8-MISSING-LOGS\",\n      \"specific_defect\": \"The assessment assigns CONTRADICTED while its own dimensions leave causal attribution and evidence sufficiency UNKNOWN. MEMO-11 establishes only that no PMU/breaker event-recorder logs were retrieved; it does not contradict the underlying possibility that RLY-410 caused the trip. Missing mandatory proof should defeat the proof-based proposition, but the causal_attribution dimension should not be treated as disproven.\",\n      \"supporting_doc_id\": \"MEMO-11_south8_causation.txt\",\n      \"affected_obligation\": \"Establish the independence, time synchronization, and integrity of the PMU and breaker event-recorder logs.\",\n      \"proposed_correction\": \"Keep the claim unproven/defeated for lack of the required independent logs, but distinguish that from direct disproof of RLY-410 causation; causal_attribution remains UNKNOWN.\",\n      \"remaining_uncertainty\": \"No PMU or breaker event-recorder trace was retrieved, so RLY-410 operation cannot be correlated with the F-12 trip timestamp.\",\n      \"invalidates_inference\": true\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1425,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 4327,
+    "output_tokens_details": {
+      "reasoning_tokens": 4003
+    },
+    "total_tokens": 5752
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 41.61
+}

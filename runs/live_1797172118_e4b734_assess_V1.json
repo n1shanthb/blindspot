@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_assess_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7550,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxlxzvh8_az05kf",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26fd14f207be194dcb2b42af1f9e2",
+  "reasoning_started_s": 1.234,
+  "first_answer_token_s": 27.187,
+  "output": "{\"claim_id\":\"V1\",\"evaluated_proposition\":\"Substation North-4 logged transformer oil temperature less than or equal to 85.0C on 2024-04-12.\",\"subject_used\":\"North-4\",\"time_used\":\"2024-04-12\",\"obligation_answers\":[{\"obligation\":\"Enumerate all North-4 transformer oil-temperature observations for 2024-04-12, including timestamps, units, and sensor identifiers.\",\"finding_kind\":\"supported_inference\",\"answer\":\"Three SCADA rows are present for North-4 on 2024-04-12: 10:00Z=76.4, 14:00Z=81.2, 18:00Z=78.9, all in oil_temp_c. Sensor identifiers are not provided.\"  ,\"cited_doc_ids\":[\"LOG-02_north4_telemetry.csv\"]},{\"obligation\":\"Compute the maximum logged value and show it is <= 85.0C after any required unit conversion.\",\"finding_kind\":\"supported_inference\",\"answer\":\"Maximum logged value is 81.2C, which is <= 85.0C. Values are already Celsius, so no conversion changes the result.\",\"cited_doc_ids\":[\"LOG-02_north4_telemetry.csv\"]},{\"obligation\":\"Verify telemetry validity for the day so missing, stale, or invalid readings are not treated as compliance.\",\"finding_kind\":\"missing_evidence\",\"answer\":\"Cannot fully verify: no sensor identifiers, calibration records, or independent measurement are provided. Rows show NOMINAL status but do not establish sensor validity or complete-day coverage.\",\"cited_doc_ids\":[\"LOG-02_north4_telemetry.csv\"]}],\"dimensions\":{\"entity_scope_applicable\":\"SUPPORTED\",\"temporal_applicable\":\"SUPPORTED\",\"event_or_condition_established\":\"SUPPORTED\",\"requirement_fulfilled\":\"UNKNOWN\",\"observed_consequence\":\"NOT_APPLICABLE\",\"causal_attribution\":\"NOT_APPLICABLE\",\"evidence_sufficiency\":\"UNKNOWN\"},\"supporting_evidence\":[\"V1-A2\",\"V1-A3\",\"V1-A4\",\"V1-A5\"],\"contradictory_evidence\":[],\"missing_evidence\":[\"Sensor identifiers for North-4 telemetry rows\",\"Calibration or validity records for the oil-temperature sensor\",\"Independent measurement or complete-day telemetry record\"],\"alternative_explanations\":[],\"proposed_status\":\"UNRESOLVED\"}",
+  "usage": {
+    "input_tokens": 2586,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 3024,
+    "output_tokens_details": {
+      "reasoning_tokens": 2474
+    },
+    "total_tokens": 5610
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 31.016
+}

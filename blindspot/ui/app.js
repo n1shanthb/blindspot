@@ -810,6 +810,14 @@ function workspace() {
     center = selectedCase === 0 ? renderC1Walkthrough() : `<p class="muted">Guided walkthrough is curated for C1 (Accounting discrepancies across releases). <button class="outline" data-case="0">Switch to C1 →</button></p>`;
   } else if (workspaceTab === 'narrative') {
     center = `
+      ${c.claim_contract ? `
+        <div class="notice" style="margin-bottom:14px">
+          <strong>Immutable ClaimContract (${esc(c.claim_contract.claim_type)} · ${esc(c.claim_contract.quantifiers)}):</strong> ${esc(c.claim_contract.proposition)}<br>
+          <small class="muted">Subject: ${esc(c.claim_contract.subject_entity)} · Time: ${esc(c.claim_contract.time_scope)} · Polarity: ${esc(c.claim_contract.polarity)}</small>
+        </div>` : ''}
+      ${(c.obligation_answers && c.obligation_answers.length) ? `
+        <h3>Proof obligations</h3>
+        ${c.obligation_answers.map(o => `<div class="record"><span class="tag blue-tag">${esc(o.finding_kind.replace(/_/g, ' '))}</span> <strong>${esc(o.obligation)}</strong><p style="margin:4px 0 0">${esc(o.answer)}</p></div>`).join('')}` : ''}
       <h3>Supporting &amp; contradictory evidence</h3>
       <div class="record"><small>Supporting (${(c.supporting_evidence || []).length})</small><ul class="clean">${(c.supporting_evidence || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None</li>'}</ul></div>
       <div class="record"><small>Contradictory (${(c.contradictory_evidence || []).length})</small><ul class="clean">${(c.contradictory_evidence || []).map(x => `<li>${esc(x)}</li>`).join('') || '<li>None</li>'}</ul></div>

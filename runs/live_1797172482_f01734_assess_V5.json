@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_assess_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3572,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.735,
+  "x_request_id": "req_proxy_mxly5trk_sdnqvr",
+  "first_event_s": 0.735,
+  "request_id": "resp_01a26fd58bf278f39b3df17fb6110f52",
+  "reasoning_started_s": 1.156,
+  "first_answer_token_s": 12.485,
+  "output": "{\n  \"claim_id\": \"V5\",\n  \"evaluated_proposition\": \"The South-1 standby generator weekly load-bank test actually operated during 2024.\",\n  \"subject_used\": \"South-1 standby generator\",\n  \"time_used\": \"2024 full year\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Collect weekly South-1 load-bank records for all of 2024 and identify skipped, missing, or manual-only entries.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No South-1 weekly load-bank records for 2024 are present in the cited passages.\"\n    ,\n      \"cited_doc_ids\": []\n    },\n    {\n      \"obligation\": \"Verify actual generator operation using load-bank kW readings, run status, and duration rather than sign-off alone.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No load-bank kW readings, generator run status, or test duration records for South-1 in 2024 are provided.\",\n      \"cited_doc_ids\": []\n    },\n    {\n      \"obligation\": \"Reconcile test logs against SOP, maintenance records, and any invoice or training records that could indicate real versus simulated testing.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"Only the SOP requirement is cited. There are no maintenance, invoice, training, or test-log records to reconcile.\",\n      \"cited_doc_ids\": [\"SOP-GP-14\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"UNKNOWN\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"UNKNOWN\",\n    \"causal_attribution\": \"UNKNOWN\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"South-1 weekly load-bank test records for 2024\",\n    \"Generator run status during each weekly test\",\n    \"Load-bank kW readings\",\n    \"Test duration\",\n    \"SOP compliance records or maintenance logs\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 1013,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 1935,
+    "output_tokens_details": {
+      "reasoning_tokens": 1402
+    },
+    "total_tokens": 2948
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 16.86
+}

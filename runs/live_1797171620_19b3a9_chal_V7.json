@@ -1,0 +1,15 @@
+{
+  "label": "live_1797171620_19b3a9_chal_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4842,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "started",
+  "http": 200,
+  "headers_s": 1.047,
+  "x_request_id": "req_proxy_mxlxut3a_r0itvo",
+  "first_event_s": 1.047,
+  "request_id": "resp_01a26fcdb66b724c908d7e0dbf478e94",
+  "reasoning_started_s": 1.547,
+  "first_answer_token_s": 16.953
+}

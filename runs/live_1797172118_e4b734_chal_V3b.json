@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V3b",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5962,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxly0egm_3vek4u",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26fd1af3a735eaa9e4ab79a902a38",
+  "reasoning_started_s": 0.688,
+  "first_answer_token_s": 9.609,
+  "output": "{\n  \"claim_id\": \"V3b\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit has a signed CS-44.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V3b-A1\",\n      \"specific_defect\": \"The contractor completion notice states the clearance sheet was signed, while the field audit and audit digest state it was never submitted. This is a genuine conflict about the documentary record, not a mismatch about the asset or the retrofit period.\",\n      \"supporting_doc_id\": \"CLM-03_bay_b09_clearance.txt\",\n      \"affected_obligation\": \"Locate the CS-44 document associated with the B-09 grounding retrofit and verify the asset ID and date.\",\n      \"proposed_correction\": \"Keep the claim UNRESOLVED rather than treating the CS-44 as established or contradicted. The corpus contains no CS-44 itself, so signature validity, signatory authority, finality, and revision status cannot be verified.\",\n      \"remaining_uncertainty\": \"Whether a signed CS-44 exists outside the corpus, or whether the contractor notice was mistaken or referred to an unsubmitted document.\"\n    ,\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1758,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1245,
+    "output_tokens_details": {
+      "reasoning_tokens": 956
+    },
+    "total_tokens": 3003
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 12.609
+}

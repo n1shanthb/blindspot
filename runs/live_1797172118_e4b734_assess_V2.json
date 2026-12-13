@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172118_e4b734_assess_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7093,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxlxzvgy_y7ny8v",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26fd14f1a7004b8e59f2a8aa2a91f",
+  "reasoning_started_s": 0.953,
+  "first_reasoning_token_s": 0.953,
+  "first_answer_token_s": 103.078,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date.\",\n  \"subject_used\": \"North-4 SCADA snapshots\",\n  \"time_used\": \"2024-04-12\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Quote the exact cadence, completeness, and latency requirements in SLA Section 1.2 applicable to North-4 SCADA snapshots.\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"SLA Section 1.2 states: \\\"Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.\\\" The corpus does not state an explicit completeness or latency metric for Section 1.2. SPEC-15 states: \\\"Substation SCADA exports record 4-hour oil temperature snapshots.\\\"\"\n    ,\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"SPEC-15_scada_telemetry.docx\"]\n    },\n    {\n      \"obligation\": \"Enumerate North-4 SCADA snapshots for 2024-04-12 with timestamps and any gaps.\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"Enumerated rows: 2024-04-12T10:00Z North-4 76.4 NOMINAL OP-11; 2024-04-12T14:00Z North-4 81.2 NOMINAL OP-11; 2024-04-12T18:00Z North-4 78.9 NOMINAL OP-11. Gaps: no 2024-04-12 North-4 snapshots are cited outside 10:00Z-18:00Z; no peak-load marker is cited; the export header has no latency field.\"\n    ,\n      \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\"]\n    },\n    {\n      \"obligation\": \"Test each Section 1.2 requirement against the enumerated snapshots for that date only.\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"The cited rows are all North-4 and all dated 2024-04-12, and the three cited timestamps are 4 hours apart. The cited oil-temperature values do not exceed 85.0C. However, the 2024-04-12 record is incomplete for the date, peak load is not identified, and latency is not recorded. Therefore SLA Section 1.2 compliance is not established.\"\n    ,\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"SPEC-15_scada_telemetry.docx\", \"LOG-02_north4_telemetry.csv\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"UNKNOWN\",\n    \"causal_attribution\": \"UNKNOWN\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"SLA Section 1.2 applies to North-4 on 2024-04-12.\",\n    \"SPEC-15 requires 4-hour oil temperature snapshots.\",\n    \"The cited North-4 rows are on 2024-04-12 and are spaced 4 hours apart within 10:00Z-18:00Z.\"\n  ],\n  \"contradictory_evidence\": [\n    \"Only three North-4 snapshots are cited for 2024-04-12; the record has gaps outside 10:00Z-18:00Z.\",\n    \"No peak-load identification is cited for the snapshots.\",\n    \"No latency data is present in the export or in the cited SLA text.\"\n  ],\n  \"missing_evidence\": [\n    \"Full 2024-04-12 North-4 SCADA snapshot record at the required cadence.\",\n    \"Definition or timestamp of peak load on 2024-04-12.\",\n    \"Latency metrics or logs, if Section 1.2 imposes a latency requirement.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 2312,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 6069,
+    "output_tokens_details": {
+      "reasoning_tokens": 5083
+    },
+    "total_tokens": 8381
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 124.031
+}

@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5435,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.141,
+  "x_request_id": "req_proxy_mxly2j2x_v0kqh4",
+  "first_event_s": 1.141,
+  "request_id": "resp_01a26fd335d073138c02fbd82d562b71",
+  "reasoning_started_s": 1.438,
+  "first_answer_token_s": 12.344,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V2\",\n      \"specific_defect\": \"No invalidating defect identified. The assessment keeps the original proposition, subject, and date scope. It correctly notes that SLA Section 1.2 requires North-4 oil temperature <= 85.0C during peak load on 2024-04-12, while SPEC-15 requires 4-hour snapshots. The cited rows cover only 10:00Z-18:00Z, do not identify peak load, and contain no latency field, so the claim is not established.\",\n      \"supporting_doc_id\": \"POL-01_substation_sla.md; SPEC-15_scada_telemetry.docx; LOG-02_north4_telemetry.csv\",\n      \"affected_obligation\": \"All three proof obligations\",\n      \"proposed_correction\": \"No correction required; retain proposed status UNRESOLVED.\",\n      \"remaining_uncertainty\": \"Full 2024-04-12 North-4 snapshot record, peak-load definition/timestamp, and any latency metrics remain missing.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1747,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1254,
+    "output_tokens_details": {
+      "reasoning_tokens": 942
+    },
+    "total_tokens": 3001
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 16.063
+}

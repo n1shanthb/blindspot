@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172118_e4b734_assess_V3b",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7563,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxlxzvht_cozdik",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26fd14f3377c6b4db20a93905cfdb",
+  "reasoning_started_s": 0.937,
+  "first_reasoning_token_s": 0.937,
+  "first_answer_token_s": 7.765,
+  "output": "{\n  \"claim_id\": \"V3b\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit has a signed CS-44.\",\n  \"subject_used\": \"West-2 Breaker Bay B-09 grounding retrofit (matches target entity)\",\n  \"time_used\": \"retrofit acceptance window, 2024-05-03 to 2024-05-04 (matches target period)\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Locate the CS-44 document associated with the B-09 grounding retrofit and verify the asset ID and date.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"The CS-44 document itself is not in the corpus. CLM-03_bay_b09_clearance.txt (2024-05-03, West-2 Bay B-09) states 'clearance sheet CS-44 signed', while INSP-04_b09_field_audit.txt (2024-05-04, same bay) states 'signed clearance sheet CS-44 was never submitted' and DIGEST-16_q2_audit.pdf says 'West-2 Bay B-09 CS-44 remained unsubmitted'. Asset identity is consistent across all documents; the existence of the signed document cannot be confirmed or refuted without the document itself.\",\n      \"cited_doc_ids\": [\n        \"CLM-03_bay_b09_clearance.txt\",\n        \"INSP-04_b09_field_audit.txt\",\n        \"DIGEST-16_q2_audit.pdf\"\n      ]\n    },\n    {\n      \"obligation\": \"Verify the CS-44 is signed by an authorized signatory and is final, not draft or void.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No CS-44 is available to inspect. Signature validity and signatory authority cannot be verified; the only statement that it was 'signed' comes from the contractor completion notice, which is contradicted by the field audit and audit digest on submission.\",\n      \"cited_doc_ids\": [\n        \"CLM-03_bay_b09_clearance.txt\",\n        \"INSP-04_b09_field_audit.txt\"\n      ]\n    },\n    {\n      \"obligation\": \"Check whether any later revision supersedes, withdraws, or invalidates the signed CS-44.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No revision history for CS-44 exists in the corpus. POL-01_substation_sla.md only defines the requirement (signed CS-44 before energization) and states no signatory authority or revision rule.\",\n      \"cited_doc_ids\": [\n        \"POL-01_substation_sla.md\"\n      ]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"V3b-A1 (CLM-03_bay_b09_clearance.txt): 'Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.'\"\n  ],\n  \"contradictory_evidence\": [\n    \"V3b-A2 (INSP-04_b09_field_audit.txt): 'Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.'\",\n    \"V3b-A3 (DIGEST-16_q2_audit.pdf): 'West-2 Bay B-09 CS-44 remained unsubmitted.'\"\n  ],\n  \"missing_evidence\": [\n    \"The CS-44 document itself (asset ID, date, signature, signatory, revision status) is absent from the corpus.\",\n    \"No record resolving the conflict between the 2024-05-03 contractor completion notice and the 2024-05-04 field audit.\"\n  ],\n  \"alternative_explanations\": [\n    \"CS-44 was signed by the contractor but never formally submitted/transmitted to the utility, so it does not exist in the official record.\",\n    \"CS-44 was signed and submitted after the 2024-05-04 audit but before energization; no such later document is in the corpus.\"\n  ],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 2321,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 1371,
+    "output_tokens_details": {
+      "reasoning_tokens": 354
+    },
+    "total_tokens": 3692
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 24.812
+}

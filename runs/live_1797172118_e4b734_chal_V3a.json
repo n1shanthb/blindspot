@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_chal_V3a",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5201,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.109,
+  "x_request_id": "req_proxy_mxly0jdv_s1uysk",
+  "first_event_s": 1.109,
+  "request_id": "resp_01a26fd1cb497654ac1202d6324f20b3",
+  "reasoning_started_s": 2.859,
+  "first_answer_token_s": 23.031,
+  "output": "{\n  \"claim_id\": \"V3a\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V3a:obligation_3\",\n      \"specific_defect\": \"The assessment labels obligation 3 as `contradicted_proposition`, but the cited field audit only shows expired torque-wrench calibration and a missing signed CS-44; it does not directly prove a torque-check failure. This label is overstated.\",\n      \"supporting_doc_id\": \"INSP-04_b09_field_audit.txt\",\n      \"affected_obligation\": \"Confirm the check was actually performed on B-09 and was not inferred from clearance, invoice, or another bay.\",\n      \"proposed_correction\": \"Treat obligation 3 as unresolved/undermining evidence rather than a direct contradiction of the torque result, while retaining the overall `INSUFFICIENT_CORPUS` status.\",\n      \"remaining_uncertainty\": \"The corpus still lacks measured torque values, a numeric torque specification, and instrument/calibration records.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1421,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1920,
+    "output_tokens_details": {
+      "reasoning_tokens": 1646
+    },
+    "total_tokens": 3341
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 25.828
+}

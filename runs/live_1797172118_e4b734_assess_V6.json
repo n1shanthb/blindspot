@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172118_e4b734_assess_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5950,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.484,
+  "x_request_id": "req_proxy_mxlxzvhw_2p2xeo",
+  "first_event_s": 0.484,
+  "request_id": "resp_01a26fd14f367901807c2fbf2d791418",
+  "reasoning_started_s": 0.859,
+  "first_reasoning_token_s": 0.859,
+  "first_answer_token_s": 5.843,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test applies to the North-4 2024 oil-temperature SLA.\",\n  \"subject_used\": \"North-40 2021 dielectric test\",\n  \"time_used\": \"2021 test to 2024 SLA\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Identify the exact asset, test type, and date of the North-40 2021 dielectric test.\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"DIST-10_north40_2021.txt (2021-03-19) records a dielectric test on the Substation North-40 oil sample.\",\n      \"cited_doc_ids\": [\"DIST-10_north40_2021.txt\"]\n    },\n    {\n      \"obligation\": \"Compare the test scope and acceptance criteria with the North-4 2024 oil-temperature SLA requirements.\",\n      \"finding_kind\": \"established_fact\",\n      \"answer\": \"The North-4 SLA (POL-01_substation_sla.md, Section 1.2) requires logging transformer oil temperature <= 85.0C during peak load on 2024-04-12; it does not accept dielectric-test evidence for oil-temperature compliance. The 2021 test is a dielectric test on a different asset (North-40), and the 2024 oil-temperature evidence comes from SCADA snapshots (SPEC-15_scada_telemetry.docx), not from any North-4 dielectric test.\",\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"DIST-10_north40_2021.txt\", \"SPEC-15_scada_telemetry.docx\"]\n    },\n    {\n      \"obligation\": \"Verify there is no asset renaming, retest, supersession, or scope limit that prevents cross-application.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No asset renaming, retest, supersession, or scope-bridging evidence appears in the corpus; DIST-10 concerns North-40 in 2021 and a dielectric test, not North-4 2024 oil temperature.\",\n      \"cited_doc_ids\": []\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"CONTRADICTED\",\n    \"temporal_applicable\": \"CONTRADICTED\",\n    \"event_or_condition_established\": \"CONTRADICTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n  \"supporting_evidence\": [\n    \"DIST-10_north40_2021.txt: \\\"Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.\\\"\"\n  ],\n  \"contradictory_evidence\": [\n    \"POL-01_substation_sla.md: \\\"Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.\\\"\",\n    \"SPEC-15_scada_telemetry.docx: \\\"GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.\\\"\"\n  ],\n  \"missing_evidence\": [\n    \"No asset renaming, retest, supersession, or scope-bridging document linking the North-40 2021 dielectric test to the North-4 2024 oil-temperature SLA.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 1740,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1106,
+    "output_tokens_details": {
+      "reasoning_tokens": 273
+    },
+    "total_tokens": 2846
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 21.265
+}

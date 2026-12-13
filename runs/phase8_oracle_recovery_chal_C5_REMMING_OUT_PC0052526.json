@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C5_REMMING_OUT_PC0052526",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 11788,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.516,
+  "x_request_id": "req_proxy_mxlxf674_i0nipt",
+  "first_event_s": 0.516,
+  "request_id": "resp_01a26fc292247405b0a826bff745b1fa",
+  "reasoning_started_s": 1.0,
+  "first_answer_token_s": 19.219,
+  "output": "{\n  \"claim_id\": \"C5_REMMING_OUT_PC0052526\",\n  \"evaluated_proposition\": \"The 'Closed -- No fault in product' resolution adequately supports the operational conclusion that the discrepancy was isolated user/branch error (or no-fault in product), with no documented software defect.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"C5_A4\",\n      \"specific_defect\": \"The proposed_status is CONTRADICTED, but every dimension finding and every obligation answer in the same assessment is SUPPORTED or inapplicable. The status therefore contradicts the assessment's own reasoning and the cited contemporaneous record.\",\n      \"supporting_doc_id\": \"FUJ00066821\",\n      \"affected_obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n      \"proposed_correction\": \"Recommend SUPPORTED: the PEAK log records 'Category 62 -No fault in product' and 'Defect cause updated to 39:General - User Knowledge', and the 04-Sep narrative explains the 155 difference as a rem-out/cheque-report mismatch (4768.22 vs 4923.22).\",\n      \"remaining_uncertainty\": \"The packet has no independent ARQ/ledger reconstruction or helpline recording, and the \u00a3159 cash-short element is not separately reconciled in the record; this limits individual financial causation but does not contradict the documented operational closure.\"\n    , \"invalidates_inference\": true\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 3315,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2474,
+    "output_tokens_details": {
+      "reasoning_tokens": 2124
+    },
+    "total_tokens": 5789
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 22.078
+}

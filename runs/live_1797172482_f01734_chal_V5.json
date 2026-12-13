@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4525,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.984,
+  "x_request_id": "req_proxy_mxly66g9_va5tei",
+  "first_event_s": 0.984,
+  "request_id": "resp_01a26fd5ceb57c258008fef71449a4ef",
+  "reasoning_started_s": 1.406,
+  "first_answer_token_s": 6.281,
+  "output": "{\n  \"claim_id\": \"V5\",\n  \"evaluated_proposition\": \"The South-1 standby generator weekly load-bank test actually operated during 2024.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"SOP-GP-14\",\n      \"specific_defect\": \"SOP-GP-14 establishes only that South-1 must undergo a weekly load-bank test and log voltage stability. It does not establish that the test actually operated during 2024, nor does it provide run status, load-bank kW, duration, or weekly records.\",\n      \"supporting_doc_id\": \"SOP-GP-14\",\n      \"affected_obligation\": \"Verify actual generator operation using load-bank kW readings, run status, and duration rather than sign-off alone.\",\n      \"proposed_correction\": \"Keep the obligation as missing evidence. The SOP requirement alone cannot support actual operation; 2024 South-1 test records are still required.\",\n      \"remaining_uncertainty\": \"Whether South-1 weekly load-bank tests occurred in 2024 remains unresolved without the actual test records.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1259,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 661,
+    "output_tokens_details": {
+      "reasoning_tokens": 397
+    },
+    "total_tokens": 1920
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 8.796
+}

@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 16978,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.343,
+  "x_request_id": "req_proxy_mxlxfnxd_f18qtu",
+  "first_event_s": 0.343,
+  "request_id": "resp_01a26fc2ebe47a88b8b2e9d45491ecf5",
+  "reasoning_started_s": 1.125,
+  "first_answer_token_s": 11.171,
+  "output": "{\n  \"claim_id\": \"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\n  \"evaluated_proposition\": \"Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"ATOM-MD-C8-01\",\n      \"specific_defect\": \"No reasoning defect, entity/temporal mismatch, or missing mandatory proof obligation is identified.\",\n      \"supporting_doc_id\": \"POL00071236\",\n      \"affected_obligation\": \"Are contemporaneous ARQ audit logs and Marine Drive PEAK records present in this corpus?\",\n      \"proposed_correction\": \"No correction needed. The corpus contains only POL00071236; the assertion that no contemporaneous ARQ audit logs or Marine Drive PEAK records are present is consistent with the cited material.\",\n      \"remaining_uncertainty\": \"The status remains UNRESOLVED because POL00071236 contains internal assertions that kit/remming problems were absent, while also recording a system crash, AP card reader problems, and a pending problem-management reply. These are not independent audit or ledger data.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 4123,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 937,
+    "output_tokens_details": {
+      "reasoning_tokens": 621
+    },
+    "total_tokens": 5060
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 14.343
+}

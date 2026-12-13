@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_assess_C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 17656,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.375,
+  "x_request_id": "req_proxy_mxlxfgax_85pfqn",
+  "first_event_s": 0.375,
+  "request_id": "resp_01a26fc2c54e79c7b311f380d3e0a549",
+  "reasoning_started_s": 0.828,
+  "first_answer_token_s": 4.172,
+  "output": "{\n \"claim_id\": \"C8_INSUFFICIENT_CORPUS_MARINE_DRIVE\",\n \"evaluated_proposition\": \"Whether the termination and asserted absence of kit/remming problems at Marine Drive branch (Lee Castleton, May 2004, POL00071236) is independently supported or refuted by contemporaneous ARQ audit logs and PEAK records in this corpus.\",\n \"subject_used\": \"POL00071236 (Marine Drive interview notes, decision paper, termination letter, 10\u201314 May 2004)\",\n \"time_used\": \"May 2004\",\n \"obligation_answers\": [\n  {\n   \"obligation\": \"Are contemporaneous ARQ audit logs and Marine Drive PEAK records present in this corpus?\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"NO. The corpus contains only POL00071236. No ARQ audit log and no Marine Drive PEAK record is present.\"\n  ,\n   \"cited_doc_ids\": [\"POL00071236\"]\n  },\n  {\n   \"obligation\": \"Do the available records resolve whether kit/remming problems were absent?\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"NO. The only statements on the point are assertions inside the Post Office termination record itself ('No problems occurred while remming in or with Lottery'; 'Horizon have checked the software and cannot find any problems'; 'There is no evidence to support his theory of software problems'; 'The balances have continued to be fine to this day'). They are the decision-maker's and interviewer's assertions, not independent audit or ledger data, and the underlying check logs are not included.\"\n  ,\n   \"cited_doc_ids\": [\"POL00071236\"]\n  }\n ],\n \"dimensions\": {\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"SUPPORTED\",\n  \"event_or_condition_established\": \"NOT_APPLICABLE\",\n  \"requirement_fulfilled\": \"NOT_APPLICABLE\",\n  \"observed_consequence\": \"NOT_APPLICABLE\",\n  \"causal_attribution\": \"NOT_APPLICABLE\",\n  \"evidence_sufficiency\": \"NOT_APPLICABLE\"\n },\n \"supporting_evidence\": [\n  \"POL00071236 (C8_A1): 'No problems occurred while remming in or with Lottery.'\",\n  \"POL00071236 (C8_A2): 'Horizon have checked the software and cannot find any problems.'\",\n  \"POL00071236 (C8_A3): 'There is no evidence to support his theory of software problems.'\",\n  \"POL00071236 (C8_A4): 'The balances have continued to be fine to this day.'\"\n ],\n \"contradictory_evidence\": [\n  \"POL00071236 records that the system crashed and was re-booted during the temp postmaster period and that she had AP card reader problems, tempering the 'no problems' assertion.\",\n  \"POL00071236 records the decision-maker still awaiting a reply from the problem management team regarding the suspense-account software.\"\n ],\n \"missing_evidence\": [\n  \"Contemporaneous ARQ audit logs for Marine Drive (March\u2013May 2004).\",\n  \"Marine Drive PEAK records.\",\n  \"The underlying Horizon system-check output reportedly obtained twice.\"\n ],\n \"alternative_explanations\": [\n  \"Staff dishonesty or operational error (the Post Office's hypothesis).\",\n  \"A Horizon software or remming defect (Castleton's hypothesis).\"\n ],\n \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 4421,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1128,
+    "output_tokens_details": {
+      "reasoning_tokens": 350
+    },
+    "total_tokens": 5549
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 9.86
+}

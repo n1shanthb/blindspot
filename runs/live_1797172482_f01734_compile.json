@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_compile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 15799,
+  "max_output_tokens": 40000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.625,
+  "x_request_id": "req_proxy_mxly4h6t_zidqnx",
+  "first_event_s": 0.625,
+  "request_id": "resp_01a26fd496527e4aab22392b1d91a9bf",
+  "reasoning_started_s": 1.172,
+  "first_answer_token_s": 52.625,
+  "output": "{  \n  \"evidence_atoms\": [  \n    {  \n      \"atom_id\": \"V1-A1\",  \n      \"claim_id\": \"V1\",  \n      \"doc_id\": \"LOG-02_north4_telemetry.csv\",  \n      \"quote_span\": \"2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\",  \n      \"subject\": \"North-4 transformer oil temperature\",  \n      \"predicate\": \"logged value 76.4 C\",  \n      \"object\": \"76.4 C\",  \n      \"time_applicability\": \"2024-04-12T10:00Z\",  \n      \"entity_applicability\": \"North-4\",  \n      \"role\": \"supporting\",  \n      \"explicit_uncertainty\": \"status NOMINAL; no calibration metadata in row\"  \n    },  \n    {  \n      \"atom_id\": \"V1-A2\",  \n      \"claim_id\": \"V1\",  \n      \"doc_id\": \"LOG-02_north4_telemetry.csv\",  \n      \"quote_span\": \"2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\",  \n      \"subject\": \"North-4 transformer oil temperature\",  \n      \"predicate\": \"logged value 81.2 C\",  \n      \"object\": \"81.2 C\",  \n      \"time_applicability\": \"2024-04-12T14:00Z\",  \n      \"entity_applicability\": \"North-4\",  \n      \"role\": \"supporting\",  \n      \"explicit_uncertainty\": \"status NOMINAL; no calibration metadata in row\"  \n    },  \n    {  \n      \"atom_id\": \"V1-A3\",  \n      \"claim_id\": \"V1\",  \n      \"doc_id\": \"LOG-02_north4_telemetry.csv\",  \n      \"quote_span\": \"2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11\",  \n      \"subject\": \"North-4 transformer oil temperature\",  \n      \"predicate\": \"logged value 78.9 C\",  \n      \"object\": \"78.9 C\",  \n      \"time_applicability\": \"2024-04-12T18:00Z\",  \n      \"entity_applicability\": \"North-4\",  \n      \"role\": \"supporting\",  \n      \"explicit_uncertainty\": \"status NOMINAL; no calibration metadata in row\"  \n    },  \n    {  \n      \"atom_id\": \"V1-A4\",  \n      \"claim_id\": \"V1\",  \n      \"doc_id\": \"POL-01_substation_sla.md\",  \n      \"quote_span\": \"Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.\",  \n      \"subject\": \"North-4 transformer oil temperature SLA\",  \n      \"predicate\": \"threshold requirement <= 85.0 C during peak load\",  \n      \"object\": \"<= 85.0 C\",  \n      \"time_applicability\": \"2024-04-12\",  \n      \"entity_applicability\": \"North-4\",  \n      \"role\": \"requirement_definition\",  \n      \"explicit_uncertainty\": \"defines threshold but not snapshot cadence\"  \n    },  \n    {  \n      \"atom_id\": \"V1-A5\",  \n      \"claim_id\": \"V1\",  \n      \"doc_id\": \"DIGEST-16_q2_audit.pdf\",  \n      \"quote_span\": \"North-4 stayed below 85C on 2024-04-12; West-2 Bay B-09 CS-44 remained unsubmitted.\",  \n      \"subject\": \"North-4 oil temperature audit summary\",  \n      \"predicate\": \"summary states stayed below 85 C\",  \n      \"object\": \"below 85 C\",  \n      \"time_applicability\": \"2024-04-12\",  \n      \"entity_applicability\": \"North-4\",  \n      \"role\": \"supporting\",  \n      \"explicit_uncertainty\": \"summary statement; no raw readings included\"  \n    }  \n  ],  \n  \"relationships\": [  \n    {  \n      \"from_id\": \"V1-A1\",  \n      \"to_id\": \"V1-A2\",  \n      \"relation_type\": \"same_entity_same_date_sequential_timestamp\",  \n      \"provenance_doc_id\": \"LOG-02_north4_telemetry.csv\"  \n    },  \n    {  \n      \"from_id\": \"V1-A2\",  \n      \"to_id\": \"V1-A3\",  \n      \"relation_type\": \"same_entity_same_date_sequential_timestamp\",  \n      \"provenance_doc_id\": \"LOG-02_north4_telemetry.csv\"  \n    },  \n    {  \n      \"from_id\": \"V1-A4\",  \n      \"to_id\": \"V1-A5\",  \n      \"relation_type\": \"requirement_vs_summary_evidence\",  \n      \"provenance_doc_id\": \"POL-01_substation_sla.md\"  \n    }  \n  ],  \n  \"coverage_limitations\": [  \n    {  \n      \"claim_id\": \"V1\",  \n      \"limitation\": \"Only three North-4 readings are present for 2024-04-12 (10:00Z, 14:00Z, 18:00Z); no full-day telemetry is included in the corpus.\"  \n    },  \n    {  \n      \"claim_id\": \"V1\",  \n      \"limitation\": \"The corpus does not include sensor calibration records, excluded-reading metadata, or a peak-load marker for 2024-04-12.\"  \n    },  \n    {  \n      \"claim_id\": \"V1\",  \n      \"limitation\": \"SPEC-15 states SCADA exports record 4-hour oil-temperature snapshots, but LOG-02 contains only three rows for the date.\"  \n    }  \n  ]  \n}",
+  "usage": {
+    "input_tokens": 4410,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7432,
+    "output_tokens_details": {
+      "reasoning_tokens": 6066
+    },
+    "total_tokens": 11842
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 62.594
+}

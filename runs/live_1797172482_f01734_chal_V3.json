@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4899,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.422,
+  "x_request_id": "req_proxy_mxly676z_2b1x93",
+  "first_event_s": 0.422,
+  "request_id": "resp_01a26fd5cff071c2b7b932fbf3048080",
+  "reasoning_started_s": 0.75,
+  "first_answer_token_s": 28.36,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"E1\",\n      \"specific_defect\": \"The CS-44 element of the assessment treats 'not submitted' (Field Inspector Report; Q2 Audit Summary) as contradicting 'has a signed CS-44'. Signature and submission are distinct predicates, and the Field Inspector Report's wording ('signed clearance sheet CS-44 was never submitted') actually presupposes the sheet was signed. Strictly, the 'signed' element is not directly refuted.\",\n      \"supporting_doc_id\": \"Field Inspector Report (2024-05-04) \u2014 Substation West-2 Bay B-09\",\n      \"affected_obligation\": \"Confirm CS-44 exists, is signed by the required roles, is dated, and identifies Bay B-09 and the grounding retrofit scope.\",\n      \"proposed_correction\": \"Reframe the CS-44 finding as UNKNOWN/insufficient for signature, date, scope and role verification (no submitted CS-44 to inspect), rather than a direct contradiction of 'signed'.\",\n      \"remaining_uncertainty\": \"Whether 'has a signed CS-44' in a compliance context implies an available/executed sheet versus mere signature.\",\n      \"invalidates_inference\": false\n    }\n  ] \n}",
+  "usage": {
+    "input_tokens": 1381,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3060,
+    "output_tokens_details": {
+      "reasoning_tokens": 2724
+    },
+    "total_tokens": 4441
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 32.188
+}

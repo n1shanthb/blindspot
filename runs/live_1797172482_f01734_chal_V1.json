@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172482_f01734_chal_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4834,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.468,
+  "x_request_id": "req_proxy_mxly7c0a_gr5lh3",
+  "first_event_s": 0.468,
+  "request_id": "resp_01a26fd69ee07627b5bc1ea73309afdf",
+  "reasoning_started_s": 0.562,
+  "first_reasoning_token_s": 0.562,
+  "first_answer_token_s": 41.578,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"Substation North-4 logged transformer oil temperature at or below 85.0 C on 2024-04-12.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"A1\",\n      \"specific_defect\": \"minor labeling imprecision: the obligation answers use finding_kind 'inapplicable_evidence' for LOG-02/POL-01, although that evidence is directly applicable to the North-4 oil-temperature question.\",\n      \"supporting_doc_id\": \"LOG-02_north4_telemetry.csv\",\n      \"affected_obligation\": \"Identify every North-4 transformer oil-temperature reading with timestamp on 2024-04-12 and determine the maximum valid value.\",\n      \"proposed_correction\": \"Describe the evidence as applicable but incomplete (three readings only, no calibration/exclusion metadata), rather than inapplicable.\",\n      \"remaining_uncertainty\": \"The claim cannot be confirmed without complete 2024-04-12 North-4 readings and telemetry-quality/calibration metadata.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1429,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2721,
+    "output_tokens_details": {
+      "reasoning_tokens": 2450
+    },
+    "total_tokens": 4150
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 45.578
+}

@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172118_e4b734_chal_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4137,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.828,
+  "x_request_id": "req_proxy_mxly03kw_q4lptd",
+  "first_event_s": 0.828,
+  "request_id": "resp_01a26fd17a1176d4805b837f483671e4",
+  "reasoning_started_s": 0.985,
+  "first_reasoning_token_s": 0.985,
+  "first_answer_token_s": 50.844,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 definitively caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"EV-V7-001\",\n      \"specific_defect\": \"No concrete reasoning defect, entity/temporal mismatch, or mandatory proof obligation is improperly handled. CONF-08 is only an attribution to tree contact, while CONF-09 directly gives a competing insulator-flashover attribution and states that a span 14 line patrol found no tree debris. That supports the proposed CONTRADICTED status. Missing outage start/end times and protection targets are correctly recorded as missing evidence and do not invalidate the contradiction finding.\",\n      \"supporting_doc_id\": \"CONF-09_feeder_f03_b.txt\",\n      \"affected_obligation\": \"Tree contact on span 14 at or before the outage; rule out alternative causes.\",\n      \"proposed_correction\": \"No correction required.\",\n      \"remaining_uncertainty\": \"Outage start/end times, protection targets, and physical field evidence for span 14 tree contact remain unestablished.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1176,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2091,
+    "output_tokens_details": {
+      "reasoning_tokens": 1805
+    },
+    "total_tokens": 3267
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 57.547
+}

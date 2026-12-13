@@ -1,0 +1,5 @@
+{
+  "firmware": "RelayFW v4.1.2",
+  "date": "2024-06-20",
+  "fix": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag."
+}

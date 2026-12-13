@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 28847,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxlxfam8_sr4o5y",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26fc2a8c87688bb61ba2920822c0e",
+  "reasoning_started_s": 0.859,
+  "first_answer_token_s": 5.39,
+  "output": "{\n  \"claim_id\": \"C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION\",\n  \"evaluated_proposition\": \"Whether the EPOSS/TIP and APS reconciliation control specifications (PI/DES/002, AP/IFS/048) establish a software defect that corrupts individual branch accounts.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"FUJ00001367\",\n      \"specific_defect\": \"PI/DES/002 is a draft logical design describing intended reconciliation controls and error reporting; it does not establish an actual software defect corrupting individual branch accounts. The assessment correctly notes this, so no challenge is raised to its conclusion.\",\n      \"supporting_doc_id\": \"FUJ00001367\",\n      \"affected_obligation\": \"Does the control/procedure document itself establish a software defect corrupting individual branch accounts?\",\n      \"proposed_correction\": \"Maintain the finding that the document describes intended controls only.\",\n      \"remaining_uncertainty\": \"AP/IFS/048 is referenced but not supplied, so it cannot be examined.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 7389,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 733,
+    "output_tokens_details": {
+      "reasoning_tokens": 472
+    },
+    "total_tokens": 8122
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 7.39
+}

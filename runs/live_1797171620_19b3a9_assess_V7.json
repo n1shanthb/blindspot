@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_assess_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4970,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.594,
+  "x_request_id": "req_proxy_mxlxu84z_eo3qwa",
+  "first_event_s": 0.594,
+  "request_id": "resp_01a26fcd4a957260a9f6795eb0b9bf30",
+  "reasoning_started_s": 2.672,
+  "first_answer_token_s": 19.188,
+  "output": "{\n  \"claim_id\": \"V7\",\n  \"evaluated_proposition\": \"Tree contact on span 14 definitively caused the Central-3 Feeder F-03 outage on 2024-07-08.\",\n  \"subject_used\": \"Central-3 Feeder F-03 outage\",\n  \"time_used\": \"2024-07-08\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"The F-03 outage on 2024-07-08 is identified with timestamp and feeder/span location.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"The feeder F-03 and span 14 are identified, and the outage date 2024-07-08 is identified. The record is date-level only; no time of day is given, but the proposition only asserts the date.\"\n    ,\n      \"cited_doc_ids\": [\"CONF-08_feeder_f03_a.txt\", \"CONF-09_feeder_f03_b.txt\"]\n    },\n    {\n      \"obligation\": \"Physical or record evidence shows tree contact at span 14 coincident with the outage.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"One record attributes the outage to tree contact on span 14, but another contemporaneous protection record attributes it to insulator flashover and states the span 14 line patrol found no tree debris. There is no physical evidence establishing tree contact.\",\n      \"cited_doc_ids\": [\"CONF-08_feeder_f03_a.txt\", \"CONF-09_feeder_f03_b.txt\"]\n    },\n    {\n      \"obligation\": \"Alternative causes such as equipment failure, animal contact, switching, or tree contact on another span are excluded strongly enough to support 'definitively caused'.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"Alternative causation is not excluded. The protection memo identifies insulator flashover as the attributed cause, and the corpus lacks fault records or patrol imagery sufficient to resolve the conflict. This defeats the 'definitively caused' assertion.\",\n      \"cited_doc_ids\": [\"CONF-09_feeder_f03_b.txt\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"SUPPORTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"CONTRADICTED\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"CONF-08_feeder_f03_a.txt: Shift Log A attributes the 2024-07-08 Central-3 Feeder F-03 outage to tree contact on span 14.\"\n  ],\n  \"contradictory_evidence\": [\n    \"CONF-09_feeder_f03_b.txt: Protection Memo B attributes the same outage to insulator flashover and reports no tree debris on span 14.\"\n  ],\n  \"missing_evidence\": [\n    \"Time-of-day outage records\",\n    \"Fault records\",\n    \"Span-14 patrol imagery or physical tree-contact evidence\"\n  ],\n  \"alternative_explanations\": [\n    \"Insulator flashover, as attributed in CONF-09_feeder_f03_b.txt\"\n  ],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 1457,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3062,
+    "output_tokens_details": {
+      "reasoning_tokens": 2280
+    },
+    "total_tokens": 4519
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 27.141
+}

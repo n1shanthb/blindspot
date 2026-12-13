@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_assess_V5",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4989,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.578,
+  "x_request_id": "req_proxy_mxlxzvhx_n4kaur",
+  "first_event_s": 0.578,
+  "request_id": "resp_01a26fd14f3c7906bdc2214a4360e440",
+  "reasoning_started_s": 1.218,
+  "first_answer_token_s": 6.171,
+  "output": "{\n \"claim_id\": \"V5\",\n \"evaluated_proposition\": \"The South-1 standby generator weekly load-bank test actually operated in 2024.\",\n \"subject_used\": \"South-1 standby generator\",\n \"time_used\": \"2024 full year\",\n \"obligation_answers\": [\n  {\n   \"obligation\": \"Enumerate all scheduled weekly load-bank tests for South-1 in 2024.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"No 2024 load-bank schedule or test log for South-1 is present. The only South-1 document is the 2023 standing SOP requirement (SOP-GP-14), which mandates the weekly test but enumerates none.\",\n   \"cited_doc_ids\": [\n    \"CTRL-07_backup_gen_sop.txt\"\n   ]\n  },\n  {\n   \"obligation\": \"For each test, show actual operation with load applied, duration, and result rather than schedule, invoice, or log entry alone.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"No record of actual operation, applied load, duration, or result exists for any week. The training roster (2024-01-20) shows 8 engineers certified on SOP-GP-14, which demonstrates qualification only, not that any test was performed.\",\n   \"cited_doc_ids\": [\n    \"OPS-14_training.txt\",\n    \"CTRL-07_backup_gen_sop.txt\"\n   ]\n  },\n  {\n   \"obligation\": \"Identify missed, aborted, or bypassed weeks and determine whether the weekly test actually operated across the period.\",\n   \"finding_kind\": \"missing_evidence\",\n   \"answer\": \"Weekly coverage cannot be assessed: there are no week-level records to confirm or refute operation, and no evidence of a bypass or abort. Absence of records is not proof of non-operation, so the proposition can be neither supported nor contradicted.\",\n   \"cited_doc_ids\": [\n    \"CTRL-07_backup_gen_sop.txt\",\n    \"OPS-14_training.txt\"\n   ]\n  }\n ],\n \"dimensions\": {\n  \"entity_scope_applicable\": \"SUPPORTED\",\n  \"temporal_applicable\": \"UNKNOWN\",\n  \"event_or_condition_established\": \"UNKNOWN\",\n  \"requirement_fulfilled\": \"UNKNOWN\",\n  \"observed_consequence\": \"UNKNOWN\",\n  \"causal_attribution\": \"UNKNOWN\",\n  \"evidence_sufficiency\": \"UNKNOWN\"\n },\n \"supporting_evidence\": [\n  \"CTRL-07_backup_gen_sop.txt: SOP-GP-14 (2023) requires the South-1 standby generator to undergo a weekly load-bank test and log voltage stability \\u2014 establishes the requirement for South-1, not performance.\",\n  \"OPS-14_training.txt: 8 engineers certified on SOP-GP-14 as of 2024-01-20 \\u2014 establishes capability, not operation.\"\n ],\n \"contradictory_evidence\": [],\n \"missing_evidence\": [\n  \"South-1 weekly load-bank test logs or event records for 2024 (load applied, duration, result)\",\n  \"Weekly coverage record showing tests performed, missed, aborted, or bypassed\",\n  \"Any 2024 revision or re-issuance of SOP-GP-14 (only the 2023 version is cited)\"\n ],\n \"alternative_explanations\": [],\n \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 1509,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 1403,
+    "output_tokens_details": {
+      "reasoning_tokens": 628
+    },
+    "total_tokens": 2912
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 12.515
+}

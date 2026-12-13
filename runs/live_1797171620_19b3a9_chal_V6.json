@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_chal_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4642,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.25,
+  "x_request_id": "req_proxy_mxlxus9q_qez666",
+  "first_event_s": 1.25,
+  "request_id": "resp_01a26fcdb29379b7a47e0dd83f95d639",
+  "reasoning_started_s": 1.563,
+  "first_answer_token_s": 5.141,
+  "output": "{\n \"claim_id\": \"V6\",\n \"evaluated_proposition\": \"The North-40 2021 dielectric test applies to the North-4 2024 oil-temperature SLA.\",\n \"challenges\": [\n  {\n   \"evidence_atom_id\": \"V6-A1\",\n   \"specific_defect\": \"No defect. The assessment correctly treats the North-40 2021 dielectric test as only partially identified because the cited passage gives an asset, date, and result but omits test method, insulation class, and voltage class.\",\n   \"supporting_doc_id\": \"DIST-10_north40_2021.txt\",\n   \"affected_obligation\": \"North-40 2021 dielectric test record identified, including asset, date, and test scope.\",\n   \"proposed_correction\": \"None. The existing finding_kind 'supported_inference' with a partial-identification answer is consistent with the original text.\",\n   \"remaining_uncertainty\": \"Test method, insulation class, and voltage class are absent.\",\n   \"invalidates_inference\": false\n  },\n  {\n   \"evidence_atom_id\": \"V6-A2\",\n   \"specific_defect\": \"No defect. The assessment correctly notes that the North-4 2024 SLA passage states an oil-temperature limit but no asset-type, insulation-class, or test-method dependency.\",\n   \"supporting_doc_id\": \"POL-01_substation_sla.md\",\n   \"affected_obligation\": \"North-4 2024 oil-temperature SLA requirements identified, including dependencies.\",\n   \"proposed_correction\": \"None.\",\n   \"remaining_uncertainty\": \"Whether the SLA has any cross-asset or cross-year dielectric-test applicability rule is not stated.\",\n   \"invalidates_inference\": false\n  },\n  {\n   \"evidence_atom_id\": \"V6-A3\",\n   \"specific_defect\": \"No defect. The mandatory proof obligation linking the North-40 2021 test to the North-4 2024 SLA determination is genuinely missing from the cited original passages.\",\n   \"supporting_doc_id\": \"DIST-10_north40_2021.txt; POL-01_substation_sla.md\",\n   \"affected_obligation\": \"Documented technical or policy basis links the North-40 2021 test to North-4's 2024 SLA determination.\",\n   \"proposed_correction\": \"None. UNRESOLVED is the correct status.\",\n   \"remaining_uncertainty\": \"No applicability rule, technical basis, or SLA dependency is documented.\",\n   \"invalidates_inference\": false\n  }\n ]\n}",
+  "usage": {
+    "input_tokens": 1329,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 871,
+    "output_tokens_details": {
+      "reasoning_tokens": 300
+    },
+    "total_tokens": 2200
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 10.204
+}

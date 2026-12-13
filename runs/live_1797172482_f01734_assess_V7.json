@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_assess_V7",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3031,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.656,
+  "x_request_id": "req_proxy_mxly5trc_mlk09b",
+  "first_event_s": 0.656,
+  "request_id": "resp_01a26fd58beb76ae96e71ed1acd94088",
+  "reasoning_started_s": 0.875,
+  "first_answer_token_s": 37.453,
+  "output": "{ \"claim_id\": \"V7\", \"evaluated_proposition\": \"Tree contact on span 14 definitively caused the Central-3 Feeder F-03 outage on 2024-07-08.\", \"subject_used\": \"Central-3 Feeder F-03 outage\", \"time_used\": \"2024-07-08\", \"obligation_answers\": [ { \"obligation\": \"Confirm the F-03 outage event, timestamp, and feeder identity on 2024-07-08.\", \"finding_kind\": \"supported_inference\", \"answer\": \"Shift Log A and Protection Memo B both concern Central-3 Feeder F-03, and Shift Log A is dated 2024-07-08; Protection Memo B is dated 2024-07-09 for the same event. Feeder identity and event timestamp are therefore supported.\" , \"cited_doc_ids\": [\"Shift Log A\", \"Protection Memo B\"] }, { \"obligation\": \"Verify physical or photographic evidence of tree contact specifically on span 14.\", \"finding_kind\": \"contradicted_proposition\", \"answer\": \"The record does not provide physical or photographic evidence of tree contact. Protection Memo B states that the span 14 line patrol found no tree debris, which directly undercuts the asserted tree contact at span 14. Shift Log A contains an attribution, not physical verification.\", \"cited_doc_ids\": [\"Shift Log A\", \"Protection Memo B\"] }, { \"obligation\": \"Evaluate alternative causes using relay, SCADA, fault, and field records before calling tree contact definitive.\", \"finding_kind\": \"missing_evidence\", \"answer\": \"Protection Memo B attributes the outage to insulator flashover, but relay, SCADA, fault, and field records are not provided. The Engineering Note about firmware bug RLY-410 concerns Substation East-7 Feeder F-12, not Central-3 F-03, and therefore cannot be used to explain this outage. Definitive causal attribution is not established.\", \"cited_doc_ids\": [\"Protection Memo B\", \"Engineering Note\"] } ], \"dimensions\": { \"entity_scope_applicable\": \"SUPPORTED\", \"temporal_applicable\": \"SUPPORTED\", \"event_or_condition_established\": \"SUPPORTED\", \"requirement_fulfilled\": \"CONTRADICTED\", \"observed_consequence\": \"CONTRADICTED\", \"causal_attribution\": \"CONTRADICTED\", \"evidence_sufficiency\": \"UNKNOWN\" }, \"supporting_evidence\": [\"Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.\"], \"contradictory_evidence\": [\"Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.\"], \"missing_evidence\": [\"Relay records for Central-3 Feeder F-03\", \"SCADA records for Central-3 Feeder F-03\", \"Fault records for Central-3 Feeder F-03\", \"Field records or photographs verifying tree contact on span 14\"], \"alternative_explanations\": [\"Insulator flashover, as asserted in Protection Memo B; not independently resolved by the cited records.\"], \"proposed_status\": \"CONTRADICTED\" }",
+  "usage": {
+    "input_tokens": 863,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 4667,
+    "output_tokens_details": {
+      "reasoning_tokens": 3904
+    },
+    "total_tokens": 5530
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 43.5
+}

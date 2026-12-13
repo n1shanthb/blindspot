@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_assess_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7640,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.704,
+  "x_request_id": "req_proxy_mxlxslcv_tnxawj",
+  "first_event_s": 0.704,
+  "request_id": "resp_01a26fcc2097725f969a86ffcbb91681",
+  "reasoning_started_s": 1.532,
+  "first_answer_token_s": 26.86,
+  "output": "{\"claim_id\":\"V3\",\"evaluated_proposition\":\"West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\"subject_used\":\"West-2 Breaker Bay B-09 grounding retrofit\",\"time_used\":\"retrofit record period, 2024\",\"obligation_answers\":[{\"obligation\":\"Torque-check measurements for the B-09 grounding retrofit are documented and within the specified tolerance.\",\"finding_kind\":\"missing_evidence\",\"answer\":\"UNKNOWN\",\"cited_doc_ids\":[\"CLM-03_bay_b09_clearance.txt\",\"INSP-04_b09_field_audit.txt\"]},{\"obligation\":\"A CS-44 for B-09 is present, signed by the required authority, and references the same retrofit scope.\",\"finding_kind\":\"missing_evidence\",\"answer\":\"UNKNOWN\",\"cited_doc_ids\":[\"CLM-03_bay_b09_clearance.txt\",\"INSP-04_b09_field_audit.txt\",\"DIGEST-16_q2_audit.pdf\"]},{\"obligation\":\"The records identify West-2 Breaker Bay B-09, not another bay or asset.\",\"finding_kind\":\"supported_inference\",\"answer\":\"SUPPORTED\",\"cited_doc_ids\":[\"CLM-03_bay_b09_clearance.txt\",\"INSP-04_b09_field_audit.txt\",\"DIGEST-16_q2_audit.pdf\",\"POL-01_substation_sla.md\"]}],\"dimensions\":{\"entity_scope_applicable\":\"SUPPORTED\",\"temporal_applicable\":\"SUPPORTED\",\"event_or_condition_established\":\"UNKNOWN\",\"requirement_fulfilled\":\"UNKNOWN\",\"observed_consequence\":\"UNKNOWN\",\"causal_attribution\":\"UNKNOWN\",\"evidence_sufficiency\":\"UNKNOWN\"},\"supporting_evidence\":[\"CLM-03 states the B-09 grounding retrofit was completed, the physical torque check passed, and clearance sheet CS-44 was signed.\"],\"contradictory_evidence\":[\"INSP-04 states the torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.\",\"DIGEST-16 states West-2 Bay B-09 CS-44 remained unsubmitted.\"],\"missing_evidence\":[\"No torque measurement values or calibration certificate are present.\",\"The CS-44 document itself is absent, and signer authority is not shown.\"],\"alternative_explanations\":[],\"proposed_status\":\"UNRESOLVED\"}",
+  "usage": {
+    "input_tokens": 2279,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3017,
+    "output_tokens_details": {
+      "reasoning_tokens": 2436
+    },
+    "total_tokens": 5296
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 35.125
+}

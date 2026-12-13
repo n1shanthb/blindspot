@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C1_RPM_BRANCH_106129_HNGX",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 19322,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxlxeax3_95a07u",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26fc1f3dd74e5935931722358a607",
+  "reasoning_started_s": 1.656,
+  "first_answer_token_s": 10.937,
+  "output": "{\n  \"claim_id\": \"C1_RPM_BRANCH_106129_HNGX\",\n  \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect)\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"\",\n      \"specific_defect\": \"\",\n      \"supporting_doc_id\": \"\",\n      \"affected_obligation\": \"\",\n      \"proposed_correction\": \"\",\n      \"remaining_uncertainty\": \"\"\n    ,\n    \"invalidates_inference\": false\n  }]\n}",
+  "usage": {
+    "input_tokens": 5979,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1073,
+    "output_tokens_details": {
+      "reasoning_tokens": 925
+    },
+    "total_tokens": 7052
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 12.437
+}

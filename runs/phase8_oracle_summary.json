@@ -1,0 +1,91 @@
+{
+  "wall_s": 329.05,
+  "oracle_docs": 21,
+  "exact_status_match": "4/8",
+  "compile_usage": {
+    "input_tokens": 121588,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 19857,
+    "output_tokens_details": {
+      "reasoning_tokens": 12355
+    },
+    "total_tokens": 141445
+  },
+  "compile_elapsed_s": 139.078,
+  "per_case": [
+    {
+      "case_id": "C1_RPM_BRANCH_106129_HNGX",
+      "expected": "CONTRADICTED",
+      "stage_a_proposed": "CONTRADICTED",
+      "final": "CONTRADICTED",
+      "ok": true,
+      "verified_quotes": "5/5",
+      "reason": "Applicable evidence refutes the original proposition/requirement."
+    },
+    {
+      "case_id": "C2_CALLENDAR_SQUARE_160868",
+      "expected": "CONTRADICTED",
+      "stage_a_proposed": "CONTRADICTED",
+      "final": "UNRESOLVED",
+      "ok": false,
+      "verified_quotes": "5/5",
+      "reason": "Cited evidence conflicts on entity scope or temporal applicability."
+    },
+    {
+      "case_id": "C3_DALMELLINGTON_OUTREACH_2248433",
+      "expected": "CONTRADICTED",
+      "stage_a_proposed": "CONTRADICTED",
+      "final": "CONTRADICTED",
+      "ok": true,
+      "verified_quotes": "4/5",
+      "reason": "Applicable evidence refutes the original proposition/requirement."
+    },
+    {
+      "case_id": "C4_PHANTOM_TRANSACTIONS_111025",
+      "expected": "UNRESOLVED",
+      "stage_a_proposed": "UNRESOLVED",
+      "final": "INSUFFICIENT_CORPUS",
+      "ok": false,
+      "verified_quotes": "5/5",
+      "reason": "Required supporting or refuting records are absent from the closed corpus."
+    },
+    {
+      "case_id": "C5_REMMING_OUT_PC0052526",
+      "expected": "UNRESOLVED",
+      "stage_a_proposed": "CONTRADICTED",
+      "final": "UNRESOLVED",
+      "ok": true,
+      "verified_quotes": "5/5",
+      "reason": "Challenged: The proposed_status is CONTRADICTED, but every dimension finding and every obligation answer in the same assessment is SUPPORTED or inapplicable. The status therefore contradicts the assessment's own reasoning and the cited contemporaneous record."
+    },
+    {
+      "case_id": "C6_NEG_CTRL_EPOSS_TIP_RECONCILIATION",
+      "expected": "INSUFFICIENT_CORPUS",
+      "stage_a_proposed": "INSUFFICIENT_CORPUS",
+      "final": "INSUFFICIENT_CORPUS",
+      "ok": true,
+      "verified_quotes": "4/4",
+      "reason": "Required supporting or refuting records are absent from the closed corpus."
+    },
+    {
+      "case_id": "C7_NEG_CTRL_TPS_TC_PROCEDURE",
+      "expected": "INSUFFICIENT_CORPUS",
+      "stage_a_proposed": "UNRESOLVED",
+      "final": "CONTRADICTED",
+      "ok": false,
+      "verified_quotes": "4/4",
+      "reason": "Applicable evidence refutes the original proposition/requirement."
+    },
+    {
+      "case_id": "C8_INSUFFICIENT_CORPUS_MARINE_DRIVE",
+      "expected": "INSUFFICIENT_CORPUS",
+      "stage_a_proposed": "UNRESOLVED",
+      "final": "UNRESOLVED",
+      "ok": false,
+      "verified_quotes": "4/4",
+      "reason": "Evidence is conflicting or incomplete across proof obligations."
+    }
+  ]
+}

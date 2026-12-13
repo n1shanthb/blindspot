@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_assess_C5_REMMING_OUT_PC0052526",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 12421,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.313,
+  "x_request_id": "req_proxy_mxlxekhw_n0tqs8",
+  "first_event_s": 0.313,
+  "request_id": "resp_01a26fc22448700d814b2d0c1d0bc8fd",
+  "reasoning_started_s": 0.813,
+  "first_answer_token_s": 18.797,
+  "output": "{ \"claim_id\": \"C5_REMMING_OUT_PC0052526\", \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect), as supported by the 'Closed -- No fault in product' resolution.\", \"subject_used\": \"PC0052526 / CSR-CI3_2R\", \"time_used\": \"10-Aug-2000 to 04-Sep-2000\", \"obligation_answers\": [ { \"obligation\": \"Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?\", \"finding_kind\": \"supported_inference\", \"answer\": \"No refuting software defect is documented in the packet. The contemporaneous PEAK log explains the \u00a3155 cheque difference as a cheque-report versus rem-out mismatch (4768.22 vs 4923.22), and records the call as Category 62 - No fault in product with defect cause 39:General - User Knowledge. The earlier prescan also states this is not a software problem but a training issue.\", \"cited_doc_ids\": [\"FUJ00066821\"] }, { \"obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\", \"finding_kind\": \"inapplicable_evidence\", \"answer\": \"The records are incomplete for independent financial reconstruction, but they are not conflicting as to the operational closure. The packet contains one PEAK log and no independent ARQ/ledger reconstruction or helpline recording. Under the timestamp_event quantifier, the contemporaneous PEAK evidence for the closure timestamp is sufficient; the missing independent reconstruction limits proof of individual causation, not the documented operational conclusion.\", \"cited_doc_ids\": [\"FUJ00066821\"] }, { \"obligation\": \"Are independent ARQ/ledger reconstructions present for individual financial causation?\", \"finding_kind\": \"inapplicable_evidence\", \"answer\": \"No. The packet's coverage limitation states that only one PEAK log is present and no independent ARQ/ledger reconstruction is included. This does not contradict the proposition; it limits how far individual financial causation can be independently verified.\", \"cited_doc_ids\": [\"FUJ00066821\"] } ], \"dimensions\": { \"entity_scope_applicable\": \"SUPPORTED\", \"temporal_applicable\": \"SUPPORTED\", \"event_or_condition_established\": \"SUPPORTED\", \"requirement_fulfilled\": \"SUPPORTED\", \"observed_consequence\": \"SUPPORTED\", \"causal_attribution\": \"SUPPORTED\", \"evidence_sufficiency\": \"SUPPORTED\" }, \"supporting_evidence\": [ \"C5_A1: 'pm \u00a3159 short in cash & minus \u00a3155 in chqs on bala'\", \"C5_A2: 'after remming out \u00a3347 on tue night'\", \"C5_A3: 'they had 4768.22 on the cheque report on Ist Aug, but they remmed out 4923.22. This gives a difference of 155.'\", \"C5_A4: 'Category 62 -No fault in product'\", \"C5_A5: 'Defect cause updated to 39:General - User Knowledge'\" ], \"contradictory_evidence\": [], \"missing_evidence\": [ \"Independent ARQ/ledger reconstruction for individual financial causation.\", \"Helpline recording or contemporaneous advice record.\" ], \"alternative_explanations\": [ \"A software or rem-out processing defect could theoretically remain unproven or unexcluded, but the packet does not document one; the claim is assessed only on the recorded proposition and evidence.\" ], \"proposed_status\": \"CONTRADICTED\" }",
+  "usage": {
+    "input_tokens": 3775,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2266,
+    "output_tokens_details": {
+      "reasoning_tokens": 1434
+    },
+    "total_tokens": 6041
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 27.906
+}

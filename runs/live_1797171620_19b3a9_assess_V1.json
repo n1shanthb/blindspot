@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_assess_V1",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 7466,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.547,
+  "x_request_id": "req_proxy_mxlxslcw_qm37aa",
+  "first_event_s": 0.547,
+  "request_id": "resp_01a26fcc20277d209416e09c1f81e24d",
+  "reasoning_started_s": 1.11,
+  "first_answer_token_s": 23.235,
+  "output": "{\n  \"claim_id\": \"V1\",\n  \"evaluated_proposition\": \"Substation North-4 logged transformer oil temperature at or below 85.0 C on 2024-04-12.\",\n  \"subject_used\": \"Substation North-4 transformer oil temperature\",\n  \"time_used\": \"2024-04-12\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"A North-4 transformer oil-temperature record exists for 2024-04-12 with a value at or below 85.0 C.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Yes. LOG-02 shows North-4 oil temperatures of 76.4 C, 81.2 C, and 78.9 C on 2024-04-12, all at or below 85.0 C.\"\n    , \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\"]\n    },\n    {\n      \"obligation\": \"The record is attributable to North-4 transformer oil temperature, not another sensor or asset, and has a valid timestamp on that date.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Yes. The LOG-02 rows identify substation North-4, oil temperature, and timestamps of 2024-04-12T10:00Z, 14:00Z, and 18:00Z. DIGEST-16 also independently states North-4 stayed below 85C on 2024-04-12.\"\n    , \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\", \"DIGEST-16_q2_audit.pdf\"]\n    },\n    {\n      \"obligation\": \"No conflicting North-4 oil-temperature reading for that date exceeds 85.0 C or invalidates the logged value.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"No conflicting North-4 oil-temperature reading above 85.0 C for 2024-04-12 is present in the cited record. The partial snapshot set is a coverage limitation, not counterevidence, and the contract uses timestamp_event, so contemporaneous evidence for the timestamp is sufficient without full-month logs.\"\n    , \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\", \"DIGEST-16_q2_audit.pdf\", \"SPEC-15_scada_telemetry.docx\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"SUPPORTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n  \"supporting_evidence\": [\n    \"V1-A1: LOG-02 North-4 oil-temperature rows on 2024-04-12 are 76.4, 81.2, and 78.9 C, all <= 85.0 C.\",\n    \"V1-A2: DIGEST-16 states North-4 stayed below 85C on 2024-04-12.\",\n    \"V1-A3: POL-01 applies the <= 85.0C logging requirement to North-4 on 2024-04-12.\"\n  ],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"LOG-02 does not contain a full 4-hour snapshot set for 2024-04-12, and the peak-load interval is not identified. This is a coverage limitation, not a contradiction.\"\n  ],\n  \"alternative_explanations\": [\n    \"South-2 Bay B-09 CS-44 remained unsubmitted.\"\n  ],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2468,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2880,
+    "output_tokens_details": {
+      "reasoning_tokens": 2010
+    },
+    "total_tokens": 5348
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 31.235
+}

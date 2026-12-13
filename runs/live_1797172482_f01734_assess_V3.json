@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_assess_V3",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3554,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.735,
+  "x_request_id": "req_proxy_mxly5tqi_z3nl0x",
+  "first_event_s": 0.735,
+  "request_id": "resp_01a26fd58bda7e43aa91dc044fd3a7b3",
+  "reasoning_started_s": 1.156,
+  "first_answer_token_s": 12.656,
+  "output": "{\n  \"claim_id\": \"V3\",\n  \"evaluated_proposition\": \"West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check and has a signed CS-44.\",\n  \"subject_used\": \"West-2 Breaker Bay B-09 grounding retrofit\",\n  \"time_used\": \"retrofit inspection event\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Verify B-09 torque measurements against the required specification, including tool calibration and measurement units.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"CONTRADICTED\",\n      \"cited_doc_ids\": [\n        \"Field Inspector Report (2024-05-04) \u2014 Substation West-2 Bay B-09\"\n      ]\n    },\n    {\n      \"obligation\": \"Confirm CS-44 exists, is signed by the required roles, is dated, and identifies Bay B-09 and the grounding retrofit scope.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"CONTRADICTED\",\n      \"cited_doc_ids\": [\n        \"Field Inspector Report (2024-05-04) \u2014 Substation West-2 Bay B-09\",\n        \"GridPulse Q2 2024 Audit Summary\"\n      ]\n    },\n    {\n      \"obligation\": \"Cross-check the physical field audit record against the torque record and CS-44 for consistency.\",\n      \"finding_kind\": \"inapplicable_evidence\",\n      \"answer\": \"UNKNOWN\",\n      \"cited_doc_ids\": []\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"CONTRADICTED\",\n    \"requirement_fulfilled\": \"CONTRADICTED\",\n    \"observed_consequence\": \"CONTRADICTED\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"Contractor Completion Notice (2024-05-03) states the West-2 Breaker Bay B-09 grounding retrofit was completed, the physical torque check passed, and clearance sheet CS-44 was signed.\"\n  ],\n  \"contradictory_evidence\": [\n    \"Field Inspector Report (2024-05-04) for Substation West-2 Bay B-09 states the torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.\",\n    \"GridPulse Q2 2024 Audit Summary states West-2 Bay B-09 CS-44 remained unsubmitted.\"\n  ],\n  \"missing_evidence\": [\n    \"No valid torque measurement record with in-calibration tooling.\",\n    \"No submitted, dated, signed CS-44 identifying Bay B-09 and the grounding retrofit scope.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 1002,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2164,
+    "output_tokens_details": {
+      "reasoning_tokens": 1493
+    },
+    "total_tokens": 3166
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 17.75
+}

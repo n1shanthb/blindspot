@@ -1,0 +1,30 @@
+{
+  "label": "live_1797171620_19b3a9_chal_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4967,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.453,
+  "x_request_id": "req_proxy_mxlxt11m_vgnl5m",
+  "first_event_s": 0.453,
+  "request_id": "resp_01a26fcc6f8e7e1c8745d2dbdab170ec",
+  "reasoning_started_s": 0.578,
+  "first_reasoning_token_s": 0.578,
+  "first_answer_token_s": 47.672,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"POL-01_substation_sla.md\",\n      \"specific_defect\": \"The SLA Section 1.2 text supplied only requires transformer oil temperature <= 85.0C during peak load on 2024-04-12. The assessment does not identify snapshot cadence, completeness, latency, or gap thresholds as Section 1.2 requirements because the cited text does not state them.\",\n      \"supporting_doc_id\": \"POL-01_substation_sla.md\"\n    ,\n      \"affected_obligation\": \"SLA Section 1.2 requirements applicable to North-4 SCADA snapshots are identified.\",\n      \"proposed_correction\": \"Limit the Section 1.2 requirement finding to the oil-temperature-during-peak-load requirement, and treat cadence/completeness as telemetry-spec obligations only.\",\n      \"remaining_uncertainty\": \"Peak-load status and full-day timestamp coverage for 2024-04-12 are not established.\",\n      \"invalidates_inference\": false\n    },\n    {\n      \"evidence_atom_id\": \"LOG-02_north4_telemetry.csv\",\n      \"specific_defect\": \"The assessment correctly notes only 10:00Z, 14:00Z, and 18:00Z North-4 rows. With a 4-hour snapshot spec, full-day coverage would require additional same-day timestamps; the provided rows do not establish full-date cadence or completeness.\",\n      \"supporting_doc_id\": \"SPEC-15_scada_telemetry.docx\",\n      \"affected_obligation\": \"North-4 snapshot records for 2024-04-12 show the required cadence, completeness, and timestamp coverage for the full date.\",\n      \"proposed_correction\": \"Keep this obligation as UNKNOWN/insufficient evidence rather than treating the available rows as full-day proof.\",\n      \"remaining_uncertainty\": \"Missing same-day snapshot rows and any latency/stale/gap measurements.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1490,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2662,
+    "output_tokens_details": {
+      "reasoning_tokens": 2161
+    },
+    "total_tokens": 4152
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 55.859
+}

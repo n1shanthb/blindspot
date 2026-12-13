@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_assess_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6677,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.563,
+  "x_request_id": "req_proxy_mxly0a8v_5plcin",
+  "first_event_s": 0.563,
+  "request_id": "resp_01a26fd199e374f1aa75f50cfb3575b8",
+  "reasoning_started_s": 1.219,
+  "first_answer_token_s": 40.266,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU/breaker event-recorder logs prove RLY-410 caused the East-7 Feeder F-12 trip.\",\n  \"subject_used\": \"East-7 Feeder F-12 trip\",\n  \"time_used\": \"2024-06-11 trip event\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Establish the independence, time synchronization, and integrity of the PMU and breaker event-recorder logs.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No PMU or breaker event-recorder logs are present; MEMO-11 states none were retrieved for East-7 Feeder F-12, so independence, synchronization, and integrity cannot be established.\"\n    ,\n      \"cited_doc_ids\": [\"MEMO-11_south8_causation.txt\"]\n    },\n    {\n      \"obligation\": \"Correlate RLY-410 operation with the F-12 trip timestamp and breaker operation.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"The record supports a firmware defect mechanism and that F-12 tripped during a voltage sag, but there is no RLY-410 event timestamp or breaker event-recorder trace to correlate.\",\n      \"cited_doc_ids\": [\"INC-05_relay_trip_bug.txt\", \"MEMO-11_south8_causation.txt\"]\n    },\n    {\n      \"obligation\": \"Check for competing relay or breaker events, data gaps, or time skew that would break the causal proof.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"Cannot be checked because no PMU/breaker event-recorder data were retrieved; the record explicitly identifies this data gap.\",\n      \"cited_doc_ids\": [\"MEMO-11_south8_causation.txt\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"SUPPORTED\",\n    \"causal_attribution\": \"UNKNOWN\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"INC-05: RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.\",\n    \"INC-05: Feeder F-12 tripped during voltage sag.\",\n    \"REL-06: patch fixes RLY-410 false overcurrent trip in v4.1.2.\"\n  ],\n  \"contradictory_evidence\": [\n    \"MEMO-11: no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.\"\n  ],\n  \"missing_evidence\": [\n    \"Independent PMU logs\",\n    \"Breaker event-recorder logs\",\n    \"Time synchronization evidence\",\n    \"RLY-410 event timestamp\",\n    \"Competing-event analysis\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 2129,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 5981,
+    "output_tokens_details": {
+      "reasoning_tokens": 5279
+    },
+    "total_tokens": 8110
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 43.5
+}

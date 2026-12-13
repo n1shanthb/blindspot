@@ -1,0 +1,2 @@
+Field Inspector Report (2024-05-04) — Substation West-2 Bay B-09
+Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.

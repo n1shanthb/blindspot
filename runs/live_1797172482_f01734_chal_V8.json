@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172482_f01734_chal_V8",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5242,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.437,
+  "x_request_id": "req_proxy_mxly6iaw_7dx8rn",
+  "first_event_s": 1.437,
+  "request_id": "resp_01a26fd60b9f7a6f843c6fb792720ed3",
+  "reasoning_started_s": 1.437,
+  "first_reasoning_token_s": 1.437,
+  "first_answer_token_s": 11.765,
+  "output": "{\n  \"claim_id\": \"V8\",\n  \"evaluated_proposition\": \"Independent PMU/breaker event-recorder logs prove that RLY-410 caused the East-7 F-12 trip.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"RLY-410 causal attribution\",\n      \"specific_defect\": \"none identified\",\n      \"supporting_doc_id\": \"ENG-NOTE-2024-08-01\",\n      \"affected_obligation\": \"Establish that the PMU and breaker event-recorder sources are independent and time-aligned to the F-12 trip.\",\n      \"proposed_correction\": \"none; the assessment already records this obligation as UNKNOWN\",\n      \"remaining_uncertainty\": \"No breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12, so none of the three proof obligations can be discharged from the cited record.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1459,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 604,
+    "output_tokens_details": {
+      "reasoning_tokens": 380
+    },
+    "total_tokens": 2063
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 17.5
+}

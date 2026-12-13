@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C2_CALLENDAR_SQUARE_160868",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 42547,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.985,
+  "x_request_id": "req_proxy_mxlxen3g_me83jb",
+  "first_event_s": 0.985,
+  "request_id": "resp_01a26fc2337176818869408dd5498be6",
+  "reasoning_started_s": 1.313,
+  "first_answer_token_s": 5.703,
+  "output": "{\n  \"claim_id\": \"C2_CALLENDAR_SQUARE_160868\",\n  \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect).\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"N/A\",\n      \"specific_defect\": \"none_identified\",\n      \"supporting_doc_id\": \"\",\n      \"affected_obligation\": \"\",\n      \"proposed_correction\": \"\",\n      \"remaining_uncertainty\": \"Individual financial causation for specific losses remains unproven (no ARQ audit logs or independent ledger reconstruction), but this does not undermine the finding that a documented software defect refutes the 'no documented software defect' proposition.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 11062,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 612,
+    "output_tokens_details": {
+      "reasoning_tokens": 419
+    },
+    "total_tokens": 11674
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 8.891
+}

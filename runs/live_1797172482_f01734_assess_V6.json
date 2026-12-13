@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_assess_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3377,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.735,
+  "x_request_id": "req_proxy_mxly5ts0_9mvrxc",
+  "first_event_s": 0.735,
+  "request_id": "resp_01a26fd58c0374c0a6f72bdb3c2aa6d8",
+  "reasoning_started_s": 0.891,
+  "first_answer_token_s": 20.813,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test applies to the North-4 2024 oil-temperature SLA determination.\",\n  \"subject_used\": \"North-40 2021 dielectric test record\",\n  \"time_used\": \"2021 test record versus 2024 SLA period\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Confirm whether North-40 and North-4 are the same asset or whether the record explicitly covers North-4.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"The cited test record is for Substation North-40, while the SLA determination is for Substation North-4. No cited passage states they are the same asset or that the North-40 record covers North-4.\"\n    ,\n      \"cited_doc_ids\": [\"Archive Log 2021-03-19\", \"GridPulse Substation Operations SLA (2024) Section 1.2\"]\n    },\n    {\n      \"obligation\": \"Compare the dielectric test type against the oil-temperature measurement/SLA requirement.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"The cited record is an oil-sample dielectric test; the SLA requirement is transformer oil-temperature logging against 85.0C. No cited passage establishes that a dielectric test determines or satisfies the oil-temperature SLA.\"\n    ,\n      \"cited_doc_ids\": [\"Archive Log 2021-03-19\", \"GridPulse Substation Operations SLA (2024) Section 1.2\", \"GridPulse Telemetry Spec (2024)\"]\n    },\n    {\n      \"obligation\": \"Check whether the 2021 test date is within any allowed validity period for a 2024 SLA determination.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"The record is from 2021-03-19 and the SLA period is 2024-04-12. No validity-period rule or evidence is provided showing that a 2021 test can be used for a 2024 determination.\"\n    ,\n      \"cited_doc_ids\": [\"Archive Log 2021-03-19\", \"GridPulse Substation Operations SLA (2024) Section 1.2\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"CONTRADICTED\",\n    \"temporal_applicable\": \"UNKNOWN\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"UNKNOWN\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.\",\n    \"GridPulse Substation Operations SLA (2024) Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.\"\n  ],\n  \"contradictory_evidence\": [\n    \"The test record names North-40, but the SLA determination names North-4; no cited document links the two assets.\",\n    \"The test is a dielectric test of an oil sample, not an oil-temperature measurement or logging result.\",\n    \"The test date is 2021, while the SLA determination is for 2024, with no validity-period evidence.\"\n  ],\n  \"missing_evidence\": [\n    \"Asset-identity record showing North-40 and North-4 are the same substation or that the test covers North-4.\",\n    \"Rule or record equating dielectric test results with oil-temperature SLA compliance.\",\n    \"Validity-period rule allowing a 2021 test to be used in a 2024 SLA determination.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 962,
+    "input_tokens_details": {
+      "cached_tokens": 256
+    },
+    "output_tokens": 3270,
+    "output_tokens_details": {
+      "reasoning_tokens": 2401
+    },
+    "total_tokens": 4232
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 26.969
+}

@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 4879,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxly94nh_y0zacb",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26fd7e5d2782eafa3dc84870aeff3",
+  "reasoning_started_s": 0.703,
+  "first_answer_token_s": 14.406,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"E2\",\n      \"specific_defect\": \"The assessment treats the three cited snapshots as a complete 2024-04-12 inventory, but the telemetry spec says SCADA exports record 4-hour oil-temperature snapshots. A full day at 4-hour cadence implies six snapshots; LOG-02 cites only 10:00Z, 14:00Z, and 18:00Z. It also does not identify the peak-load window referenced by SLA Section 1.2.\",\n      \"supporting_doc_id\": \"LOG-02_north4_telemetry.csv\",\n      \"affected_obligation\": \"Inventory all North-4 SCADA snapshots for 2024-04-12 and check each requirement against timestamps and quality metadata.\",\n      \"proposed_correction\": \"Supply the complete North-4 snapshot set for 2024-04-12, or document why the cited rows are the complete export, and map those timestamps to the SLA peak-load interval. Check latency and quality flags for every in-scope snapshot. The Q2 audit summary\u2019s statement that North-4 stayed below 85C does not establish snapshot completeness or cadence compliance.\",\n      \"remaining_uncertainty\": \"Whether missing 4-hour snapshots or unchecked intervals occurred during peak load on 2024-04-12.\"\n    ,\n      \"invalidates_inference\": true\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1551,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1607,
+    "output_tokens_details": {
+      "reasoning_tokens": 1230
+    },
+    "total_tokens": 3158
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 18.547
+}

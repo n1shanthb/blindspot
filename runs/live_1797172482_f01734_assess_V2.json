@@ -1,0 +1,30 @@
+{
+  "label": "live_1797172482_f01734_assess_V2",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 3802,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.719,
+  "x_request_id": "req_proxy_mxly5tqf_bj5dt4",
+  "first_event_s": 0.719,
+  "request_id": "resp_01a26fd58bcb7014b2a571f224bbcf70",
+  "reasoning_started_s": 1.219,
+  "first_reasoning_token_s": 1.219,
+  "first_answer_token_s": 133.203,
+  "output": "{\n  \"claim_id\": \"V2\",\n  \"evaluated_proposition\": \"North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date.\",\n  \"subject_used\": \"North-4 SCADA snapshots\",\n  \"time_used\": \"2024-04-12\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Extract the exact Section 1.2 snapshot requirements, including cadence, completeness, latency, and quality flags.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Section 1.2 requires North-4 to log transformer oil temperature <= 85.0C during peak load on 2024-04-12. The telemetry spec states SCADA exports record 4-hour oil-temperature snapshots.\"\n   ,\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\"]\n    },\n    {\n      \"obligation\": \"Inventory all North-4 SCADA snapshots for 2024-04-12 and check each requirement against timestamps and quality metadata.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"The cited North-4 snapshots are 2024-04-12T10:00Z=76.4C, 14:00Z=81.2C, and 18:00Z=78.9C, all status NOMINAL. They are 4 hours apart and none exceeds the 85.0C Section 1.2 threshold.\"\n    ,\n      \"cited_doc_ids\": [\"LOG-02_north4_telemetry.csv\"]\n    },\n    {\n      \"obligation\": \"Reconcile any claimed gap, stale interval, or missing snapshot against the SLA text and telemetry specification.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"No gap, stale interval, missing snapshot, excessive latency, or failed quality flag is shown in the cited record set. The Q2 audit summary independently states North-4 stayed below 85C on 2024-04-12.\"\n    ,\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\", \"LOG-02_north4_telemetry.csv\", \"AUDIT-Q2-2024_summary.md\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"SUPPORTED\",\n    \"requirement_fulfilled\": \"SUPPORTED\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"SUPPORTED\"\n  },\n  \"supporting_evidence\": [\n    \"POL-01 Subsection 1.2 sets the North-4 2024-04-12 peak-load limit at <=85.0C.\",\n    \"LOG-02 North-4 snapshots on 2024-04-12 are 76.4C, 81.2C, and 78.9C, all NOMINAL.\",\n    \"The Q2 2024 Audit Summary states North-4 stayed below 85C on 2024-04-12.\"\n  ],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"SATISFIED\"\n}",
+  "usage": {
+    "input_tokens": 1123,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 6769,
+    "output_tokens_details": {
+      "reasoning_tokens": 6004
+    },
+    "total_tokens": 7892
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 154.469
+}

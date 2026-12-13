@@ -1,0 +1,29 @@
+{
+  "label": "live_1797171620_19b3a9_assess_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5177,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.407,
+  "x_request_id": "req_proxy_mxlxts4b_gne5vx",
+  "first_event_s": 0.407,
+  "request_id": "resp_01a26fccf89f7439a48554bdfcf87bf5",
+  "reasoning_started_s": 0.922,
+  "first_answer_token_s": 39.985,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test applies to the North-4 2024 oil-temperature SLA.\",\n  \"subject_used\": \"North-40 2021 dielectric test\",\n  \"time_used\": \"2021 test applied to 2024 SLA\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"North-40 2021 dielectric test record identified, including asset, date, and test scope.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Partially identified: V6-A1 shows North-40 oil sample passed a dielectric test on 2021-03-19, but no test method, insulation class, or voltage class is given.\"\n    ,\n      \"cited_doc_ids\": [\"DIST-10_north40_2021.txt\"]\n    },\n    {\n      \"obligation\": \"North-4 2024 oil-temperature SLA requirements identified, including dependencies.\",\n      \"finding_kind\": \"supported_inference\",\n      \"answer\": \"Partially identified: V6-A2 states North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12, but no asset-type, insulation-class, or test-method dependency is stated.\",\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\"]\n    },\n    {\n      \"obligation\": \"Documented technical or policy basis links the North-40 2021 test to North-4's 2024 SLA determination.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"Not established. No SLA applicability rule or technical basis linking a 2021 North-40 dielectric test to the North-4 2024 oil-temperature SLA is present.\",\n      \"cited_doc_ids\": [\"DIST-10_north40_2021.txt\", \"POL-01_substation_sla.md\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"UNKNOWN\",\n    \"temporal_applicable\": \"UNKNOWN\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"NOT_APPLICABLE\",\n    \"causal_attribution\": \"UNKNOWN\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"V6-A1: North-40 oil sample passed dielectric test on 2021-03-19.\",\n    \"V6-A2: North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.\"\n  ],\n  \"contradictory_evidence\": [],\n  \"missing_evidence\": [\n    \"SLA applicability rule linking dielectric tests across assets or years.\",\n    \"North-40 test method, insulation class, and voltage class.\",\n    \"North-4 SLA dependency on insulation class or test method.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"UNRESOLVED\"\n}",
+  "usage": {
+    "input_tokens": 1538,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 4432,
+    "output_tokens_details": {
+      "reasoning_tokens": 3738
+    },
+    "total_tokens": 5970
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 46.828
+}

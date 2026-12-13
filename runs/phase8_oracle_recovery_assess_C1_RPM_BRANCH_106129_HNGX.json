@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_assess_C1_RPM_BRANCH_106129_HNGX",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 21254,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.406,
+  "x_request_id": "req_proxy_mxlxds97_9hv2x9",
+  "first_event_s": 0.406,
+  "request_id": "resp_01a26fc19558781db2b5718697e3c1ac",
+  "reasoning_started_s": 1.219,
+  "first_answer_token_s": 18.828,
+  "output": "{ \"claim_id\": \"C1_RPM_BRANCH_106129_HNGX\",\n \"evaluated_proposition\": \"Operational conclusion is valid (discrepancy was isolated user/branch error or no-fault in product, with no documented software defect)\",\n \"subject_used\": \"CLAIM_PACKET_PROPOSITION\",\n \"time_used\": \"2026-07-28\",\n \"obligation_answers\": [\n   {\"obligation\": \"Do contemporaneous technical/operational records document a software defect or mismatch refuting the user-error / no-fault operational conclusion?\",\n    \"finding_kind\": \"contradicted_proposition\", \"answer\": \"yes_refuted\",\n    \"cited_doc_ids\": [\"POL00001313\", \"POL00028898\"]},\n   {\"obligation\": \"Do conflicting or incomplete records leave the resolution UNRESOLVED vs clearly CONTRADICTED?\",\n    \"finding_kind\": \"contradicted_proposition\", \"answer\": \"clearly_contradicted_for_no-defect_conclusion\",\n    \"cited_doc_ids\": [\"POL00001313\", \"POL00028898\"]},\n   {\"obligation\": \"Are independent ARQ/ledger reconstructions present for individual financial causation?\",\n    \"finding_kind\": \"contradicted_proposition\", \"answer\": \"not_present_individual_causation_unresolved\",\n    \"cited_doc_ids\": []}\n ],\n \"dimensions\": {\n   \"entity_scope_applicable\": \"SUPPORTED\",\n   \"temporal_applicable\": \"SUPPORTED\",\n   \"event_or_condition_established\": \"SUPPORTED\",\n   \"requirement_fulfilled\": \"CONTRADICTED\",\n   \"observed_consequence\": \"SUPPORTED\",\n   \"causal_attribution\": \"CONTRADICTED\",\n   \"evidence_sufficiency\": \"SUPPORTED\"\n },\n \"supporting_evidence\": [\n   \"POL00001313 records Branch 106129 as affected by a 'known software problem (PC0153498)' causing a non-zero trading position, receipts/payments mismatch, and incorrect discrepancy.\",\n   \"POL00001313 records for PC0154358: 'Defect cause updated to 14: Development - Code'.\",\n   \"POL00028898 records 'there is a known problem with the use of the Cancel button during stock unit rollover.'\",\n   \"POL00028898 records 'the software issue that caused the discrepancy is being monitored' and 'the branch accounts will need to be corrected.'\"\n ],\n \"contradictory_evidence\": [\n   \"Documented software-defect attribution directly refutes a user/branch-error-only or no-fault-with-no-documented-defect conclusion.\"\n ],\n \"missing_evidence\": [\n   \"No independent ARQ audit-log or ledger reconstruction is included for individual financial causation.\"\n ],\n \"alternative_explanations\": [],\n \"proposed_status\": \"CONTRADICTED\"\n}",
+  "usage": {
+    "input_tokens": 6683,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2462,
+    "output_tokens_details": {
+      "reasoning_tokens": 1813
+    },
+    "total_tokens": 9145
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 24.266
+}

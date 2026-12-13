@@ -1,0 +1,2 @@
+Incident INC-502 (2024-06-11) — Substation East-7
+Feeder F-12 tripped during voltage sag. Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.

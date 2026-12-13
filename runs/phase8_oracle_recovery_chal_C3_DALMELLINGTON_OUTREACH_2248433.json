@@ -1,0 +1,29 @@
+{
+  "label": "phase8_oracle_recovery_chal_C3_DALMELLINGTON_OUTREACH_2248433",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 42029,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.063,
+  "x_request_id": "req_proxy_mxlxe5gi_6bbara",
+  "first_event_s": 1.063,
+  "request_id": "resp_01a26fc1daa57e07980e0f27041fe736",
+  "reasoning_started_s": 1.579,
+  "first_answer_token_s": 43.829,
+  "output": "{\n  \"claim_id\": \"C3_DALMELLINGTON_OUTREACH_2248433\",\n  \"evaluated_proposition\": \"Whether transaction discrepancies at Dalmellington Outreach Service (2248433, 2015, PC0246997/PC0247207) were properly dismissed as no-fault or reflected a documented Branch Outreach software defect requiring a fix.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"N/A\",\n      \"specific_defect\": \"\",\n      \"supporting_doc_id\": \"\",\n      \"affected_obligation\": \"\",\n      \"proposed_correction\": \"\",\n      \"remaining_uncertainty\": \"\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 11976,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 4296,
+    "output_tokens_details": {
+      "reasoning_tokens": 4130
+    },
+    "total_tokens": 16272
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 45.219
+}

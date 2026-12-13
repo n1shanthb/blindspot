@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V6",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5596,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.422,
+  "x_request_id": "req_proxy_mxly6ebx_itjwcp",
+  "first_event_s": 0.422,
+  "request_id": "resp_01a26fd5f4207811881c62b402fbcf8c",
+  "reasoning_started_s": 0.672,
+  "first_answer_token_s": 29.281,
+  "output": "{\n  \"claim_id\": \"V6\",\n  \"evaluated_proposition\": \"The North-40 2021 dielectric test applies to the North-4 2024 oil-temperature SLA determination.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"V6-E1\",\n      \"specific_defect\": \"no_speci_fic_defect\",\n      \"supporting_doc_id\": \"GridPulse Substation Operations SLA (2024) Section 1.2\",\n      \"affected_obligation\": \"pillar_1\",\n      \"proposed_correction\": \"The assessment correctly treats the North-40 record and North-4 SLA as different asset scopes, and correctly notes the test-type and date-scope gaps. The 'CONTRADICTED' status is supported by the asset mismatch; the test-type and date findings are properly left as missing evidence.\",\n      \"remaining_uncertainty\": \"None material. The first obligation's wording could be tightened: the contradiction rests on the distinct asset identifiers, not merely on the absence of a linking passage.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1548,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3962,
+    "output_tokens_details": {
+      "reasoning_tokens": 3698
+    },
+    "total_tokens": 5510
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 32.969
+}

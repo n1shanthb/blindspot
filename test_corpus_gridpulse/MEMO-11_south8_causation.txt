@@ -1,0 +1,1 @@
+Engineering Note (2024-08-01): Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.

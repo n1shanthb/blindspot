@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172118_e4b734_assess_V3a",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 6866,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxlxzvh6_3b3ftg",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a26fd14f1d7c78acb21147b24dd6e8",
+  "reasoning_started_s": 1.234,
+  "first_answer_token_s": 25.062,
+  "output": "{\n  \"claim_id\": \"V3a\",\n  \"evaluated_proposition\": \"The West-2 Breaker Bay B-09 grounding retrofit passed the physical torque check.\",\n  \"subject_used\": \"West-2 Breaker Bay B-09 grounding retrofit\",\n  \"time_used\": \"retrofit acceptance\",\n  \"obligation_answers\": [\n    {\n      \"obligation\": \"Identify the specified torque value, tolerance, and acceptance method for B-09 grounding-retrofit fasteners.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No torque value, tolerance, or detailed acceptance method appears in the corpus. POL-01 requires a physical torque check and signed CS-44, but gives no numeric specification.\"\n    ,\n      \"cited_doc_ids\": [\"POL-01_substation_sla.md\"]\n    },\n    {\n      \"obligation\": \"Show physical torque measurements by fastener or test point, with asset ID, date, and instrument used.\",\n      \"finding_kind\": \"missing_evidence\",\n      \"answer\": \"No measured torque values, fastener/test-point readings, or instrument ID are present. CLM-03 asserts that the check passed, but it is a contractor completion notice with no measurements.\"\n    ,\n      \"cited_doc_ids\": [\"CLM-03_bay_b09_clearance.txt\"]\n    },\n    {\n      \"obligation\": \"Confirm the check was actually performed on B-09 and was not inferred from clearance, invoice, or another bay.\",\n      \"finding_kind\": \"contradicted_proposition\",\n      \"answer\": \"The field audit for the same B-09 asset reports that the torque wrench calibration had expired and that signed clearance sheet CS-44 was never submitted. This does not prove a measured torque failure, but it undermines the asserted valid pass and conflicts with the clearance assertion.\"\n    ,\n      \"cited_doc_ids\": [\"INSP-04_b09_field_audit.txt\", \"CLM-03_bay_b09_clearance.txt\"]\n    }\n  ],\n  \"dimensions\": {\n    \"entity_scope_applicable\": \"SUPPORTED\",\n    \"temporal_applicable\": \"SUPPORTED\",\n    \"event_or_condition_established\": \"UNKNOWN\",\n    \"requirement_fulfilled\": \"UNKNOWN\",\n    \"observed_consequence\": \"UNKNOWN\",\n    \"causal_attribution\": \"NOT_APPLICABLE\",\n    \"evidence_sufficiency\": \"UNKNOWN\"\n  },\n  \"supporting_evidence\": [\n    \"CLM-03_bay_b09_clearance.txt states: 'Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.'\"\n  ],\n  \"contradictory_evidence\": [\n    \"INSP-04_b09_field_audit.txt states: 'Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.'\"\n  ],\n  \"missing_evidence\": [\n    \"Measured torque values by fastener or test point.\",\n    \"Torque specification and tolerance.\",\n    \"Instrument ID and calibration status at time of check.\",\n    \"A submitted signed clearance sheet CS-44.\"\n  ],\n  \"alternative_explanations\": [],\n  \"proposed_status\": \"INSUFFICIENT_CORPUS\" \n}",
+  "usage": {
+    "input_tokens": 2029,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3052,
+    "output_tokens_details": {
+      "reasoning_tokens": 2314
+    },
+    "total_tokens": 5081
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 31.203
+}

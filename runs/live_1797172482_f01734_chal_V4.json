@@ -1,0 +1,29 @@
+{
+  "label": "live_1797172482_f01734_chal_V4",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 5596,
+  "max_output_tokens": 8000,
+  "strict": true,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.359,
+  "x_request_id": "req_proxy_mxly6n16_od66o0",
+  "first_event_s": 0.359,
+  "request_id": "resp_01a26fd6201d735ebe39dcdb74ef6b58",
+  "reasoning_started_s": 0.812,
+  "first_answer_token_s": 4.656,
+  "output": "{\n  \"claim_id\": \"V4\",\n  \"evaluated_proposition\": \"Operator switching error was the sole cause of the East-7 Feeder F-12 trip on 2024-06-11.\",\n  \"challenges\": [\n    {\n      \"evidence_atom_id\": \"INC-502 incident record\",\n      \"specific_defect\": \"The CONTRADICTED status rests on INC-502 attributing the trip to RLY-410, but no direct record establishes which RelayFW version East-7 F-12 was running at the trip timestamp. The assessment itself lists this as missing evidence.\",\n      \"supporting_doc_id\": \"Engineering Note (2024-08-01)\",\n      \"affected_obligation\": \"Check relay firmware version and known defect records against the trip timestamp and RLY-410 behavior.\",\n      \"proposed_correction\": \"Keep CONTRADICTED for the operator-error-only attribution because INC-502 explicitly states the dispatch log initially blamed switching error but RLY-410 falsely triggers on 20 ms sag, while treating the exact firmware version as an unresolved evidentiary gap.\",\n      \"remaining_uncertainty\": \"Whether the East-7 F-12 relay was on v4.1.0 at the time of the 2024-06-11 trip, and how much of the trip is attributable to RLY-410 versus other protection/equipment events, cannot be reconstructed without the breaker event recorder or PMU trace.\",\n      \"invalidates_inference\": false\n    }\n  ]\n}",
+  "usage": {
+    "input_tokens": 1638,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 821,
+    "output_tokens_details": {
+      "reasoning_tokens": 490
+    },
+    "total_tokens": 2459
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 7.406
+}
