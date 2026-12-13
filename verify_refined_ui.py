@@ -29,8 +29,8 @@ def main():
 
             # 1. Overview (434-doc Evidence Atlas) at 1440x900
             page.goto("http://127.0.0.1:8769/#overview")
-            page.wait_for_selector(".atlas-rect")
-            atlas_rects = page.locator(".atlas-rect").count()
+            page.wait_for_selector(".atlas-mark")
+            atlas_rects = page.locator(".atlas-mark").count()
             page.screenshot(path=str(SHOTS / "01_overview_atlas_1440.png"))
 
             # 2. Workspace (Interactive Graph Canvas + Node Select)
@@ -40,12 +40,15 @@ def main():
             page.wait_for_timeout(200)
             page.screenshot(path=str(SHOTS / "02_workspace_graph_1440.png"))
 
-            # 3. Flagship Walkthrough
+            # 3. Flagship Walkthrough (Ch 2 + Ch 5 Map-Reduce compression trace)
             page.locator("button[data-wtab='walkthrough']").click()
             page.wait_for_selector(".walkthrough")
             page.locator("#wt-next").click()
             page.wait_for_timeout(200)
             page.screenshot(path=str(SHOTS / "03_walkthrough_1440.png"))
+            page.locator("button[data-wt='4']").click()
+            page.wait_for_timeout(200)
+            page.screenshot(path=str(SHOTS / "03b_walkthrough_ch5_1440.png"))
 
             # 4. Structured 7D Certificate
             page.locator("button[data-wtab='certificate']").click()
@@ -84,7 +87,7 @@ def main():
             for name, vp in [("1920x1080", (1920, 1080)), ("1280x800", (1280, 800)), ("390x844", (390, 844))]:
                 page.set_viewport_size({"width": vp[0], "height": vp[1]})
                 page.goto("http://127.0.0.1:8769/#overview")
-                page.wait_for_selector(".atlas-rect")
+                page.wait_for_selector(".atlas-mark")
                 sw = page.evaluate("document.documentElement.scrollWidth")
                 iw = page.evaluate("window.innerWidth")
                 overflow[name] = {"scrollWidth": sw, "innerWidth": iw, "ok": sw <= iw}

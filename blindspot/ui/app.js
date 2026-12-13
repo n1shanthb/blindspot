@@ -28,6 +28,7 @@ let ACTIVE_MODE = 'recorded';
 let atlasCaseFilter = 0; // index into certificates for highlighting on Overview Evidence Atlas
 let selectedCase = 0;
 let workspaceTab = 'graph'; // 'graph' | 'walkthrough' | 'narrative' | 'certificate' | 'adversarial'
+let wtPresentMode = false;
 let wtStep = 0; // 0..6 for C1 guided walkthrough
 let graphState = { zoom: 1, panX: 0, panY: 0, relFilter: 'all', verFilter: 'all', showContext: true, selectedNode: null };
 let activeDocId = 'POL00001313';
@@ -99,83 +100,148 @@ function updateModeChrome() {
   }
 }
 
-/* ---------------- 1. OVERVIEW + 434-DOC EVIDENCE ATLAS ---------------- */
+/* ---------------- 1. OVERVIEW + CHRONOLOGICAL EVIDENCE LANDSCAPE ---------------- */
+function classifyDocMark(doc) {
+  const t = String(doc.title || '').toUpperCase();
+  if (t.includes('PEAK') || t.includes('KEL')) return 'incident';
+  if (t.includes('CCN') || t.includes('SPEC') || t.includes('DESIGN') || t.includes('ARCHITECTURE')) return 'spec';
+  return 'operational';
+}
+
 function buildOverviewAtlas() {
   const d = activeDataset();
   const docs = d.corpus_summary?.documents_all || d.corpus_summary?.documents_sample || [];
   const certs = d.certificates || [];
   const activeCert = certs[atlasCaseFilter] || certs[0];
+  const citedQuotes = activeCert ? getQuotesForCase(activeCert) : [];
   const highlightedIds = new Set();
-  if (activeCert) {
-    for (const q of getQuotesForCase(activeCert)) {
-      if (q.doc_id && q.kind !== 'invalid_doc_id') highlightedIds.add(q.doc_id);
+  const quoteByDoc = {};
+  for (const q of citedQuotes) {
+    if (q.doc_id && q.kind !== 'invalid_doc_id') {
+      highlightedIds.add(q.doc_id);
+      if (!quoteByDoc[q.doc_id]) quoteByDoc[q.doc_id] = q;
     }
-    for (const r of (activeCert.v2_ground_truth?.required_doc_ids || [])) highlightedIds.add(r);
   }
 
-  const fuj = docs.filter(x => x.prefix === 'FUJ' || String(x.id).startsWith('FUJ'));
-  const pol = docs.filter(x => x.prefix === 'POL' || String(x.id).startsWith('POL'));
-  const W = 1120, H = 250;
-  const sortYear = a => Number((a.detected_years && a.detected_years[0]) || 2005);
-  fuj.sort((a, b) => sortYear(a) - sortYear(b));
-  pol.sort((a, b) => sortYear(a) - sortYear(b));
+  const years = ['1999','2000','2001','2002','2003','2004','2005','2006','2007','2008','2009','2010','2011','2012','2013','2014','2015'];
+  const hasUnknown = docs.some(x => !x.detected_years || !x.detected_years.length || !years.includes(String(x.detected_years[0])));
+  const cols = hasUnknown ? [...years, 'Unknown'] : years;
 
-  const rects = [];
+  const byColFuj = Object.fromEntries(cols.map(y => [y, []]));
+  const byColPol = Object.fromEntries(cols.map(y => [y, []]));
+  for (const doc of docs) {
+    const yr = (doc.detected_years && years.includes(String(doc.detected_years[0]))) ? String(doc.detected_years[0]) : 'Unknown';
+    const isFuj = doc.prefix === 'FUJ' || String(doc.id).startsWith('FUJ');
+    (isFuj ? byColFuj[yr] : byColPol[yr]).push(doc);
+  }
+
+  const W = 1120, H = 356, xStart = 112, colW = (W - xStart - 18) / cols.length;
+  const axisY = 178;
+  const marks = [];
+  const colLabels = [];
   const hiPoints = [];
-  const placeBand = (arr, yBase, fillBase, label) => {
-    const cols = 74;
-    arr.forEach((doc, idx) => {
-      const col = idx % cols;
-      const row = Math.floor(idx / cols);
-      const x = 110 + col * 13.2;
-      const y = yBase + row * 18;
-      const isHi = highlightedIds.has(doc.id);
-      const fill = isHi ? '#c94d16' : fillBase;
-      const op = highlightedIds.size ? (isHi ? '1' : '0.32') : '0.82';
-      if (isHi) hiPoints.push({ x: x + 4.5, y: y + 6, id: doc.id });
-      rects.push(`<rect class="atlas-rect" x="${x.toFixed(1)}" y="${y}" width="9" height="13" rx="1.5" fill="${fill}" opacity="${op}" data-atlas-id="${esc(doc.id)}" data-atlas-title="${esc(doc.title)}" data-atlas-years="${esc((doc.detected_years || []).join(', '))}" data-atlas-tok="${doc.o200k_tokens || 0}" data-atlas-type="${label}"/>`);
-    });
-  };
-  placeBand(fuj, 26, '#477e9d', 'Fujitsu Technical (FUJ)');
-  placeBand(pol, 134, '#7a8f9e', 'Post Office Operational (POL)');
+
+  cols.forEach((yr, ci) => {
+    const cx = xStart + ci * colW + colW / 2;
+    const fujList = byColFuj[yr] || [];
+    const polList = byColPol[yr] || [];
+    const total = fujList.length + polList.length;
+    const isKeyYear = yr === '2008' || yr === '2010';
+    colLabels.push(`
+      <line x1="${(xStart + ci * colW).toFixed(1)}" y1="22" x2="${(xStart + ci * colW).toFixed(1)}" y2="${H - 12}" stroke="#eef1f3" stroke-width="1"/>
+      <text x="${cx.toFixed(1)}" y="${axisY + 4}" text-anchor="middle" font-size="${isKeyYear ? '11' : '10'}" font-weight="${isKeyYear ? '700' : '600'}" fill="${isKeyYear ? '#c94d16' : '#17283b'}">${yr === 'Unknown' ? 'Undated' : yr}</text>
+      <text x="${cx.toFixed(1)}" y="16" text-anchor="middle" font-size="9.5" fill="#596975">${total}</text>
+    `);
+
+    const subCols = 4;
+    const placeStack = (list, dir) => {
+      list.forEach((doc, idx) => {
+        const sc = idx % subCols;
+        const row = Math.floor(idx / subCols);
+        const mx = xStart + ci * colW + 7 + sc * 11;
+        const my = dir === 'up' ? (axisY - 22 - row * 10) : (axisY + 14 + row * 10);
+        const isHi = highlightedIds.has(doc.id);
+        const kind = classifyDocMark(doc);
+        const baseFill = dir === 'up' ? (kind === 'spec' ? '#607d94' : '#477e9d') : '#7a8f9e';
+        const fill = isHi ? '#c94d16' : baseFill;
+        const cls = `atlas-mark ${highlightedIds.size ? (isHi ? 'focus' : 'dim') : ''}`;
+        const rx = kind === 'incident' ? '4' : (kind === 'spec' ? '0' : '1.5');
+        const w = isHi ? 10 : 8.5;
+        const h = isHi ? 9 : 7.5;
+        if (isHi) hiPoints.push({ x: mx + w / 2, y: my + h / 2, doc, yr });
+        marks.push(`<rect class="${cls}" x="${mx.toFixed(1)}" y="${my.toFixed(1)}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" ${isHi ? 'stroke="#17283b" stroke-width="1.4"' : ''} data-atlas-id="${esc(doc.id)}" data-atlas-title="${esc(doc.title)}" data-atlas-years="${esc((doc.detected_years || []).join(', ') || 'Unknown')}" data-atlas-tok="${doc.o200k_tokens || 0}" data-atlas-type="${dir === 'up' ? 'Fujitsu Technical (FUJ)' : 'Post Office Operational (POL)'}"/>`);
+      });
+    };
+    placeStack(fujList, 'up');
+    placeStack(polList, 'down');
+  });
 
   const arcs = [];
   for (let i = 0; i < hiPoints.length - 1; i++) {
     const a = hiPoints[i], b = hiPoints[i + 1];
     const mx = (a.x + b.x) / 2;
-    const my = Math.min(a.y, b.y) - 24;
-    arcs.push(`<path d="M${a.x},${a.y} Q${mx},${my} ${b.x},${b.y}" fill="none" stroke="#c94d16" stroke-width="1.3" stroke-opacity="0.65" stroke-dasharray="3 2"/>`);
+    const goDown = a.y > axisY && b.y > axisY;
+    const my = goDown ? (Math.max(a.y, b.y) + 52) : (Math.min(a.y, b.y) - 52);
+    arcs.push(`<path d="M${a.x.toFixed(1)},${a.y.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${b.x.toFixed(1)},${b.y.toFixed(1)}" fill="none" stroke="#c94d16" stroke-width="1.8" stroke-dasharray="4 3"/>`);
+    if (i === 0) {
+      const label = atlasCaseFilter === 0 ? '2008 T80 ↔ 2010 HNG-X' : 'Verified link';
+      const pillY = goDown ? my - 10 : my - 10;
+      arcs.push(`<rect x="${(mx - 62).toFixed(1)}" y="${pillY.toFixed(1)}" width="124" height="18" rx="9" fill="#fdfaf6" stroke="#c94d16" stroke-width="1"/>`);
+      arcs.push(`<text x="${mx.toFixed(1)}" y="${(pillY + 12.5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c94d16">${esc(label)}</text>`);
+    }
   }
+
+  const fujCount = docs.filter(x => x.prefix === 'FUJ' || String(x.id).startsWith('FUJ')).length;
+  const polCount = docs.length - fujCount;
+
+  const annoCards = hiPoints.slice(0, 3).map(hp => {
+    const q = quoteByDoc[hp.doc.id];
+    const excerpt = q ? (q.matched_text || q.quote || '') : hp.doc.title;
+    return `
+      <div class="atlas-anno-card" data-open-doc="${esc(hp.doc.id)}">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+          <strong style="color:var(--ink)">${esc(hp.doc.id)}</strong>
+          <span class="tag amber">${esc(hp.yr)} · ${q && q.verified ? 'Verified span' : 'Cited'}</span>
+        </div>
+        <div class="muted" style="font-size:11.5px;margin-bottom:4px">${esc(hp.doc.title.slice(0, 72))}${hp.doc.title.length > 72 ? '…' : ''}</div>
+        <div style="font-family:var(--serif);font-size:12.5px;color:var(--ink)">“${esc(excerpt.slice(0, 120))}${excerpt.length > 120 ? '…' : ''}”</div>
+      </div>`;
+  }).join('');
 
   return `
     <div class="atlas-wrap">
       <div class="atlas-head">
         <div>
-          <strong style="font-family:var(--serif);font-size:18px">Evidence Atlas — ${docs.length} Pre-2016 Operational Records</strong>
-          <div class="muted" style="font-size:12.5px">Select a finding to highlight its cited records and cross-document provenance links. Click any mark to open the source reader.</div>
+          <strong style="font-family:var(--serif);font-size:19px">Chronological Evidence Landscape — ${docs.length} Pre-2016 Records</strong>
+          <div class="muted" style="font-size:12.5px">Stacked by actual earliest detected year (1999–2015). Select a finding to focus its cited records; click any mark to inspect.</div>
         </div>
-        <select id="atlas-case-select" aria-label="Highlight finding in Evidence Atlas" style="width:auto;margin:0;padding:6px 10px;font-size:13px">
-          ${certs.map((c, i) => `<option value="${i}" ${i === atlasCaseFilter ? 'selected' : ''}>${esc(caseMeta(c, i).code)}: ${esc(caseMeta(c, i).title)}</option>`).join('')}
-        </select>
+        <div class="atlas-controls">
+          <select id="atlas-case-select" aria-label="Highlight finding in Evidence Atlas">
+            ${certs.map((c, i) => `<option value="${i}" ${i === atlasCaseFilter ? 'selected' : ''}>${esc(caseMeta(c, i).code)}: ${esc(caseMeta(c, i).title)}</option>`).join('')}
+          </select>
+        </div>
       </div>
       <div class="atlas-legend">
-        <span><i class="swatch" style="background:#477e9d"></i>Fujitsu technical (${fuj.length})</span>
-        <span><i class="swatch" style="background:#7a8f9e"></i>Post Office operational (${pol.length})</span>
+        <span><i class="swatch" style="background:#477e9d;border-radius:4px"></i>PEAK / KEL technical (${fujCount} FUJ total)</span>
+        <span><i class="swatch" style="background:#607d94;border-radius:0"></i>Specs &amp; CCN</span>
+        <span><i class="swatch" style="background:#7a8f9e"></i>Post Office operational (${polCount} POL)</span>
         <span><i class="swatch" style="background:#c94d16"></i>Cited in selected finding (${highlightedIds.size})</span>
-        <span class="muted">Ordered left-to-right by earliest detected year (1999–2015)</span>
       </div>
-      <svg class="atlas-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Interactive 434-document Evidence Atlas">
-        <text x="10" y="56" font-size="11" font-weight="700" fill="#17283b">FUJ (${fuj.length})</text>
-        <text x="10" y="72" font-size="10" fill="#596975">PEAK / KEL / Specs</text>
-        <text x="10" y="164" font-size="11" font-weight="700" fill="#17283b">POL (${pol.length})</text>
-        <text x="10" y="180" font-size="10" fill="#596975">Branch / Correspondence</text>
-        <line x1="108" y1="118" x2="${W - 10}" y2="118" stroke="#d9dfe1" stroke-dasharray="4 4"/>
+      <svg class="atlas-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chronological 434-document Evidence Landscape 1999 to 2015">
+        <text x="10" y="92" font-size="11" font-weight="700" fill="#17283b">FUJ (${fujCount})</text>
+        <text x="10" y="107" font-size="9.5" fill="#596975">Technical / PEAK / KEL</text>
+        <text x="10" y="246" font-size="11" font-weight="700" fill="#17283b">POL (${polCount})</text>
+        <text x="10" y="261" font-size="9.5" fill="#596975">Branch / Operational</text>
+        <line x1="106" y1="${axisY - 12}" x2="${W - 10}" y2="${axisY - 12}" stroke="#d9dfe1"/>
+        <line x1="106" y1="${axisY + 10}" x2="${W - 10}" y2="${axisY + 10}" stroke="#d9dfe1"/>
+        ${colLabels.join('')}
+        ${marks.join('')}
         ${arcs.join('')}
-        ${rects.join('')}
       </svg>
+      ${annoCards ? `<div class="atlas-annotations">${annoCards}</div>` : ''}
       <div class="fig-caption">
-        <span>Figure 1. Real corpus manifest distribution (${docs.length} deduplicated pre-2016 records; 155 post-2015/litigation files excluded).</span>
-        <span>Hover a mark for title &amp; date · Click to inspect original source</span>
+        <span>Figure 1. Actual yearly distribution across ${docs.length} deduplicated pre-2016 records (155 post-2015/litigation files excluded).</span>
+        <span>Hover any mark for metadata · Click to open archival reader</span>
       </div>
     </div>
     <div id="atlas-tooltip" class="atlas-tooltip"></div>`;
@@ -188,12 +254,15 @@ function overview() {
   const docCount = cs.frozen_doc_count || cs.accepted_count || 434;
   const inTok = u.input_tokens ? `${(u.input_tokens / 1e6).toFixed(2)}M` : `${((cs.total_o200k_tokens || 0) / 1e3).toFixed(1)}K`;
   return `
-    <div class="eyebrow">${ACTIVE_MODE === 'live' ? 'Live Investigation' : 'Horizon investigation / Recorded research case'}</div>
+    <div class="eyebrow">
+      ${ACTIVE_MODE === 'live' ? 'Live Investigation' : 'Horizon investigation · 1999–2015 · Recorded research case'}
+      <span class="savant-pill"><i></i>Powered by Savant</span>
+    </div>
     <div class="hero">
       <div>
         <h1>How the evidence connects across 2008 and 2010.</h1>
-        <p>Blindspot audits large operational archives in one global context pass, verifying every claim against exact source spans and separating documented defects from unproven individual causation.</p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+        <p>Blindspot ingests entire operational archives in one ${inTok}-token Savant context pass, locating rare cross-year evidence while rejecting unsupported causal leaps.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
           <button class="primary" data-view="workspace">Explore the investigation →</button>
           <button class="outline" id="open-flagship-wt">Launch C1 guided walkthrough</button>
         </div>
@@ -206,27 +275,111 @@ function overview() {
     </div>
     ${ACTIVE_MODE === 'recorded' ? buildOverviewAtlas() : ''}
     <div class="section">
-      <h2>Chronological framing</h2>
+      <h2>Key finding &amp; chronological framing</h2>
       <div class="timeline">
         <div class="event"><b>2008</b><div>Legacy Horizon (T80)</div><small>POL00001313 · Known software problem PC0153498 (+186.73)</small></div>
         <div class="event"><b>2010</b><div>Horizon Online (HNG-X 01.00)</div><small>POL00028898 · Rollover defect KEL wrightm33145J (23.97)</small></div>
-        <div class="event"><b>Review</b><div>Adversarial adjudication</div><small>Recurring symptoms verified; individual causation remains unknown</small></div>
+        <div class="event"><b>Review</b><div>Adversarial adjudication</div><small>Recurring symptoms verified; identical defect &amp; individual causation unknown</small></div>
       </div>
     </div>`;
 }
 
-/* ---------------- 2. WORKSPACE: GRAPH CANVAS + WALKTHROUGH + 7D CERT ---------------- */
+/* ---------------- 2. WORKSPACE: ARTIFACT GRAPH + SPLIT WALKTHROUGH + 7D CERT ---------------- */
 function buildGraphDataForCase(c, idx) {
   const meta = caseMeta(c, idx);
   const quotes = getQuotesForCase(c);
   const scd = c.stage_cd_review;
   const predStatus = (scd && scd.derived_status) || c.final_epistemic_status || 'UNKNOWN';
-  const nodes = [
-    { id: 'CLAIM', x: 340, y: 185, type: 'Investigated Claim', ver: meta.ver, title: meta.title, excerpt: c.claim_under_investigation, rel: 'claim', docId: null },
-  ];
+  const supCount = (c.supporting_evidence || []).length;
+  const conCount = (c.contradictory_evidence || []).length;
+
+  const docMap = {};
+  for (const dm of (activeDataset().corpus_summary?.documents_all || [])) docMap[dm.id] = dm;
+
+  const nodes = [];
   const edges = [];
 
-  // Build real provenance nodes from cited docs + supporting/contradictory entries
+  if (idx === 0 && ACTIVE_MODE === 'recorded') {
+    // Deliberate left-to-right chronological composition for Flagship C1
+    const q08 = quotes.find(q => q.doc_id === 'POL00001313') || {};
+    const q10 = quotes.find(q => q.doc_id === 'POL00028898') || {};
+
+    nodes.push({
+      id: 'POL00001313', x: 12, y: 16, w: 214, h: 158,
+      type: 'Source Document', cls: 'node-doc', ver: 'Legacy Horizon',
+      title: 'Branch 106129 Trading Position PEAK',
+      date: 'Feb 2008', docId: 'POL00001313',
+      excerpt: q08.matched_text || 'known software problem (PC0153498) which causes a non-zero trading position (+186.73)',
+      verified: !!q08.verified, rel: 'documented',
+    });
+    nodes.push({
+      id: 'TECH_T80', x: 12, y: 204, w: 214, h: 146,
+      type: 'Technical Incident', cls: 'node-tech', ver: 'Legacy Horizon',
+      title: 'Known Software Problem PC0153498',
+      date: 'Legacy Horizon T80', docId: 'POL00001313',
+      excerpt: 'Causes non-zero trading position, receipts & payments mismatch, and incorrect discrepancy. Closed as Advice after Investigation.',
+      rel: 'contextual',
+    });
+    nodes.push({
+      id: 'CLAIM', x: 256, y: 28, w: 228, h: 168,
+      type: 'Investigated Claim', cls: 'node-claim', ver: meta.ver,
+      title: meta.title,
+      date: `Assessment: ${predStatus}`, docId: null,
+      excerpt: `${c.claim_under_investigation} (${supCount} supporting · ${conCount} contradictory entries)`,
+      rel: 'claim',
+    });
+    nodes.push({
+      id: 'HYP_CONTINUITY', x: 244, y: 236, w: 252, h: 112,
+      type: 'Unresolved Relationship', cls: 'node-unresolved', ver: 'Both',
+      title: 'Identical underlying code defect?',
+      date: 'Missing code audit', docId: null,
+      excerpt: 'Similar rollover & RPM symptoms across T80 (2008) and HNG-X (2010) do not prove an identical underlying code defect.',
+      rel: 'hypothesis',
+    });
+    nodes.push({
+      id: 'HYP_CAUSATION', x: 244, y: 404, w: 252, h: 112,
+      type: 'Unresolved Relationship', cls: 'node-unresolved', ver: 'Both',
+      title: 'Individual financial causation?',
+      date: 'Causation: UNKNOWN', docId: null,
+      excerpt: 'PEAK attribution does not replace independent branch-ledger or ARQ audit reconstruction.',
+      rel: 'hypothesis',
+    });
+    nodes.push({
+      id: 'POL00028898', x: 514, y: 16, w: 216, h: 158,
+      type: 'Source Document', cls: 'node-doc', ver: 'Horizon Online',
+      title: 'FAD 138824 Rollover Discrepancy PEAK',
+      date: 'Sep 2010', docId: 'POL00028898',
+      excerpt: q10.matched_text || 'Known problem with use of the Cancel button during stock unit rollover; branch accounts will need to be corrected.',
+      verified: !!q10.verified, rel: 'documented',
+    });
+    nodes.push({
+      id: 'TECH_HNGX', x: 514, y: 204, w: 216, h: 146,
+      type: 'Technical Incident', cls: 'node-tech', ver: 'Horizon Online',
+      title: 'Rollover Defect KEL wrightm33145J',
+      date: 'HNG-X 01.00', docId: 'POL00028898',
+      excerpt: 'PEAK PC0204765 (MSG31318) links Cancel-button rollover bug to 23.97 discrepancy; requires branch account correction.',
+      rel: 'contextual',
+    });
+
+    edges.push({ from: 'POL00001313', to: 'CLAIM', kind: 'documented', label: 'Documents software discrepancy' });
+    edges.push({ from: 'POL00028898', to: 'CLAIM', kind: 'documented', label: 'Reports accounting correction' });
+    edges.push({ from: 'POL00001313', to: 'TECH_T80', kind: 'contextual', label: 'Cites PC0153498' });
+    edges.push({ from: 'POL00028898', to: 'TECH_HNGX', kind: 'contextual', label: 'Cites wrightm33145J' });
+    edges.push({ from: 'TECH_T80', to: 'TECH_HNGX', kind: 'contextual', label: 'Similar symptoms' });
+    edges.push({ from: 'CLAIM', to: 'HYP_CONTINUITY', kind: 'hypothesis', label: 'Continuity unproven' });
+    edges.push({ from: 'CLAIM', to: 'HYP_CAUSATION', kind: 'hypothesis', label: 'Causation not established' });
+    return { nodes, edges };
+  }
+
+  // General chronological / left-right artifact layout for other cases & live mode
+  nodes.push({
+    id: 'CLAIM', x: 256, y: 28, w: 228, h: 168,
+    type: 'Investigated Claim', cls: 'node-claim', ver: meta.ver,
+    title: meta.title, date: `Assessment: ${predStatus}`, docId: null,
+    excerpt: `${c.claim_under_investigation} (${supCount} supporting · ${conCount} contradictory)`,
+    rel: 'claim',
+  });
+
   const seenDocs = new Set();
   const docEntries = [];
   for (const q of quotes) {
@@ -235,70 +388,43 @@ function buildGraphDataForCase(c, idx) {
       docEntries.push(q);
     }
   }
-  const docsToPlace = docEntries.slice(0, 6);
-  docsToPlace.forEach((q, i) => {
-    let x, y;
-    if (docsToPlace.length === 1) {
-      x = 145; y = 90;
-    } else if (docsToPlace.length === 2) {
-      x = i === 0 ? 135 : 545;
-      y = 85;
-    } else {
-      const angle = -Math.PI * 0.85 + (i / (docsToPlace.length - 1)) * (Math.PI * 0.7);
-      x = Math.round(340 + Math.cos(angle) * 235);
-      y = Math.round(185 + Math.sin(angle) * 125);
-    }
+  docEntries.slice(0, 4).forEach((q, i) => {
+    const isRight = i % 2 === 1;
+    const row = Math.floor(i / 2);
+    const x = isRight ? 514 : 12;
+    const y = 16 + row * 190;
+    const dm = docMap[q.doc_id];
     const isFuj = String(q.doc_id).startsWith('FUJ');
     const isContra = predStatus === 'CONTRADICTED';
+    const rawTitle = dm ? dm.title.replace(/^[A-Z]+\d+\s*-\s*/, '') : q.doc_id;
     nodes.push({
-      id: q.doc_id,
-      x,
-      y,
-      type: isFuj ? 'Technical Incident' : 'Operational Record',
+      id: q.doc_id, x, y, w: 216, h: 166,
+      type: isFuj ? 'Technical Incident' : 'Source Document',
+      cls: isFuj ? 'node-tech' : 'node-doc',
       ver: String(q.quote || q.matched_text || '').includes('HNG-X') ? 'Horizon Online' : 'Legacy Horizon',
-      title: q.doc_id,
-      excerpt: q.matched_text || q.quote || 'Cited contemporaneous record',
-      rel: isContra ? 'contradictory' : 'documented',
+      title: rawTitle.length > 54 ? rawTitle.slice(0, 52).trim() + '…' : rawTitle,
+      date: (dm && dm.detected_years && dm.detected_years.join(', ')) || meta.year,
       docId: q.doc_id,
-      offset: q.offset_norm ?? -1,
-      len: q.length || 0,
+      excerpt: q.matched_text || q.quote || 'Cited contemporaneous record',
+      verified: !!q.verified,
+      rel: isContra ? 'contradictory' : 'documented',
     });
     edges.push({
-      from: q.doc_id,
-      to: 'CLAIM',
+      from: q.doc_id, to: 'CLAIM',
       kind: isContra ? 'contradictory' : 'documented',
-      label: q.verified ? 'Verified verbatim span' : 'Model citation',
+      label: q.verified ? (isContra ? 'Contradicts claim' : 'Verified supporting span') : 'Model citation',
     });
   });
 
-  // Add hypothesis / unresolved node for C1 or UNRESOLVED/INSUFFICIENT_CORPUS
-  if (idx === 0) {
-    nodes.push({
-      id: 'HYP_CONTINUITY',
-      x: 340,
-      y: 325,
-      type: 'Unresolved Relationship',
-      ver: 'Both',
-      title: 'Same underlying defect?',
-      excerpt: 'Shared rollover & RPM symptoms across T80 (2008) and HNG-X (2010) do not prove identical code defect or individual causation.',
-      rel: 'hypothesis',
-      docId: null,
-    });
-    edges.push({ from: 'CLAIM', to: 'HYP_CONTINUITY', kind: 'hypothesis', label: 'Unproven continuity' });
-  }
   if (graphState.showContext) {
     nodes.push({
-      id: 'CTX_SCOPE',
-      x: 110,
-      y: 325,
-      type: 'Software Version',
-      ver: meta.ver,
-      title: meta.ver,
-      excerpt: c.entity_and_software_version_scope || meta.year,
+      id: 'CTX_SCOPE', x: 244, y: 246, w: 252, h: 120,
+      type: 'Unresolved Relationship', cls: 'node-unresolved', ver: meta.ver,
+      title: 'Scope & Epistemic Boundary', date: meta.year, docId: null,
+      excerpt: `${c.entity_and_software_version_scope || meta.ver} · Individual financial causation remains ${((scd && scd.dimensions?.individual_causation_established) || 'UNKNOWN').toUpperCase()}.`,
       rel: 'contextual',
-      docId: null,
     });
-    edges.push({ from: 'CTX_SCOPE', to: 'CLAIM', kind: 'contextual', label: 'Version & period scope' });
+    edges.push({ from: 'CLAIM', to: 'CTX_SCOPE', kind: 'contextual', label: 'Version & causation scope' });
   }
   return { nodes, edges };
 }
@@ -309,26 +435,22 @@ function renderEvidenceCanvas(c, idx) {
     if (n.id === 'CLAIM') return true;
     if (graphState.relFilter !== 'all' && n.rel !== graphState.relFilter) return false;
     if (graphState.verFilter !== 'all' && n.ver !== 'Both' && n.ver !== graphState.verFilter) return false;
+    if (!graphState.showContext && n.rel === 'contextual') return false;
     return true;
   });
   const keepIds = new Set(filteredNodes.map(n => n.id));
   const filteredEdges = edges.filter(e => keepIds.has(e.from) && keepIds.has(e.to));
+  const nodeById = Object.fromEntries(filteredNodes.map(n => [n.id, n]));
 
   const edgeStyle = k => {
-    if (k === 'contradictory') return 'stroke="#c94d16" stroke-width="2"';
-    if (k === 'documented') return 'stroke="#477e9d" stroke-width="2"';
+    if (k === 'contradictory') return 'stroke="#c94d16" stroke-width="2.2"';
+    if (k === 'documented') return 'stroke="#477e9d" stroke-width="2.2"';
     if (k === 'hypothesis') return 'stroke="#c94d16" stroke-width="1.8" stroke-dasharray="5 4"';
-    return 'stroke="#9aa8b4" stroke-width="1.4"';
-  };
-  const nodeColor = t => {
-    if (t === 'Investigated Claim') return { fill: '#f8efe6', stroke: '#c94d16' };
-    if (t === 'Technical Incident') return { fill: '#e4edf2', stroke: '#477e9d' };
-    if (t === 'Unresolved Relationship') return { fill: '#fbf0d9', stroke: '#c94d16' };
-    if (t === 'Software Version') return { fill: '#f3f5f6', stroke: '#596975' };
-    return { fill: '#ffffff', stroke: '#b5c9d4' };
+    return 'stroke="#9aa8b4" stroke-width="1.5"';
   };
 
-  const nodeById = Object.fromEntries(filteredNodes.map(n => [n.id, n]));
+  const docIcon = `<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2h7l3 3v9H3z"/><path d="M10 2v3h3"/></svg>`;
+
   return `
     <div class="canvas-shell">
       <div class="canvas-toolbar">
@@ -336,8 +458,8 @@ function renderEvidenceCanvas(c, idx) {
           <option value="all" ${graphState.relFilter === 'all' ? 'selected' : ''}>All relationships</option>
           <option value="documented" ${graphState.relFilter === 'documented' ? 'selected' : ''}>Documented (solid blue)</option>
           <option value="contradictory" ${graphState.relFilter === 'contradictory' ? 'selected' : ''}>Contradictory (orange)</option>
-          <option value="hypothesis" ${graphState.relFilter === 'hypothesis' ? 'selected' : ''}>Hypothesis (dashed)</option>
-          <option value="contextual" ${graphState.relFilter === 'contextual' ? 'selected' : ''}>Contextual (neutral)</option>
+          <option value="hypothesis" ${graphState.relFilter === 'hypothesis' ? 'selected' : ''}>Unresolved / Hypothesis (dashed)</option>
+          <option value="contextual" ${graphState.relFilter === 'contextual' ? 'selected' : ''}>Technical &amp; Scope (neutral)</option>
         </select>
         <select id="ver-filter" aria-label="Filter by software version">
           <option value="all" ${graphState.verFilter === 'all' ? 'selected' : ''}>All versions</option>
@@ -350,54 +472,239 @@ function renderEvidenceCanvas(c, idx) {
         <button class="outline" id="g-fit">Fit</button>
       </div>
       <div class="canvas-stage" id="canvas-stage">
-        <svg viewBox="0 0 680 380" style="width:100%;height:100%">
-          <g id="graph-viewport" transform="translate(${graphState.panX},${graphState.panY}) scale(${graphState.zoom})">
+        <div class="graph-viewport" id="graph-viewport" style="transform:translate(${graphState.panX}px,${graphState.panY}px) scale(${graphState.zoom})">
+          <svg class="graph-edges" viewBox="0 0 740 545">
             ${filteredEdges.map(e => {
               const a = nodeById[e.from], b = nodeById[e.to];
-              return `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" ${edgeStyle(e.kind)} />`;
-            }).join('')}
-            ${filteredNodes.map(n => {
-              const st = nodeColor(n.type);
-              const sel = graphState.selectedNode?.id === n.id;
-              const label = n.title.length > 22 ? `${n.title.slice(0, 20).trim()}…` : n.title;
+              const x1 = a.x + a.w / 2, y1 = a.y + a.h / 2;
+              const x2 = b.x + b.w / 2, y2 = b.y + b.h / 2;
+              const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+              const cx = mx, cy = Math.abs(x1 - x2) > 120 ? my - 22 : my;
+              const lblW = Math.max(90, e.label.length * 5.6 + 14);
               return `
-                <g class="canvas-node" data-gnode="${esc(n.id)}" transform="translate(${n.x - 88},${n.y - 26})">
-                  <rect width="176" height="52" rx="5" fill="${st.fill}" stroke="${sel ? '#17283b' : st.stroke}" stroke-width="${sel ? '2.4' : '1.3'}"/>
-                  <text x="88" y="18" text-anchor="middle" font-size="9.5" font-weight="700" fill="#596975">${esc(n.type.toUpperCase())}</text>
-                  <text x="88" y="36" text-anchor="middle" font-size="11.5" font-weight="700" fill="#17283b">${esc(label)}</text>
-                </g>`;
+                <path d="M${x1},${y1} Q${cx},${cy} ${x2},${y2}" fill="none" ${edgeStyle(e.kind)}/>
+                <rect x="${(cx - lblW / 2).toFixed(1)}" y="${(cy - 9).toFixed(1)}" width="${lblW.toFixed(1)}" height="18" rx="9" fill="#fdfaf6" stroke="#d9dfe1" stroke-width="1"/>
+                <text x="${cx.toFixed(1)}" y="${(cy + 3.5).toFixed(1)}" text-anchor="middle" class="edge-pill">${esc(e.label)}</text>`;
             }).join('')}
-          </g>
-        </svg>
+          </svg>
+          ${filteredNodes.map(n => {
+            const sel = graphState.selectedNode?.id === n.id;
+            const excerpt = n.excerpt.length > 105 ? n.excerpt.slice(0, 102).trim() + '…' : n.excerpt;
+            return `
+              <div class="node-artifact canvas-node ${n.cls} ${sel ? 'selected' : ''}" data-gnode="${esc(n.id)}" style="left:${n.x}px;top:${n.y}px;width:${n.w}px">
+                <div class="node-head">
+                  <span style="display:inline-flex;align-items:center;gap:4px">${n.docId ? docIcon : ''}${esc(n.type)}</span>
+                  <span>${esc(n.date || '')}</span>
+                </div>
+                <div class="node-title">${esc(n.title)}</div>
+                <div class="node-excerpt">${esc(excerpt)}</div>
+                <div class="node-meta">
+                  <span>${esc(n.docId || n.ver || '')}</span>
+                  <span>${n.verified ? '<b style="color:var(--green)">Verified</b>' : (n.docId ? 'Cited' : 'Boundary')}</span>
+                </div>
+              </div>`;
+          }).join('')}
+        </div>
       </div>
     </div>`;
 }
 
 const C1_WALKTHROUGH_STEPS = [
-  { label: '1. Discrepancy', title: 'Reported non-zero trading positions across two branches', body: 'Operational records document unexplained non-zero trading positions at Branch 106129 (+186.73 in Feb 2008) and FAD 138824 (23.97 in Sep 2010), triggering the question of user error versus software defect.', doc: 'POL00001313', quote: 'Trading position: +186.73' },
-  { label: '2. 2008 T80', title: '2008 Legacy Horizon T80 incident (POL00001313)', body: 'PEAK PC0154358 attributes Branch 106129 to known software problem PC0153498, updates defect cause to 14: Development - Code, and closes as Advice after Investigation.', doc: 'POL00001313', quote: 'known software problem (PC0153498)' },
-  { label: '3. 2010 HNG-X', title: '2010 Horizon Online HNG-X 01.00 incident (POL00028898)', body: 'PEAK PC0204765 records MSG31318 on office rollover, notes prior call PC0204537 was closed without investigation, and cites KEL wrightm33145J (Cancel button during stock unit rollover).', doc: 'POL00028898', quote: 'there is a known problem with the use of the Cancel button during stock unit rollover.' },
-  { label: '4. Symptoms', title: 'Software-related accounting symptoms & correction required', body: 'Both technical records link the non-zero trading positions to software defects and explicitly note that branch accounts required correction.', doc: 'POL00028898', quote: 'the branch accounts will need to be corrected.' },
-  { label: '5. Map-Reduce Loss', title: 'What original chunk-wise Map-Reduce (Arm C) lost', body: 'Chunk 0 omitted +186.73; Chunk 4 omitted 23.97 and the account-correction directive; five other chunks emitted NONE absence statements, causing the reducer to falsely output INSUFFICIENT_CORPUS.', doc: null, quote: null },
-  { label: '6. Assessment', title: 'Full-Context Savant evidence assessment', body: 'Full-context Savant connected both releases in one 2.26M-token pass, establishing that a user-error-only explanation is CONTRADICTED by contemporaneous PEAK records.', doc: 'POL00001313', quote: 'Category 95 -- Final -- Advice after Investigation' },
-  { label: '7. Unproven', title: 'What remains unproven (strict epistemic boundary)', body: 'Shared accounting symptoms do NOT prove identical underlying code defects between T80 and HNG-X, and PEAK attribution does NOT establish independent branch-ledger causation (INDIVIDUAL_CAUSATION_ESTABLISHED = UNKNOWN).', doc: null, quote: null },
+  {
+    ch: 'Chapter 1 · The discrepancy',
+    title: 'Two unexplained trading position discrepancies, two years apart',
+    body: 'Operational records report unexplained non-zero trading positions at Branch 106129 (+186.73 in Feb 2008) and FAD 138824 (23.97 in Sep 2010). The core investigative question: are these explained solely by branch/user error, or do contemporaneous technical records document software defects?',
+    takeaway: 'Comparing isolated incidents across a 434-record corpus requires connecting Legacy Horizon (T80) and Horizon Online (HNG-X).',
+  },
+  {
+    ch: 'Chapter 2 · The 2008 record',
+    title: 'Legacy Horizon T80 links Branch 106129 to PC0153498',
+    body: 'PEAK PC0154358 in POL00001313 records that Branch 106129 appears to have been affected by a known software problem (PC0153498), updates the defect cause to 14: Development - Code, and closes the call as Advice after Investigation.',
+    takeaway: 'The 2008 record directly contradicts a user-error-only explanation.',
+    doc: 'POL00001313',
+  },
+  {
+    ch: 'Chapter 3 · The 2010 record',
+    title: 'Horizon Online HNG-X 01.00 documents rollover bug & account correction',
+    body: 'PEAK PC0204765 in POL00028898 documents MSG31318 on office rollover, notes prior call PC0204537 was closed without investigation, cites KEL wrightm33145J (Cancel button during stock unit rollover), and states that branch accounts will need to be corrected.',
+    takeaway: 'Both 2008 and 2010 records document software-related accounting discrepancies.',
+    doc: 'POL00028898',
+  },
+  {
+    ch: 'Chapter 4 · Connect the evidence',
+    title: 'Shared accounting symptoms across two releases — with strict limits',
+    body: 'Bringing POL00001313 (2008) and POL00028898 (2010) into one canvas reveals recurring non-zero trading position symptoms across T80 and HNG-X 01.00, while keeping their distinct defect identifiers separate.',
+    takeaway: 'Recurring symptoms are documented; identical underlying code root cause is not assumed.',
+  },
+  {
+    ch: 'Chapter 5 · What context compression lost',
+    title: 'Audited trace: Full-Context Savant vs Original Map-Reduce (Arm C)',
+    body: 'In the audited C1 trace, original chunk-wise Map-Reduce preserved 14 chunk mentions but omitted +186.73 (Chunk 0) and 23.97 + the account-correction directive (Chunk 4), while 5 chunks emitted NONE absence statements — causing the reducer to falsely conclude INSUFFICIENT_CORPUS.',
+    takeaway: 'Global 2.26M-token context preserved the exact cross-document evidence without lossy intermediate compression.',
+  },
+  {
+    ch: 'Chapter 6 · Evidence assessment',
+    title: 'Supported technical findings alongside explicit epistemic boundaries',
+    body: 'Under Blindspot’s 7-dimensional epistemic framework, software defect existence, potential accounting impact, and actual accounting impact are SUPPORTED — contradicting user-error-only claims.',
+    takeaway: 'Verified verbatim spans ground every supported dimension.',
+  },
+  {
+    ch: 'Chapter 7 · What remains unknown',
+    title: 'Defect continuity and individual financial causation remain unproven',
+    body: 'Contemporaneous PEAK records do not prove that T80 (PC0153498) and HNG-X (wrightm33145J) share the exact same underlying code bug, nor do they establish individual branch-ledger causation without independent ARQ/audit reconstruction.',
+    takeaway: 'Blindspot refuses unsupported causal leaps (INDIVIDUAL_CAUSATION_ESTABLISHED = UNKNOWN).',
+  },
 ];
+
+function renderWalkthroughVisual(stepIdx) {
+  const audit = (RECORDED && RECORDED.c1_flagship_audit) || {};
+  const armA = audit.arm_A_C1 || {};
+  const armCRed = audit.arm_C_reduce_C1 || {};
+  const mapMentions = audit.arm_C_map_mentions_of_POL00001313_or_POL00028898 || [];
+
+  if (stepIdx === 0) {
+    return `
+      <div class="wt-trace-grid">
+        <div class="wt-trace-col">
+          <span class="tag blue-tag">Feb 2008 · Legacy Horizon T80</span>
+          <h4 style="margin:8px 0 4px">Branch 106129</h4>
+          <div style="font:24px var(--serif);color:var(--orange);margin:4px 0">+186.73</div>
+          <p class="muted" style="margin:0;font-size:12px">Non-zero trading position &amp; receipts/payments mismatch reported in PEAK PC0154358.</p>
+        </div>
+        <div class="wt-trace-col">
+          <span class="tag blue-tag">Sep 2010 · Horizon Online HNG-X 01.00</span>
+          <h4 style="margin:8px 0 4px">FAD 138824</h4>
+          <div style="font:24px var(--serif);color:var(--orange);margin:4px 0">23.97</div>
+          <p class="muted" style="margin:0;font-size:12px">Discrepancy after office rollover (MSG31318) following prior closed call PC0204537.</p>
+        </div>
+      </div>`;
+  }
+  if (stepIdx === 1) {
+    return `
+      <div class="wt-trace-col" style="border-left:3px solid var(--blue)">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong>POL00001313 · PEAK PC0154358 (18-Feb-2008)</strong>
+          <span class="tag verified">Verified Span</span>
+        </div>
+        <p style="font-family:var(--serif);font-size:14.5px;line-height:1.65">
+          "Branch 106129 ... <mark>Trading position: +186.73</mark> ... appears to have been affected by a <mark>known software problem (PC0153498)</mark> which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy."
+        </p>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+          <small>Defect cause: 14: Development - Code · Advice after Investigation</small>
+          <button class="outline" style="padding:4px 9px;font-size:12px" data-docid="POL00001313">Open in reader →</button>
+        </div>
+      </div>`;
+  }
+  if (stepIdx === 2) {
+    return `
+      <div class="wt-trace-col" style="border-left:3px solid var(--orange)">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong>POL00028898 · PEAK PC0204765 (Sep 2010)</strong>
+          <span class="tag verified">Verified Span</span>
+        </div>
+        <p style="font-family:var(--serif);font-size:14.5px;line-height:1.65">
+          "...<mark>there is a known problem with the use of the Cancel button during stock unit rollover.</mark> ... <mark>the branch accounts will need to be corrected.</mark>"
+        </p>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+          <small>Cites KEL wrightm33145J · HNG-X 01.00</small>
+          <button class="outline" style="padding:4px 9px;font-size:12px" data-docid="POL00028898">Open in reader →</button>
+        </div>
+      </div>`;
+  }
+  if (stepIdx === 3) {
+    return `
+      <svg viewBox="0 0 460 190" style="width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:4px">
+        <rect x="16" y="24" width="160" height="68" rx="5" fill="#e4edf2" stroke="#477e9d"/>
+        <text x="96" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#17283b">2008 · POL00001313</text>
+        <text x="96" y="66" text-anchor="middle" font-size="10" fill="#596975">T80 · PC0153498 (+186.73)</text>
+        <rect x="284" y="24" width="160" height="68" rx="5" fill="#f8efe6" stroke="#c94d16"/>
+        <text x="364" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#17283b">2010 · POL00028898</text>
+        <text x="364" y="66" text-anchor="middle" font-size="10" fill="#596975">HNG-X · wrightm33145J (23.97)</text>
+        <path d="M176,58 Q230,22 284,58" fill="none" stroke="#477e9d" stroke-width="2"/>
+        <text x="230" y="34" text-anchor="middle" font-size="9.5" font-weight="700" fill="#477e9d">Similar RPM / rollover symptoms</text>
+        <rect x="115" y="122" width="230" height="46" rx="5" fill="#fcf7f2" stroke="#c94d16" stroke-dasharray="4 3"/>
+        <text x="230" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#17283b">Same underlying code defect?</text>
+        <text x="230" y="158" text-anchor="middle" font-size="9.5" fill="#596975">Not proven by symptom overlap alone</text>
+      </svg>`;
+  }
+  if (stepIdx === 4) {
+    const missingList = (armCRed.missing_evidence || []).map(m => `<li>${esc(m)}</li>`).join('');
+    return `
+      <div class="wt-trace-grid">
+        <div class="wt-trace-col" style="border-top:3px solid var(--orange)">
+          <span class="tag amber">Full-Context Savant (Arm A)</span>
+          <div style="margin:8px 0"><strong>Status:</strong> <span class="tag warn">${esc(armA.final_epistemic_status || 'CONTRADICTED')}</span></div>
+          <p class="muted" style="font-size:12px">Read all 434 records (2.26M tokens) together; retained +186.73, 23.97, PC0153498, KEL wrightm33145J, and branch account correction.</p>
+        </div>
+        <div class="wt-trace-col" style="border-top:3px solid var(--blue)">
+          <span class="tag blue-tag">Original Map-Reduce (Arm C)</span>
+          <div style="margin:8px 0"><strong>Status:</strong> <span class="tag warn">${esc(armCRed.final_epistemic_status || 'INSUFFICIENT_CORPUS')}</span></div>
+          <p class="muted" style="font-size:12px">Processed ${mapMentions.length} mentions across chunks, omitted amounts/directives, and aggregated local absence into false missing-evidence claims:</p>
+          <ul class="clean" style="font-size:11.5px;margin:4px 0">${missingList}</ul>
+        </div>
+      </div>`;
+  }
+  if (stepIdx === 5) {
+    return `
+      <div class="wt-trace-col">
+        <strong style="display:block;margin-bottom:10px">Audited 7-Dimensional Epistemic Profile (C1)</strong>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:8px;font-size:12.5px">
+          <span>Software defect established</span><span class="tag verified">SUPPORTED</span>
+          <span>Potential accounting impact</span><span class="tag verified">SUPPORTED</span>
+          <span>Actual accounting impact</span><span class="tag verified">SUPPORTED</span>
+          <span>Control documented / operated</span><span class="tag">NOT_APPLICABLE</span>
+          <span>Individual causation established</span><span class="tag amber">UNKNOWN</span>
+          <span>Evidence sufficiency</span><span class="tag verified">SUPPORTED</span>
+        </div>
+      </div>`;
+  }
+  return `
+    <div class="wt-trace-grid">
+      <div class="wt-trace-col" style="border:1.5px dashed var(--orange)">
+        <span class="tag amber">Unproven Boundary 1</span>
+        <h4 style="margin:8px 0 4px">Code Continuity</h4>
+        <p class="muted" style="font-size:12px;margin:0">PC0153498 (T80) and KEL wrightm33145J (HNG-X) exhibit similar accounting symptoms, but closed PEAK logs do not prove an identical code defect.</p>
+      </div>
+      <div class="wt-trace-col" style="border:1.5px dashed var(--orange)">
+        <span class="tag amber">Unproven Boundary 2</span>
+        <h4 style="margin:8px 0 4px">Individual Causation</h4>
+        <p class="muted" style="font-size:12px;margin:0">INDIVIDUAL_CAUSATION_ESTABLISHED remains UNKNOWN without independent branch-ledger and ARQ transaction audit reconstruction.</p>
+      </div>
+    </div>`;
+}
 
 function renderC1Walkthrough() {
   const st = C1_WALKTHROUGH_STEPS[wtStep];
+  const pct = Math.round(((wtStep + 1) / C1_WALKTHROUGH_STEPS.length) * 100);
   return `
-    <div class="walkthrough">
-      <div class="wt-steps">
-        ${C1_WALKTHROUGH_STEPS.map((s, i) => `<button class="wt-step-btn ${i === wtStep ? 'active' : ''}" data-wt="${i}">${esc(s.label)}</button>`).join('')}
+    <div class="walkthrough ${wtPresentMode ? 'presentation-mode' : ''}">
+      <div class="wt-topbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <small style="font-weight:700;color:var(--orange)">CHAPTER ${wtStep + 1} OF ${C1_WALKTHROUGH_STEPS.length}</small>
+          <div class="wt-progress"><i style="width:${pct}%"></i></div>
+          <div class="wt-dots">
+            ${C1_WALKTHROUGH_STEPS.map((_, i) => `<button class="wt-dot ${i === wtStep ? 'active' : ''}" data-wt="${i}" title="Chapter ${i + 1}">${i + 1}</button>`).join('')}
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <button class="outline" id="wt-replay" style="padding:5px 10px;font-size:12px">Replay</button>
+          <button class="outline" id="wt-present" style="padding:5px 10px;font-size:12px">${wtPresentMode ? 'Exit presentation' : 'Presentation mode'}</button>
+          <button class="outline" id="wt-exit" style="padding:5px 10px;font-size:12px">Exit to graph</button>
+        </div>
       </div>
-      <div class="wt-stage">
-        <small>STEP ${wtStep + 1} OF ${C1_WALKTHROUGH_STEPS.length} · FLAGSHIP GUIDED INVESTIGATION</small>
-        <h3 style="margin-top:6px">${esc(st.title)}</h3>
-        <p>${esc(st.body)}</p>
-        ${st.quote ? `<div class="notice"><strong>Verified Excerpt (${esc(st.doc)}):</strong> "${esc(st.quote)}" <button class="outline" style="margin-left:8px;padding:4px 8px" data-docid="${esc(st.doc)}">Open in reader →</button></div>` : ''}
-        <div style="display:flex;justify-content:space-between;margin-top:14px">
-          <button class="outline" id="wt-prev" ${wtStep === 0 ? 'disabled' : ''}>← Previous</button>
-          <button class="primary" id="wt-next" ${wtStep === C1_WALKTHROUGH_STEPS.length - 1 ? 'disabled' : ''}>Next step →</button>
+      <div class="wt-split">
+        <div>
+          <div class="eyebrow" style="margin-bottom:6px">${esc(st.ch)}</div>
+          <h3 style="margin-top:0">${esc(st.title)}</h3>
+          <p>${esc(st.body)}</p>
+          <div class="notice">${esc(st.takeaway)}</div>
+          <div style="display:flex;gap:10px;margin-top:16px">
+            <button class="outline" id="wt-prev" ${wtStep === 0 ? 'disabled' : ''}>← Previous</button>
+            <button class="primary" id="wt-next" ${wtStep === C1_WALKTHROUGH_STEPS.length - 1 ? 'disabled' : ''}>Next chapter →</button>
+          </div>
+        </div>
+        <div class="wt-visual">
+          ${renderWalkthroughVisual(wtStep)}
         </div>
       </div>
     </div>`;
@@ -559,6 +866,40 @@ async function ensureDocLoaded(docId, jumpOffset = -1, jumpLen = 0) {
   }
 }
 
+function segmentArchivalText(srcText) {
+  const sections = [];
+  const headerRx = /(?:^|\n)(===\s*DOCUMENT[^\n]+===|\d{1,2}[/-](?:\d{1,2}|[A-Za-z]{3})[/-]\d{2,4}(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?|Date:\s*[^\n]+|Subject:\s*[^\n]+|Category\s+\d+[^\n]*)/g;
+  const cuts = [0];
+  const labels = ['Header / Record Start'];
+  let m;
+  while ((m = headerRx.exec(srcText)) !== null) {
+    const pos = m.index + (m[0].startsWith('\n') ? 1 : 0);
+    if (pos - cuts[cuts.length - 1] > 40) {
+      cuts.push(pos);
+      labels.push(m[1].replace(/^===\s*|\s*===$/g, '').trim().slice(0, 44));
+    }
+  }
+  // If few timestamp headers found, split long text into readable ~550-char blocks at spaces
+  if (cuts.length <= 2 && srcText.length > 750) {
+    cuts.length = 1;
+    labels.length = 1;
+    let cursor = 0;
+    while (cursor + 550 < srcText.length) {
+      let sp = srcText.indexOf(' ', cursor + 520);
+      if (sp === -1 || sp > cursor + 660) sp = cursor + 550;
+      cuts.push(sp + 1);
+      labels.push(`Passage ${cuts.length}`);
+      cursor = sp + 1;
+    }
+  }
+  for (let i = 0; i < cuts.length; i++) {
+    const start = cuts[i];
+    const end = i + 1 < cuts.length ? cuts[i + 1] : srcText.length;
+    sections.push({ idx: i, start, end, label: labels[i], text: srcText.slice(start, end) });
+  }
+  return sections;
+}
+
 function documents() {
   const docList = getCitedDocsForActiveDataset();
   if (!activeDocId && docList.length) activeDocId = docList[0].id;
@@ -569,31 +910,57 @@ function documents() {
   const spans = entry.spans || [];
   const meta = (activeDocData && activeDocData.meta) || {};
   let bodyHtml = '<p class="muted">Loading exact original source document...</p>';
+  let outlineSections = [];
 
   if (activeDocData && activeDocData.id === activeDocId) {
     const srcText = docReadingMode === 'raw' ? (activeDocData.raw || activeDocData.norm || '') : (activeDocData.norm || '');
     const off = (activeDocData._jumpOffset >= 0) ? activeDocData._jumpOffset : (spans[activeSpanIdx]?.offset_norm ?? -1);
     const len = (activeDocData._jumpLen > 0) ? activeDocData._jumpLen : (spans[activeSpanIdx]?.length ?? 0);
-    let highlighted = '';
-    if (docSearchQuery.trim()) {
-      const rx = new RegExp(docSearchQuery.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
-      highlighted = esc(srcText).replace(rx, m => `<mark>${m}</mark>`);
-    } else if (docReadingMode === 'formatted' && off >= 0 && len > 0) {
-      highlighted = `${esc(srcText.slice(0, off))}<mark>${esc(srcText.slice(off, off + len))}</mark>${esc(srcText.slice(off + len))}`;
+
+    if (docReadingMode === 'raw') {
+      const rawHtml = docSearchQuery.trim()
+        ? esc(srcText).replace(new RegExp(docSearchQuery.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => `<mark>${m}</mark>`)
+        : esc(srcText);
+      bodyHtml = `<div class="reader-raw">${rawHtml}</div>`;
     } else {
-      highlighted = esc(srcText);
+      outlineSections = segmentArchivalText(srcText);
+      bodyHtml = `<div class="reader-prose">${outlineSections.map(sec => {
+        let segHtml = '';
+        if (docSearchQuery.trim()) {
+          const rx = new RegExp(docSearchQuery.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+          segHtml = esc(sec.text).replace(rx, m => `<mark>${m}</mark>`);
+        } else if (off >= 0 && len > 0 && off < sec.end && (off + len) > sec.start) {
+          const rs = Math.max(0, off - sec.start);
+          const re = Math.min(sec.text.length, (off + len) - sec.start);
+          segHtml = `${esc(sec.text.slice(0, rs))}<mark id="active-span">${esc(sec.text.slice(rs, re))}<span class="margin-badge">${activeSpanIdx + 1}</span></mark>${esc(sec.text.slice(re))}`;
+        } else {
+          segHtml = esc(sec.text);
+        }
+        return `
+          <section class="reader-section" id="rsec-${sec.idx}">
+            <div class="reader-section-head">
+              <span>${esc(sec.label)}</span>
+              <span>chars ${sec.start.toLocaleString()}–${sec.end.toLocaleString()}</span>
+            </div>
+            <div>${segHtml}</div>
+          </section>`;
+      }).join('')}</div>`;
     }
-    bodyHtml = docReadingMode === 'formatted'
-      ? `<div class="reader-prose">${highlighted}</div>`
-      : `<div class="reader-raw">${highlighted}</div>`;
   }
 
   return `
     <div class="eyebrow">Horizon / Archival source reader</div>
-    <div class="workspace">
-      <aside class="rail">
+    <div class="reader-layout">
+      <aside class="reader-outline">
+        <small>DOCUMENT OUTLINE</small>
+        <div style="margin:6px 0 12px;max-height:220px;overflow-y:auto">
+          ${outlineSections.map(s => `<button data-scroll-sec="rsec-${s.idx}">${esc(s.label)}</button>`).join('') || '<small class="muted">Raw source mode</small>'}
+        </div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:10px 0">
         <small>CITED &amp; RELATED RECORDS</small>
-        ${docList.map(doc => `<button data-docid="${esc(doc.id)}" class="${doc.id === activeDocId ? 'active' : ''}">${esc(doc.id)}<br><small>${doc.spans.length} verified span(s)</small></button>`).join('')}
+        <div style="margin-top:6px;max-height:280px;overflow-y:auto">
+          ${docList.map(doc => `<button data-docid="${esc(doc.id)}" class="${doc.id === activeDocId ? 'active' : ''}" style="font-weight:${doc.id === activeDocId ? '700' : '400'};background:${doc.id === activeDocId ? 'var(--blue-light)' : 'transparent'}">${esc(doc.id)} <small class="muted">(${doc.spans.length})</small></button>`).join('')}
+        </div>
       </aside>
       <article class="reader-shell">
         <small>${esc((meta.detected_years || meta.years || []).join(', ') || 'Pre-2016')} · ${meta.o200k_tokens ? `${meta.o200k_tokens.toLocaleString('en-US')} tokens` : 'Original source'}</small>
@@ -618,8 +985,10 @@ function documents() {
         </div>
         ${copyFeedback ? `<small style="color:var(--green)">${esc(copyFeedback)}</small>` : ''}
         <hr>
-        <small>MARGIN ANNOTATIONS</small>
-        ${spans.map((s, i) => `<div class="margin-note"><strong>Span ${i + 1} (offset ${s.offset_norm}):</strong> "${esc((s.matched_text || '').slice(0, 90))}..."</div>`).join('') || '<p class="muted" style="font-size:12.5px">No verified model quotes attached to this record.</p>'}
+        <small>NUMBERED MARGIN ANNOTATIONS</small>
+        <div style="margin-top:8px">
+          ${spans.map((s, i) => `<button class="margin-note" style="width:100%;text-align:left" data-jump-span="${i}"><strong>[${i + 1}] Offset ${s.offset_norm}:</strong> "${esc((s.matched_text || '').slice(0, 88))}..."</button>`).join('') || '<p class="muted" style="font-size:12.5px">No verified model quotes attached to this record.</p>'}
+        </div>
       </aside>
     </div>`;
 }
@@ -830,7 +1199,7 @@ function render(v) {
   if (openWt) openWt.onclick = () => { selectedCase = 0; workspaceTab = 'walkthrough'; navigate('workspace'); };
 
   const tip = document.querySelector('#atlas-tooltip');
-  document.querySelectorAll('.atlas-rect').forEach(r => {
+  document.querySelectorAll('.atlas-mark').forEach(r => {
     r.onmouseenter = ev => {
       if (!tip) return;
       tip.style.display = 'block';
@@ -839,6 +1208,9 @@ function render(v) {
     r.onmousemove = ev => { if (tip) { tip.style.left = (ev.clientX + 12) + 'px'; tip.style.top = (ev.clientY + 12) + 'px'; } };
     r.onmouseleave = () => { if (tip) tip.style.display = 'none'; };
     r.onclick = () => { activeDocId = r.dataset.atlasId; activeSpanIdx = 0; ensureDocLoaded(activeDocId); };
+  });
+  document.querySelectorAll('[data-open-doc]').forEach(el => {
+    el.onclick = () => { activeDocId = el.dataset.openDoc; activeSpanIdx = 0; ensureDocLoaded(activeDocId); };
   });
 
   // Workspace Canvas pan/zoom/filters
@@ -861,7 +1233,7 @@ function render(v) {
   if (stage) {
     let dragging = false, sx = 0, sy = 0;
     stage.onmousedown = e => { if (e.target.closest('.canvas-node')) return; dragging = true; sx = e.clientX - graphState.panX; sy = e.clientY - graphState.panY; };
-    window.onmousemove = e => { if (!dragging) return; graphState.panX = e.clientX - sx; graphState.panY = e.clientY - sy; const vp = document.querySelector('#graph-viewport'); if (vp) vp.setAttribute('transform', `translate(${graphState.panX},${graphState.panY}) scale(${graphState.zoom})`); };
+    window.onmousemove = e => { if (!dragging) return; graphState.panX = e.clientX - sx; graphState.panY = e.clientY - sy; const vp = document.querySelector('#graph-viewport'); if (vp) vp.style.transform = `translate(${graphState.panX}px,${graphState.panY}px) scale(${graphState.zoom})`; };
     window.onmouseup = () => { dragging = false; };
   }
   document.querySelectorAll('.canvas-node').forEach(g => {
@@ -876,8 +1248,22 @@ function render(v) {
   // Walkthrough controls
   const wtPrev = document.querySelector('#wt-prev');
   const wtNext = document.querySelector('#wt-next');
+  const wtRep = document.querySelector('#wt-replay');
+  const wtPres = document.querySelector('#wt-present');
+  const wtExit = document.querySelector('#wt-exit');
   if (wtPrev) wtPrev.onclick = () => { wtStep = Math.max(0, wtStep - 1); render('workspace'); };
   if (wtNext) wtNext.onclick = () => { wtStep = Math.min(C1_WALKTHROUGH_STEPS.length - 1, wtStep + 1); render('workspace'); };
+  if (wtRep) wtRep.onclick = () => { wtStep = 0; render('workspace'); };
+  if (wtPres) wtPres.onclick = () => { wtPresentMode = !wtPresentMode; render('workspace'); };
+  if (wtExit) wtExit.onclick = () => { wtPresentMode = false; workspaceTab = 'graph'; render('workspace'); };
+
+  // Document reader controls
+  document.querySelectorAll('[data-scroll-sec]').forEach(btn => {
+    btn.onclick = () => { const el = document.getElementById(btn.dataset.scrollSec); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  });
+  document.querySelectorAll('[data-jump-span]').forEach(btn => {
+    btn.onclick = () => { activeSpanIdx = Number(btn.dataset.jumpSpan); activeDocData._jumpOffset = -1; render('documents'); const mk = document.querySelector('#active-span'); if (mk) mk.scrollIntoView({ block: 'center' }); };
+  });
 
   // Document reader controls
   const mFmt = document.querySelector('#mode-formatted');
