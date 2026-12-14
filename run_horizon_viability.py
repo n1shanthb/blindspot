@@ -9,7 +9,7 @@ from blindspot.ingest import count_tokens, ID_PAT
 from blindspot.reasoning_prompts import obj, array, STRING, enum, validate_schema
 from run_reasoning_diagnostics import frozen_docs, lexical
 
-from passage_resolution import resolve_id
+from passage_resolution import resolve_id, validate_discovery
 recovery="--recovery" in sys.argv
 ROOT=Path("diagnostic-results")
 OUT=ROOT/"horizon-viability-run-v1"
@@ -161,13 +161,13 @@ def discover(item):
     arm,i,ids=item
     data,r=invoke(f"{arm}_discover_{i:02d}",prefix+render(ids)+suffix,DISC,24000 if recovery else 12000)
     accepted=[];bad=[]
-    if data:
+    if data and recovery:
+        accepted,bad,issues=validate_discovery(data,qids,set(ids),index)
+        save(f"{arm}_coverage_audit.json",dict(issues=issues,reported=data["coverage"]))
+    elif data:
         seen=Counter(x["question_id"] for x in data["coverage"])
         allowed=set(ids)
         for row in data["passages"]:
-            if recovery:
-                resolved=resolve_id(row["passage_id"],allowed,index)
-                if resolved: row=dict(row,passage_id=resolved)
             if row["question_id"] in qids and row["passage_id"] in allowed and seen[row["question_id"]]==1:
                 accepted.append(row)
             else:bad.append(row)
