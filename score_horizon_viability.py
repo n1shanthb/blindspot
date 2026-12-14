@@ -6,6 +6,7 @@ OUT=R/"horizon-viability-run-v1"
 if "--recovery" in sys.argv: OUT=R/"horizon-recovery-high-v1"
 if "--reconcile-saved" in sys.argv: OUT=R/"horizon-coverage-replay-v1"
 if "--extended-output" in sys.argv: OUT=R/"horizon-coverage-replay-32k"
+if "--typed" in sys.argv: OUT=R/"horizon-typed-relations-v1"
 def read(path):return json.loads(path.read_text(encoding="utf8"))
 cases=read(R/"horizon-viability-reference-v1.json")["cases"]
 index=read(OUT/"source-index.json")
