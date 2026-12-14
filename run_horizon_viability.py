@@ -10,10 +10,15 @@ from blindspot.reasoning_prompts import obj, array, STRING, enum, validate_schem
 from run_reasoning_diagnostics import frozen_docs, lexical
 
 from passage_resolution import resolve_id, validate_discovery
-recovery="--recovery" in sys.argv
+replay="--reconcile-saved" in sys.argv
+recovery=replay or "--recovery" in sys.argv
 ROOT=Path("diagnostic-results")
 OUT=ROOT/"horizon-viability-run-v1"
 if recovery: OUT=ROOT/"horizon-recovery-high-v1"
+if replay:
+    source_run=OUT
+    source_plan=json.loads((source_run/"recovery-plan.json").read_text(encoding="utf8"))
+    OUT=ROOT/"horizon-coverage-replay-v1"
 reference=ROOT/"horizon-viability-reference-v1.json"
 protocol=ROOT/"horizon-viability-protocol-v1.md"
 gate=json.loads((ROOT/"horizon-viability-budget-gate-v1.json").read_text())
@@ -79,29 +84,35 @@ def rank(terms,keys,query,top):
                   for t in query if c[t])
         if score:scores.append((score,key))
     return [k for _,k in sorted(scores,key=lambda x:(-x[0],x[1]))[:top]]
-doc_keys=list(docs)
-doc_terms=[Counter(lexical(docs[k]["raw"])) for k in doc_keys]
-pids=list(index)
-passage_terms=[Counter(lexical(index[p][3])) for p in pids]
-pools=[]
-for q in questions:
-    query=set(lexical(q["question"]))
-    ds=rank(doc_terms,doc_keys,query,64)
-    ps=list(dict.fromkeys(index[p][0] for p in rank(passage_terms,pids,query,128)))
-    fuse=Counter()
-    for seq in (ds,ps):
-        for i,k in enumerate(seq):fuse[k]+=1/(61+i)
-    initial=sorted(fuse,key=lambda k:(-fuse[k],k))[:8]
-    refs={term for k in initial for m in ID_PAT.finditer(docs[k]["raw"]) for term in lexical(m.group()) if any(x.isdigit() for x in term)}
-    expanded=[k for k in rank(doc_terms,doc_keys,refs,32) if k not in initial][:8]
-    pools.append(initial+expanded)
-selected=set()
-for i in range(16):
-    for pool in pools:
-        if i<len(pool):
-            proposed=selected|{pool[i]}
-            if count_tokens(prefix+suffix+render(p for k in docs if k in proposed for p in by_doc[k]))<=600000:
-                selected=proposed
+if replay:
+    selected=set(source_plan["documents"])
+    pids=list(index)
+    assert source_plan["questions"]==questions
+    assert json.loads((source_run/"source-index.json").read_text(encoding="utf8"))=={k:list(v) for k,v in index.items()}
+else:
+    doc_keys=list(docs)
+    doc_terms=[Counter(lexical(docs[k]["raw"])) for k in doc_keys]
+    pids=list(index)
+    passage_terms=[Counter(lexical(index[p][3])) for p in pids]
+    pools=[]
+    for q in questions:
+        query=set(lexical(q["question"]))
+        ds=rank(doc_terms,doc_keys,query,64)
+        ps=list(dict.fromkeys(index[p][0] for p in rank(passage_terms,pids,query,128)))
+        fuse=Counter()
+        for seq in (ds,ps):
+            for i,k in enumerate(seq):fuse[k]+=1/(61+i)
+        initial=sorted(fuse,key=lambda k:(-fuse[k],k))[:8]
+        refs={term for k in initial for m in ID_PAT.finditer(docs[k]["raw"]) for term in lexical(m.group()) if any(x.isdigit() for x in term)}
+        expanded=[k for k in rank(doc_terms,doc_keys,refs,32) if k not in initial][:8]
+        pools.append(initial+expanded)
+    selected=set()
+    for i in range(16):
+        for pool in pools:
+            if i<len(pool):
+                proposed=selected|{pool[i]}
+                if count_tokens(prefix+suffix+render(p for k in docs if k in proposed for p in by_doc[k]))<=600000:
+                    selected=proposed
 retrieved=[p for k in docs if k in selected for p in by_doc[k]]
 groups=[]; batch=[]
 for ids in by_doc.values():
@@ -123,26 +134,51 @@ if recovery:
 calls=sum(map(len,est.values()))+(2 if recovery else 3)
 output=72000 if recovery else (calls-3)*12000+18000
 total=sum(sum(x) for x in est.values())+(128000 if recovery else 192000)
-print("PREFLIGHT",est,calls,total,output,flush=True)
+if not replay: print("PREFLIGHT",est,calls,total,output,flush=True)
 assert calls<=30 and output<=300000 and total<=8000000 and max(x for v in est.values() for x in v)+12000<4000000
 resume = "--resume" in sys.argv
-OUT.mkdir(exist_ok=resume)
 def save(name,obj): (OUT/name).write_text(json.dumps(obj,indent=2,ensure_ascii=True),encoding="utf8")
-manifest=dict(estimates=est,calls=calls,input=total,output=output,reference=gate["reference_sha256"],protocol=gate["protocol_sha256"])
-if resume:
-    assert json.loads((OUT/"preflight.json").read_text())==manifest
-    assert json.loads((OUT/"source-index.json").read_text())=={k:list(v) for k,v in index.items()}
-else:
-    save("preflight.json",manifest)
+if replay:
+    if "--allow-api" not in sys.argv:
+        for arm, batches in plans.items():
+            raw=json.loads((source_run/f"{arm}_discover_00.json").read_text(encoding="utf8"))
+            assert raw["prompt_hash"]==source_plan["prompts"][arm]==digest((prefix+render(batches[0])+suffix).encode())
+            assert raw["status"]==raw["finish_reason"]=="completed"
+            data=json.loads(raw["output"])
+            assert validate_schema(data,obj(**DISC))
+            good,bad,issues=validate_discovery(data,qids,set(batches[0]),index)
+            print(arm,len(good),len(bad),issues)
+        sys.exit()
+    OUT.mkdir(exist_ok=False)
     save("source-index.json",index)
-if recovery:
-    save("recovery-plan.json",dict(reasoning="high", discovery_limit=24000, reconciliation_limit=12000,
-         prompts={a:digest((prefix+render(b[0])+suffix).encode()) for a,b in plans.items()},
-         documents=sorted(selected),questions=questions,stop="Skip reconciliation for empty arms. No further inference if A has no decisive anchor."))
-    if "--allow-api" not in sys.argv: sys.exit()
-key=transport.getkey()
+    save("preflight.json",dict(calls=2,input_cap=128000,output_cap=24000,
+         reference=gate["reference_sha256"],protocol=gate["protocol_sha256"],source=source_run.name))
+    key=transport.getkey()
+else:
+    OUT.mkdir(exist_ok=resume)
+    def save(name,obj): (OUT/name).write_text(json.dumps(obj,indent=2,ensure_ascii=True),encoding="utf8")
+    manifest=dict(estimates=est,calls=calls,input=total,output=output,reference=gate["reference_sha256"],protocol=gate["protocol_sha256"])
+    if resume:
+        assert json.loads((OUT/"preflight.json").read_text())==manifest
+        assert json.loads((OUT/"source-index.json").read_text())=={k:list(v) for k,v in index.items()}
+    else:
+        save("preflight.json",manifest)
+        save("source-index.json",index)
+    if recovery:
+        save("recovery-plan.json",dict(reasoning="high", discovery_limit=24000, reconciliation_limit=12000,
+             prompts={a:digest((prefix+render(b[0])+suffix).encode()) for a,b in plans.items()},
+             documents=sorted(selected),questions=questions,stop="Skip reconciliation for empty arms. No further inference if A has no decisive anchor."))
+        if "--allow-api" not in sys.argv: sys.exit()
+    key=transport.getkey()
 def invoke(label,prompt,schema,limit):
     saved=OUT/f"{label}.json"
+    if replay and "_discover_" in label:
+        raw=json.loads((source_run/saved.name).read_text(encoding="utf8"))
+        assert raw["prompt_hash"]==source_plan["prompts"][label[0]]==digest(prompt.encode())
+        assert raw["status"]==raw["finish_reason"]=="completed"
+        return json.loads(raw["output"]),raw
+    if replay:
+        assert label in {"A_reconcile","B_reconcile"} and not saved.exists()
     if resume and saved.exists():
         try:
             r=json.loads(saved.read_text(encoding="utf8"))
@@ -200,6 +236,9 @@ def run_arm(arm,batches,prior=None):
         rel,response=None,None
     else:
         rel,response=invoke(f"{arm}_reconcile",prompt,REL,12000 if recovery else 6000)
+    if replay:
+        save(f"{arm}_replay_usage.json",dict(new_requests=int(bool(response)),input_estimate=count_tokens(prompt),
+             elapsed_s=response.get("elapsed_s") if response else None,usage=response.get("usage") if response else None))
     edges=[];invalid=[]
     for edge in (rel or {}).get("relationships",[]):
         q=edge["question_id"]
