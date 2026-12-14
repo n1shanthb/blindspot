@@ -18,7 +18,9 @@ if recovery: OUT=ROOT/"horizon-recovery-high-v1"
 if replay:
     source_run=OUT
     source_plan=json.loads((source_run/"recovery-plan.json").read_text(encoding="utf8"))
-    OUT=ROOT/"horizon-coverage-replay-v1"
+    headroom="--extended-output" in sys.argv
+    OUT=ROOT/("horizon-coverage-replay-32k" if headroom else "horizon-coverage-replay-v1")
+    replay_limit=32000 if headroom else 12000
 reference=ROOT/"horizon-viability-reference-v1.json"
 protocol=ROOT/"horizon-viability-protocol-v1.md"
 gate=json.loads((ROOT/"horizon-viability-budget-gate-v1.json").read_text())
@@ -151,7 +153,7 @@ if replay:
         sys.exit()
     OUT.mkdir(exist_ok=False)
     save("source-index.json",index)
-    save("preflight.json",dict(calls=2,input_cap=128000,output_cap=24000,
+    save("preflight.json",dict(calls=2,input_cap=128000,output_cap=2*replay_limit,
          reference=gate["reference_sha256"],protocol=gate["protocol_sha256"],source=source_run.name))
     key=transport.getkey()
 else:
@@ -235,7 +237,10 @@ def run_arm(arm,batches,prior=None):
     if recovery and (not lines or not hit):
         rel,response=None,None
     else:
-        rel,response=invoke(f"{arm}_reconcile",prompt,REL,12000 if recovery else 6000)
+        if replay and headroom:
+            previous=ROOT/"horizon-coverage-replay-v1"/f"{arm}_reconcile.json"
+            assert json.loads(previous.read_text())["prompt_hash"]==digest(prompt.encode())
+        rel,response=invoke(f"{arm}_reconcile",prompt,REL,replay_limit if replay else 12000 if recovery else 6000)
     if replay:
         save(f"{arm}_replay_usage.json",dict(new_requests=int(bool(response)),input_estimate=count_tokens(prompt),
              elapsed_s=response.get("elapsed_s") if response else None,usage=response.get("usage") if response else None))
