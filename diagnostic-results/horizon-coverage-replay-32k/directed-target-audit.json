@@ -1,0 +1,1104 @@
+{
+  "horizon-recovery-high-v1": {
+    "A": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [
+            "D154-P007"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": [
+              0
+            ]
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [],
+          "2": []
+        },
+        "targets": []
+      }
+    ],
+    "B": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D271-P001"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [
+            "D144-P028"
+          ],
+          "2": [
+            "D291-P034"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [
+            "D299-P001"
+          ],
+          "2": [
+            "D309-P005"
+          ],
+          "3": [
+            "D309-P010"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D091-P008",
+            "D091-P009"
+          ],
+          "3": [
+            "D091-P009"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [
+            "D003-P001"
+          ],
+          "2": [
+            "D003-P010"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D312-P017",
+            "D312-P018"
+          ]
+        },
+        "targets": []
+      }
+    ]
+  },
+  "horizon-coverage-replay-v1": {
+    "A": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [
+            "D154-P007"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": [
+            "D271-P002"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [
+            "D144-P028"
+          ],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [
+            "D299-P001"
+          ],
+          "2": [
+            "D309-P005"
+          ],
+          "3": [
+            "D309-P010"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D091-P008",
+            "D091-P009"
+          ],
+          "3": [
+            "D091-P009"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [
+            "D003-P001"
+          ],
+          "2": [
+            "D003-P010"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [
+            "D031-P014",
+            "D031-P015"
+          ],
+          "2": [
+            "D031-P015"
+          ],
+          "3": [
+            "D031-P012"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [
+            "D312-P003"
+          ],
+          "2": []
+        },
+        "targets": []
+      }
+    ],
+    "B": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D271-P001"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [
+            "D144-P028"
+          ],
+          "2": [
+            "D291-P034"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [
+            "D299-P001"
+          ],
+          "2": [
+            "D309-P005"
+          ],
+          "3": [
+            "D309-P010"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D091-P008",
+            "D091-P009"
+          ],
+          "3": [
+            "D091-P009"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [
+            "D003-P001"
+          ],
+          "2": [
+            "D003-P010"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D312-P017",
+            "D312-P018"
+          ]
+        },
+        "targets": []
+      }
+    ]
+  },
+  "horizon-coverage-replay-32k": {
+    "A": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [
+            "D154-P007"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": [
+            "D271-P002"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [
+            "D144-P028"
+          ],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [
+            "D299-P001"
+          ],
+          "2": [
+            "D309-P005"
+          ],
+          "3": [
+            "D309-P010"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D091-P008",
+            "D091-P009"
+          ],
+          "3": [
+            "D091-P009"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [
+            "D003-P001"
+          ],
+          "2": [
+            "D003-P010"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [
+            "D031-P014",
+            "D031-P015"
+          ],
+          "2": [
+            "D031-P015"
+          ],
+          "3": [
+            "D031-P012"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [
+            "D312-P003"
+          ],
+          "2": []
+        },
+        "targets": []
+      }
+    ],
+    "B": [
+      {
+        "question_id": "Q001",
+        "matching_sources": {
+          "1": [
+            "D022-P001"
+          ],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q002",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D271-P001"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "FOLLOWED_BY",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q003",
+        "matching_sources": {
+          "1": [
+            "D144-P028"
+          ],
+          "2": [
+            "D291-P034"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "TECHNICAL_CORROBORATION",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q004",
+        "matching_sources": {
+          "1": [
+            "D299-P001"
+          ],
+          "2": [
+            "D309-P005"
+          ],
+          "3": [
+            "D309-P010"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q005",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D091-P008",
+            "D091-P009"
+          ],
+          "3": [
+            "D091-P009"
+          ]
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "DISTINCT_OBSERVATION",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 2,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q006",
+        "matching_sources": {
+          "1": [
+            "D003-P001"
+          ],
+          "2": [
+            "D003-P010"
+          ],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q007",
+        "matching_sources": {
+          "1": [],
+          "2": [],
+          "3": []
+        },
+        "targets": [
+          {
+            "source": 1,
+            "target": 2,
+            "type": "PROCEDURAL_DEPENDENCY",
+            "candidate_edge_indices": []
+          },
+          {
+            "source": 1,
+            "target": 3,
+            "type": "QUALIFIES",
+            "candidate_edge_indices": []
+          }
+        ]
+      },
+      {
+        "question_id": "Q008",
+        "matching_sources": {
+          "1": [],
+          "2": [
+            "D312-P017",
+            "D312-P018"
+          ]
+        },
+        "targets": []
+      }
+    ]
+  }
+}

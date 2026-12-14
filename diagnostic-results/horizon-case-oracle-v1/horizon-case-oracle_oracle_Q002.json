@@ -1,0 +1,34 @@
+{
+  "label": "horizon-case-oracle_oracle_Q002",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 61372,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "7f8a4ef5622113d1c238362e00b3200cf7bc68cb24d37f76e8608a0b7712ad9f",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.11,
+  "x_request_id": "req_proxy_mxm298sp_xrlxve",
+  "first_event_s": 1.11,
+  "request_id": "resp_01a2703e81bb7e0ba8cd5a02e30925c0",
+  "reasoning_started_s": 1.391,
+  "first_reasoning_token_s": 1.391,
+  "first_answer_token_s": 8.969,
+  "output": "{\"assessments\":[{\"question_id\":\"Q002\",\"status\":\"SATISFIED\",\"reasoning_summary\":\"The supplied records link the Callendar Square discrepancies to a documented Horizon software defect (a Riposte lock/timeout problem) that produced a receipts and payments mismatch, rather than to isolated branch accounting error. The defect was not unique to the branch, and the evidence records that the problem stopped after the S90 release. Residual uncertainty remains over why this particular branch was so prone, but that does not change the classification.\",\"decisive_distinction\":\"The mismatch was a known software fault affecting multiple sites, not an isolated branch bookkeeping mistake.\",\"missing_evidence\":[\"No evidence establishes the root cause of why Callendar Square was particularly susceptible to the Riposte lock problem.\"],\"alternative_explanations\":[\">Branch-specific procedure or sequence may have made the outlet more prone to the lock: 'Possibly because they follow some particular procedure/sequence which makes it more likely to happen?' (FUJ00083664). This is a contributing-factor hypothesis, not evidence that the discrepancies were ordinary accounting errors.\"],\"remaining_uncertainty\":\"Why this branch was especially affected was never determined.\",\"citations\":[{\"doc_id\":\"FUJ00083721\",\"quote\":\"Anyway it stopped happening once S90 was installed (around 4th March 2006, according to info below)\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00083721\",\"quote\":\"I'd forgotten - this did give a discrepancy, but also a receipts and payments mismatch, if they persisted and rolled over (though it was usually obvious that something was wrong).\",\"role\":\"SUPPORT\"},{\"doc_id\":\"POL00028984\",\"quote\":\"It appears that Callendar square is not alone with it's mismatch problem. It also appears that Fujitsu are expecting S90 release to resolve this quirk.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00083664\",\"quote\":\"Haven't looked at the recent evidence, but I know in the past this site had hit this Riposte lock problem 2 or 3 times within a few weeks. This problem has been around for years and affects a number of sites most weeks, and finally Escher say they have done something about it.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00083664\",\"quote\":\"What I never got to the bottom of, having usually had more pressing things to do, was why this outlet was particularly prone to the problem. Possibly because they follow some particular procedure/sequence which makes it more likely to happen?\",\"role\":\"QUALIFICATION\"}]}]}",
+  "usage": {
+    "input_tokens": 15685,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 998,
+    "output_tokens_details": {
+      "reasoning_tokens": 451
+    },
+    "total_tokens": 16683
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 17.657
+}

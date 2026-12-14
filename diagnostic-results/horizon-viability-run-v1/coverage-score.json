@@ -1,0 +1,865 @@
+{
+  "A": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          1
+        ],
+        "opposing": [
+          0,
+          2
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 2740565,
+      "output_tokens": 1349,
+      "reasoning_tokens": 489
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 85.079,
+    "wall": 85.14099999999962,
+    "discovery_failures": 0,
+    "reconciliation_failed": false,
+    "discovery_attempts": 0,
+    "verified_discovery": 0,
+    "reconciliation_overflow": 0
+  },
+  "B": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          1
+        ],
+        "opposing": [
+          0,
+          2
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 610580,
+      "output_tokens": 12071,
+      "reasoning_tokens": 12064
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 323.64,
+    "wall": 323.6710000000003,
+    "discovery_failures": 1,
+    "reconciliation_failed": false,
+    "discovery_attempts": 0,
+    "verified_discovery": 0,
+    "reconciliation_overflow": 0
+  },
+  "C": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "classification": "invalid_source_endpoint"
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q003",
+            "from_passage_id": "761da87c1800aac0",
+            "to_passage_id": "b3c4b733cfe83803",
+            "type": "QUALIFIES",
+            "explanation": "Both passages qualify the outreach-migration remedy by tying it to coordinated core and outreach kit migration and to correcting PHU/core-data inaccuracies up front, while neither identifies PC0246997 or PC0247207, so incident-specific evidence is not located in this input."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 0,
+              "classification": "outside_case_scope",
+              "reason": "Both endpoints concern a 2004 migration project, with no link to the 2015 PC0246997 or PC0247207 incidents."
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          1
+        ],
+        "opposing": [
+          0,
+          2
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q004",
+            "from_passage_id": "482984e72e7fb84b",
+            "to_passage_id": "872e637a31c5334c",
+            "type": "QUALIFIES",
+            "explanation": "The qualification passages address partial communications failures, branch-router and PHU hardware replacement, HNG-X architecture, audit/software-fix issues, and an SPMR's 2008 Bracknell assertion about one-sided journal entries, but none names FAD111025, so incident-specific attribution is not located in this input."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 1,
+              "classification": "outside_case_scope",
+              "reason": "The two documents discuss communications failures and a 2008 Bracknell allegation, with no demonstrated relationship to FAD111025."
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q005",
+            "from_passage_id": "67fe1c3503b70e6e",
+            "to_passage_id": "e380a796df61e727",
+            "type": "QUALIFIES",
+            "explanation": "The qualification passages address cash-discrepancy suspensions during migration, PO Local cash and remittance procedures, and an audit where a challenged discrepancy was found to be a field-support error, but none names PC0052526, so the separate cash and cheque discrepancy evidence is not located in this input."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 2,
+              "classification": "outside_case_scope",
+              "reason": "The migration and audit documents provide no demonstrated relationship to PC0052526 or its two discrepancy amounts."
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q006",
+            "from_passage_id": "6853c4738d007fc6",
+            "to_passage_id": "c7c5e11b30e582a8",
+            "type": "QUALIFIES",
+            "explanation": "The SUPPORT passages define the HNG-X Reconciliation Service's APS/POLSAP scope, zero-value handling, OLTs and 2013 service-description status, while the OPPOSE passages limit that scope by saying there is no formal POLSAP-Credence or Credence-APS reconciliation and Credence must not be used for financial integrity; EPOSS/TIP-specific evidence is not located in this input."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 3,
+              "classification": "outside_case_scope",
+              "reason": "The passages substantiate adjacent HNG-X reconciliation limitations in the same document. They do not establish the EPOSS/TIP relationship asked for."
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q007",
+            "from_passage_id": "fccf55f416c4ee1e",
+            "to_passage_id": "c7c5e11b30e582a8",
+            "type": "QUALIFIES",
+            "explanation": "The SUPPORT passages place Transaction Corrections in the TPS/BIM and Branch Database workflow and escalation in the Major Incident protocol, while the OPPOSE passage states that Credence is not a formal reconciliation source and financial integrity is reconciled only between POLSAP and APS Clients."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 4,
+              "classification": "outside_case_scope",
+              "reason": "The passages substantiate adjacent later service documentation on TPS and Credence within one document. They do not establish the historical procedure relationship in Q007."
+            }
+          ]
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q008",
+            "from_passage_id": "761da87c1800aac0",
+            "to_passage_id": "b3c4b733cfe83803",
+            "type": "QUALIFIES",
+            "explanation": "The SUPPORT passages describe PHU/router kit deployment, core-data accuracy, cash and stock remittance/settlement procedures, and related delivered documents, but none identifies a Marine Drive 2004 assertion, so that assertion and the independent records that could test it are not located in this input."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "edge_assessments": [
+            {
+              "index": 5,
+              "classification": "outside_case_scope",
+              "reason": "The migration passages provide no demonstrated relationship to the Marine Drive 2004 assertions."
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 1916430,
+      "output_tokens": 92296,
+      "reasoning_tokens": 78802
+    },
+    "usage_missing": 6,
+    "requests": 18,
+    "cumulative": 1486.8899999999999,
+    "wall": 60.656000000000006,
+    "discovery_failures": 9,
+    "reconciliation_failed": false,
+    "discovery_attempts": 95,
+    "verified_discovery": 45,
+    "reconciliation_overflow": 0
+  }
+}

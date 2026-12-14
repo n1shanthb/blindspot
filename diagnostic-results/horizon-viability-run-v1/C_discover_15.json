@@ -1,0 +1,18 @@
+{
+  "label": "C_discover_15",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 660201,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "1e5962c593a2e83582fe5297c07f5f7eecd7de2ccc85c2a68126216b084aa222",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "started",
+  "http": 200,
+  "headers_s": 0.562,
+  "x_request_id": "req_proxy_mxm3upjy_ry8rh2",
+  "first_event_s": 0.562,
+  "request_id": "resp_01a2706768b37b539cc126ecb724ab3b",
+  "reasoning_started_s": 7.703
+}

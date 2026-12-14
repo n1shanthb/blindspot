@@ -1,0 +1,196 @@
+{
+  "A": {
+    "Q001": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q002": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q003": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q004": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q005": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q006": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q007": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q008": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    }
+  },
+  "B": {
+    "Q001": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q002": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q003": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q004": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q005": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q006": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q007": {
+      "complete": false,
+      "correct_registered": 0
+    },
+    "Q008": {
+      "complete": false,
+      "correct_registered": 0
+    }
+  },
+  "C": {
+    "Q001": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q002": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "classification": "invalid_source_endpoint"
+        }
+      ]
+    },
+    "Q003": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 0,
+          "classification": "outside_case_scope",
+          "reason": "Both endpoints concern a 2004 migration project, with no link to the 2015 PC0246997 or PC0247207 incidents."
+        }
+      ]
+    },
+    "Q004": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 1,
+          "classification": "outside_case_scope",
+          "reason": "The two documents discuss communications failures and a 2008 Bracknell allegation, with no demonstrated relationship to FAD111025."
+        }
+      ]
+    },
+    "Q005": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 2,
+          "classification": "outside_case_scope",
+          "reason": "The migration and audit documents provide no demonstrated relationship to PC0052526 or its two discrepancy amounts."
+        }
+      ]
+    },
+    "Q006": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 3,
+          "classification": "outside_case_scope",
+          "reason": "The passages substantiate adjacent HNG-X reconciliation limitations in the same document. They do not establish the EPOSS/TIP relationship asked for."
+        }
+      ]
+    },
+    "Q007": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 4,
+          "classification": "outside_case_scope",
+          "reason": "The passages substantiate adjacent later service documentation on TPS and Credence within one document. They do not establish the historical procedure relationship in Q007."
+        }
+      ]
+    },
+    "Q008": {
+      "complete": false,
+      "correct_registered": 0,
+      "edge_assessments": [
+        {
+          "index": 5,
+          "classification": "outside_case_scope",
+          "reason": "The migration passages provide no demonstrated relationship to the Marine Drive 2004 assertions."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "A": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D154-P007",
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "explanation": "D022-P001 records the 2008 Branch 106129 discrepancy as apparently caused by PC0153498 under target release T80, while D154-P007 records the 2010 FAD138824 rollover problem on 15/09/10 as a known Cancel-button issue, so the two records describe different incidents and releases."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D022-P002",
+            "type": "QUALIFIES",
+            "explanation": "D022-P001 attributes the Branch 106129 discrepancy to a known software problem, while D022-P002 supplies the affected stock unit, rollover path and positive trading position without independently confirming that attribution."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P001",
+            "to_passage_id": "D154-P007",
+            "type": "QUALIFIES",
+            "explanation": "D154-P001 scopes FAD138824 to release HNG-X 01.00 and multiple linked references, while D154-P007 records the specific rollover date and stock unit and notes that the earlier call was closed without investigation."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P006",
+            "to_passage_id": "D154-P007",
+            "type": "QUALIFIES",
+            "explanation": "D154-P006 records a summary change from an office balancing error to a non-zero trading position on rollover with an unspecified Counter Common version, while D154-P007 records the Cancel-button rollover explanation, so the cause description is not stable across the record."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P008",
+            "to_passage_id": "D154-P007",
+            "type": "QUALIFIES",
+            "explanation": "D154-P008 records FAD138824 as branch 138824 rolling on 15/09/10 with stock unit 02 and a 23.97 difference but also lists other branch rollover differences, which limits attribution of all discrepancies to the single FAD138824 rollover described in D154-P007."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P009",
+            "to_passage_id": "D154-P007",
+            "type": "DISTINCT_OBSERVATION",
+            "explanation": "D154-P009 records routing and advice that branch accounts need correction, which is a remediation step, whereas D154-P007 records the proposed rollover cause and an in-progress fix."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D170-P001",
+            "to_passage_id": "D154-P007",
+            "type": "QUALIFIES",
+            "explanation": "D170-P001 records a separate HNGX Counter Log4j error under Peak PC0194381 at version 7, so it limits any inference that the FAD138824 rollover problem alone explains branch receipts and payments discrepancies."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D170-P003",
+            "to_passage_id": "D170-P001",
+            "type": "QUALIFIES",
+            "explanation": "D170-P003 records process instructions to raise a B-priority call, investigate new causes and correct branch accounts using the earlier KEL, which does not establish the cause recorded in D170-P001."
+          }
+        ],
+        "review": {}
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          1
+        ],
+        "opposing": [
+          0,
+          2
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      }
+    ],
+    "usage": {
+      "input_tokens": 2658393,
+      "output_tokens": 25697,
+      "reasoning_tokens": 20930
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 289.062,
+    "wall": 289.0619999999999,
+    "discovery_failures": 0,
+    "reconciliation_failed": false,
+    "discovery_attempts": 138,
+    "verified_discovery": 9,
+    "reconciliation_overflow": 0
+  },
+  "B": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P003",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P004",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P005",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P006",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P008",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P010",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P013",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D186-P014",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P003",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P004",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P005",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P006",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P008",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P010",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P013",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P002",
+            "to_passage_id": "D186-P014",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P003",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P004",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P005",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P006",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P008",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P010",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P013",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P003",
+            "to_passage_id": "D186-P014",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P003",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P004",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P005",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P006",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P008",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P010",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P013",
+            "type": "QUALIFIES",
+            "explanation": ""
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P004",
+            "to_passage_id": "D186-P014",
+            "type": "QUALIFIES",
+            "explanation": ""
+          }
+        ],
+        "review": {}
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          2,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          1,
+          1
+        ],
+        "opposing": [
+          2,
+          2
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": null,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": true
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {}
+      }
+    ],
+    "usage": {
+      "input_tokens": 636885,
+      "output_tokens": 20693,
+      "reasoning_tokens": 16318
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 206.76600000000002,
+    "wall": 206.78099999999998,
+    "discovery_failures": 0,
+    "reconciliation_failed": false,
+    "discovery_attempts": 129,
+    "verified_discovery": 128,
+    "reconciliation_overflow": 0
+  }
+}

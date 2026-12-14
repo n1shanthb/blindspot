@@ -1,0 +1,61 @@
+{
+  "issues": {},
+  "reported": [
+    {
+      "question_id": "Q001",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "FAD138824 - not located in this input; no passage names that FAD or a 2010 discrepancy for it, so no release or attribution can be recorded for it."
+      ]
+    },
+    {
+      "question_id": "Q002",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No independent post-S90 measurement of the Callendar Square branch itself; the post-S90 statements are helpdesk/engineering assessments, and one engineer expressly declines to say no problem has arisen since."
+      ]
+    },
+    {
+      "question_id": "Q003",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "PC0247207 - the material located is mail-manager routing and closure of the KEL request, not an investigation record; PC0246997 is the investigation record."
+      ]
+    },
+    {
+      "question_id": "Q004",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No passage establishes the cause of the phantom transactions at FAD111025; records document competing hypotheses and a no-fault closure."
+      ]
+    },
+    {
+      "question_id": "Q005",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No passage reconciles the \u00a3159 cash shortfall; the closure narrative explains the \u00a3155 cheque-side difference only."
+      ]
+    },
+    {
+      "question_id": "Q006",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No single specification covers both EPOSS/TIP and APS end-to-end; scope, version status and ownership are split across several documents."
+      ]
+    },
+    {
+      "question_id": "Q007",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No passage shows the TC delivery path verifying the financial integrity of branch accounts; the integrity controls sit in the EPOSS/TIP control-total design, not the TC process."
+      ]
+    },
+    {
+      "question_id": "Q008",
+      "search_result": "FOUND",
+      "missing_categories": [
+        "No passage records the results of testing the Marine Drive assertions against message store, helpline logs or transaction logs; the records are requests and preparatory statements only."
+      ]
+    }
+  ]
+}

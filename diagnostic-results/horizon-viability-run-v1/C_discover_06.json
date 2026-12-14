@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_06",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 694706,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "d411b8c53a04053eefe0ed23b21d69cb87e80538def659c171a2f409ece5cbc4",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 2.281,
+  "x_request_id": "req_proxy_mxm3neyw_9xfz1v",
+  "first_event_s": 2.281,
+  "request_id": "resp_01a270623bf177298fe453cdb927eb1a",
+  "reasoning_started_s": 9.437,
+  "first_answer_token_s": 121.937,
+  "output": "{\"coverage\":[{\"missing_categories\":[\"Branch 106129 (2008) discrepancy record: not located in this input.\",\"FAD138824 (2010) discrepancy record: not located in this input.\",\"Release-specific cause attribution and limits of individual attribution: not located in this input.\"],\"question_id\":\"Q001\",\"search_result\":\"NONE_LOCATED\"}] ,\"passages\":[{\"passage_id\":\"ac70d45458612918\" ,\"question_id\":\"Q002\",\"role\":\"SUPPORT\"}] }",
+  "usage": {
+    "input_tokens": 179451,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 6137,
+    "output_tokens_details": {
+      "reasoning_tokens": 6019
+    },
+    "total_tokens": 185588
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 124.046
+}

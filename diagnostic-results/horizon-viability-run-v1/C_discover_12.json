@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_12",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 380743,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "ac74994ca3659be1ecd7a1987ef75c627846baed20e797c94d7a9ce3e48aa72d",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.719,
+  "x_request_id": "req_proxy_mxm3synd_77pmc6",
+  "first_event_s": 0.719,
+  "request_id": "resp_01a270662abf77a199a9a9cca98ad38e",
+  "reasoning_started_s": 5.391,
+  "first_answer_token_s": 7.75,
+  "output": "{\n  \"coverage\": [\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q001\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q002\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q003\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q004\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q005\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q006\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q007\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying_inference\"\n      ],\n      \"question_id\": \"Q008\",\n      \"search_result\": \"NONE_LOCATED\"\n    }\n  ]\n  ,\n  \"passages\": []\n}",
+  "usage": {
+    "input_tokens": 152224,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 648,
+    "output_tokens_details": {
+      "reasoning_tokens": 158
+    },
+    "total_tokens": 152872
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 13.078
+}

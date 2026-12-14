@@ -1,0 +1,952 @@
+[
+  {
+    "chunk": 6,
+    "original": {
+      "passage_id": "ac70d45458612918",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    "scope_valid": false,
+    "resolved": "ac70d45458612918"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "9db35909a78d7fba",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "9db35909a78d7fba"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "c967b02d156119ab",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "c967b02d156119ab"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "b4438d5eb97b6e9b",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "b4438d5eb97b6e9b"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "21eab019db9988ed",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "21eab019db9988ed"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "6853c4738d007fc6",
+      "question_id": "Q006",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "6853c4738d007fc6"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "c7c5e11b30e582a8",
+      "question_id": "Q006",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "c7c5e11b30e582a8"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "0b374d94fd5bce4c",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "0b374d94fd5bce4c"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "f1805a90a1615b99",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "f1805a90a1615b99"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "7c7c64c22404f1be",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "7c7c64c22404f1be"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "fccf55f416c4ee1e",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "fccf55f416c4ee1e"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "427259f97ac58594",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "427259f97ac58594"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "b4438d5eb97b6e9b",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "b4438d5eb97b6e9b"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "5c915d729ffd4b5e",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "5c915d729ffd4b5e"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "964a7ec1cd5ca794",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "964a7ec1cd5ca794"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "2c8f29f491886bab",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "2c8f29f491886bab"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "af223b550aa28cf2",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "af223b550aa28cf2"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "9db35909a78d7fba",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "9db35909a78d7fba"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "c967b02d156119ab",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "c967b02d156119ab"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "6853c4738d007fc6",
+      "question_id": "Q007",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "6853c4738d007fc6"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "c7c5e11b30e582a8",
+      "question_id": "Q007",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "c7c5e11b30e582a8"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "b58c435d4e725f80",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "b58c435d4e725f80"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "b3c4b733cfe83803",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "b3c4b733cfe83803"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "9ad57ce633912c21",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "9ad57ce633912c21"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "23ee786a2a274bbf",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "23ee786a2a274bbf"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "761da87c1800aac0",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "761da87c1800aac0"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "9b11974b3d3a8d10",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "9b11974b3d3a8d10"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "8163bf4d2e13ffdf",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "8163bf4d2e13ffdf"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "066507cd0f778cc8",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "066507cd0f778cc8"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "28554a188ab24626",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "28554a188ab24626"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "36b44422f501ce45",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "36b44422f501ce45"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "ac26a8b6060f14f0",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "ac26a8b6060f14f0"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "eae2e84bdca60f92",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "eae2e84bdca60f92"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "870e701c8822cd59",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "870e701c8822cd59"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "482984e72e7fb84b",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "482984e72e7fb84b"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "ef04422f54e7bc3c",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "ef04422f54e7bc3c"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "872e637a31c5334c",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "872e637a31c5334c"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "d5bd2fe0665cdb25",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "d5bd2fe0665cdb25"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "74e306b7fee733f4",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "74e306b7fee733f4"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "848ea0cd89cebdd9",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "848ea0cd89cebdd9"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "e33ad1848214b81a",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "e33ad1848214b81a"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "67fe1c3503b70e6e",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "67fe1c3503b70e6e"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "e380a796df61e727",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "e380a796df61e727"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "bfce414456d5c390",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "bfce414456d5c390"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "b3c4b733cfe83803",
+      "question_id": "Q003",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "b3c4b733cfe83803"
+  },
+  {
+    "chunk": 8,
+    "original": {
+      "passage_id": "761da87c1800aac0",
+      "question_id": "Q003",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "761da87c1800aac0"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[6500c1fd6677255d]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "6500c1fd6677255d"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[2735ed5b4264b2e4]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "2735ed5b4264b2e4"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[e739f03e2048c106]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "e739f03e2048c106"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[416968e079fe6653]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "416968e079fe6653"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[f97c7101cffd34e4]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "f97c7101cffd34e4"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[526fb20e29a94c49]",
+      "question_id": "Q001",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "526fb20e29a94c49"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[d7d75cc7e8f66b4e]",
+      "question_id": "Q001",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "d7d75cc7e8f66b4e"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[95fb1544021eaea9]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "95fb1544021eaea9"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[5cc4aac2a1785e77]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "5cc4aac2a1785e77"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[bb04c57e6fdb9c3d]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "bb04c57e6fdb9c3d"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[fd7d242adfbe15ee]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "fd7d242adfbe15ee"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[ec6e4fa8ed77ceda]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "ec6e4fa8ed77ceda"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[9470bf8fd34b8604]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "9470bf8fd34b8604"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[f31fdc2a459c13cf]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "f31fdc2a459c13cf"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[24f61eb39b5999d3]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "24f61eb39b5999d3"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[6bea97550f43d2fb]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "6bea97550f43d2fb"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[3c699a80329e313e]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "3c699a80329e313e"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[1f5d4f98e029275a]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "1f5d4f98e029275a"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[f476f3b3c4a6d955]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "f476f3b3c4a6d955"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[a7b323075174551b]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "a7b323075174551b"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[64c9a732767224b8]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "64c9a732767224b8"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[8ff045327bc9a4b4]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "8ff045327bc9a4b4"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[ec7767fdc72d36cc]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "ec7767fdc72d36cc"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[cc4fa9586b5fb519]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "cc4fa9586b5fb519"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[92714cf61b67e3d6]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "92714cf61b67e3d6"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[ecd35d24510222d2]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "ecd35d24510222d2"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[74cc8e39c7a3d706]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "74cc8e39c7a3d706"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[51f6df9483fc4cb7]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "51f6df9483fc4cb7"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[9996fdc3181125b5]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "9996fdc3181125b5"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[b8d845e49d4c3e1c]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "b8d845e49d4c3e1c"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[d210b9b07329028e]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "d210b9b07329028e"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[deded5fb1f71ca1c]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "deded5fb1f71ca1c"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[3bdaf9b5cc4f8242]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "3bdaf9b5cc4f8242"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[79b396bad41ce4d0]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "79b396bad41ce4d0"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[6505b82dc9b0d4f3]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "6505b82dc9b0d4f3"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[f0c5ec1a46ea1f1f]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "f0c5ec1a46ea1f1f"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[33f3198469012da0]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "33f3198469012da0"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[005ca893ee71de72]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "005ca893ee71de72"
+  },
+  {
+    "chunk": 9,
+    "original": {
+      "passage_id": "[e966ed51820a7bb2]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "e966ed51820a7bb2"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118194 [96afd914f34a6d18]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "96afd914f34a6d18"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118194 [c6a3f30aea74ef53]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "c6a3f30aea74ef53"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118150 [84580da9923530e1]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "84580da9923530e1"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118150 [b56b09f85adaf656]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "b56b09f85adaf656"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118156 [ddedcf7e319605af]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "ddedcf7e319605af"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00119319 [8e6c083f26ba9ab4]",
+      "question_id": "Q006",
+      "role": "OPPOSE"
+    },
+    "scope_valid": true,
+    "resolved": "8e6c083f26ba9ab4"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118150 [1791de06a5e2df86]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "1791de06a5e2df86"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118150 [d12e7cc3531e961d]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "d12e7cc3531e961d"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118156 [85cf746e5a90ccfe]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    "scope_valid": true,
+    "resolved": "85cf746e5a90ccfe"
+  },
+  {
+    "chunk": 14,
+    "original": {
+      "passage_id": "FUJ00118194 [e4c3bc45482cc61b]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    "scope_valid": true,
+    "resolved": "e4c3bc45482cc61b"
+  }
+]

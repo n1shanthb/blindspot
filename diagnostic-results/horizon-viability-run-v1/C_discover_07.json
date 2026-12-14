@@ -1,0 +1,31 @@
+{
+  "label": "C_discover_07",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 674310,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "eecd9cb5fa82560f1036a14a7005d9eb70c4ced3ba3c6d1f2a984feb393f08cb",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "incomplete",
+  "http": 200,
+  "headers_s": 0.968,
+  "x_request_id": "req_proxy_mxm3neyx_q5y6ds",
+  "first_event_s": 0.968,
+  "request_id": "resp_01a2706238787772a65b9e0e3dd75a17",
+  "reasoning_started_s": 4.39,
+  "usage": {
+    "input_tokens": 174026,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 12000,
+    "output_tokens_details": {
+      "reasoning_tokens": 12000
+    },
+    "total_tokens": 186026
+  },
+  "finish_reason": "max_output_tokens",
+  "elapsed_s": 135.109
+}

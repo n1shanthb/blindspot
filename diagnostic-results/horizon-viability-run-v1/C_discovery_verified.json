@@ -1,0 +1,403 @@
+{
+  "associations": {
+    "Q006": {
+      "9db35909a78d7fba": [
+        "SUPPORT"
+      ],
+      "c967b02d156119ab": [
+        "SUPPORT"
+      ],
+      "b4438d5eb97b6e9b": [
+        "SUPPORT"
+      ],
+      "21eab019db9988ed": [
+        "SUPPORT"
+      ],
+      "6853c4738d007fc6": [
+        "OPPOSE"
+      ],
+      "c7c5e11b30e582a8": [
+        "OPPOSE"
+      ],
+      "0b374d94fd5bce4c": [
+        "SUPPORT"
+      ],
+      "f1805a90a1615b99": [
+        "SUPPORT"
+      ],
+      "7c7c64c22404f1be": [
+        "SUPPORT"
+      ]
+    },
+    "Q007": {
+      "fccf55f416c4ee1e": [
+        "SUPPORT"
+      ],
+      "427259f97ac58594": [
+        "SUPPORT"
+      ],
+      "b4438d5eb97b6e9b": [
+        "SUPPORT"
+      ],
+      "5c915d729ffd4b5e": [
+        "SUPPORT"
+      ],
+      "964a7ec1cd5ca794": [
+        "SUPPORT"
+      ],
+      "2c8f29f491886bab": [
+        "SUPPORT"
+      ],
+      "af223b550aa28cf2": [
+        "SUPPORT"
+      ],
+      "9db35909a78d7fba": [
+        "SUPPORT"
+      ],
+      "c967b02d156119ab": [
+        "SUPPORT"
+      ],
+      "6853c4738d007fc6": [
+        "OPPOSE"
+      ],
+      "c7c5e11b30e582a8": [
+        "OPPOSE"
+      ],
+      "b58c435d4e725f80": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q008": {
+      "b3c4b733cfe83803": [
+        "SUPPORT"
+      ],
+      "9ad57ce633912c21": [
+        "SUPPORT"
+      ],
+      "23ee786a2a274bbf": [
+        "SUPPORT"
+      ],
+      "761da87c1800aac0": [
+        "SUPPORT"
+      ],
+      "9b11974b3d3a8d10": [
+        "SUPPORT"
+      ],
+      "8163bf4d2e13ffdf": [
+        "SUPPORT"
+      ],
+      "066507cd0f778cc8": [
+        "SUPPORT"
+      ],
+      "28554a188ab24626": [
+        "SUPPORT"
+      ],
+      "36b44422f501ce45": [
+        "SUPPORT"
+      ],
+      "ac26a8b6060f14f0": [
+        "SUPPORT"
+      ],
+      "eae2e84bdca60f92": [
+        "SUPPORT"
+      ],
+      "870e701c8822cd59": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "482984e72e7fb84b": [
+        "QUALIFICATION"
+      ],
+      "ef04422f54e7bc3c": [
+        "QUALIFICATION"
+      ],
+      "872e637a31c5334c": [
+        "QUALIFICATION"
+      ],
+      "d5bd2fe0665cdb25": [
+        "QUALIFICATION"
+      ],
+      "74e306b7fee733f4": [
+        "QUALIFICATION"
+      ],
+      "848ea0cd89cebdd9": [
+        "QUALIFICATION"
+      ],
+      "e33ad1848214b81a": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q005": {
+      "67fe1c3503b70e6e": [
+        "QUALIFICATION"
+      ],
+      "e380a796df61e727": [
+        "QUALIFICATION"
+      ],
+      "bfce414456d5c390": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q003": {
+      "b3c4b733cfe83803": [
+        "QUALIFICATION"
+      ],
+      "761da87c1800aac0": [
+        "QUALIFICATION"
+      ]
+    }
+  },
+  "rejected": [
+    {
+      "passage_id": "ac70d45458612918",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[6500c1fd6677255d]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[2735ed5b4264b2e4]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[e739f03e2048c106]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[416968e079fe6653]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[f97c7101cffd34e4]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[526fb20e29a94c49]",
+      "question_id": "Q001",
+      "role": "OPPOSE"
+    },
+    {
+      "passage_id": "[d7d75cc7e8f66b4e]",
+      "question_id": "Q001",
+      "role": "OPPOSE"
+    },
+    {
+      "passage_id": "[95fb1544021eaea9]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[5cc4aac2a1785e77]",
+      "question_id": "Q001",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[bb04c57e6fdb9c3d]",
+      "question_id": "Q001",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[fd7d242adfbe15ee]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[ec6e4fa8ed77ceda]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[9470bf8fd34b8604]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[f31fdc2a459c13cf]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[24f61eb39b5999d3]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[6bea97550f43d2fb]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[3c699a80329e313e]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[1f5d4f98e029275a]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[f476f3b3c4a6d955]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[a7b323075174551b]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[64c9a732767224b8]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[8ff045327bc9a4b4]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[ec7767fdc72d36cc]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[cc4fa9586b5fb519]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[92714cf61b67e3d6]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[ecd35d24510222d2]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[74cc8e39c7a3d706]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[51f6df9483fc4cb7]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[9996fdc3181125b5]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[b8d845e49d4c3e1c]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[d210b9b07329028e]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[deded5fb1f71ca1c]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[3bdaf9b5cc4f8242]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[79b396bad41ce4d0]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "[6505b82dc9b0d4f3]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[f0c5ec1a46ea1f1f]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[33f3198469012da0]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[005ca893ee71de72]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "[e966ed51820a7bb2]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118194 [96afd914f34a6d18]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118194 [c6a3f30aea74ef53]",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "FUJ00118150 [84580da9923530e1]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118150 [b56b09f85adaf656]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118156 [ddedcf7e319605af]",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00119319 [8e6c083f26ba9ab4]",
+      "question_id": "Q006",
+      "role": "OPPOSE"
+    },
+    {
+      "passage_id": "FUJ00118150 [1791de06a5e2df86]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118150 [d12e7cc3531e961d]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118156 [85cf746e5a90ccfe]",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "FUJ00118194 [e4c3bc45482cc61b]",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    }
+  ]
+}

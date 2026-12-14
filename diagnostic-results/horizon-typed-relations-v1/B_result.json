@@ -1,0 +1,667 @@
+{
+  "groups": {
+    "Q001": {
+      "D022-P001": [
+        "SUPPORT"
+      ],
+      "D022-P002": [
+        "SUPPORT"
+      ],
+      "D022-P003": [
+        "SUPPORT"
+      ],
+      "D022-P004": [
+        "SUPPORT"
+      ],
+      "D186-P003": [
+        "SUPPORT"
+      ],
+      "D186-P004": [
+        "SUPPORT"
+      ],
+      "D186-P005": [
+        "QUALIFICATION"
+      ],
+      "D186-P006": [
+        "SUPPORT"
+      ],
+      "D186-P008": [
+        "SUPPORT"
+      ],
+      "D186-P010": [
+        "OPPOSE"
+      ],
+      "D186-P013": [
+        "SUPPORT"
+      ],
+      "D186-P014": [
+        "OPPOSE"
+      ]
+    },
+    "Q002": {
+      "D263-P005": [
+        "SUPPORT"
+      ],
+      "D263-P006": [
+        "SUPPORT"
+      ],
+      "D263-P008": [
+        "QUALIFICATION"
+      ],
+      "D263-P010": [
+        "SUPPORT"
+      ],
+      "D263-P011": [
+        "SUPPORT"
+      ],
+      "D180-P002": [
+        "SUPPORT"
+      ],
+      "D180-P004": [
+        "SUPPORT"
+      ],
+      "D156-P007": [
+        "OPPOSE"
+      ],
+      "D271-P001": [
+        "SUPPORT"
+      ],
+      "D306-P001": [
+        "OPPOSE"
+      ],
+      "D306-P003": [
+        "SUPPORT"
+      ],
+      "D304-P003": [
+        "SUPPORT"
+      ],
+      "D304-P004": [
+        "SUPPORT"
+      ]
+    },
+    "Q003": {
+      "D144-P001": [
+        "SUPPORT"
+      ],
+      "D144-P002": [
+        "SUPPORT"
+      ],
+      "D144-P008": [
+        "SUPPORT"
+      ],
+      "D144-P009": [
+        "SUPPORT"
+      ],
+      "D144-P015": [
+        "OPPOSE"
+      ],
+      "D144-P026": [
+        "SUPPORT"
+      ],
+      "D144-P027": [
+        "QUALIFICATION"
+      ],
+      "D144-P028": [
+        "QUALIFICATION"
+      ],
+      "D289-P001": [
+        "OPPOSE"
+      ],
+      "D289-P002": [
+        "OPPOSE"
+      ],
+      "D289-P010": [
+        "SUPPORT"
+      ],
+      "D291-P002": [
+        "SUPPORT"
+      ],
+      "D291-P003": [
+        "SUPPORT"
+      ],
+      "D291-P021": [
+        "SUPPORT"
+      ],
+      "D291-P029": [
+        "SUPPORT"
+      ],
+      "D291-P032": [
+        "SUPPORT"
+      ],
+      "D291-P034": [
+        "SUPPORT"
+      ],
+      "D291-P044": [
+        "SUPPORT"
+      ],
+      "D291-P045": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "D299-P001": [
+        "SUPPORT"
+      ],
+      "D299-P002": [
+        "SUPPORT"
+      ],
+      "D299-P006": [
+        "OPPOSE"
+      ],
+      "D301-P005": [
+        "SUPPORT"
+      ],
+      "D301-P006": [
+        "SUPPORT"
+      ],
+      "D301-P007": [
+        "SUPPORT"
+      ],
+      "D301-P009": [
+        "SUPPORT"
+      ],
+      "D301-P010": [
+        "OPPOSE"
+      ],
+      "D301-P011": [
+        "SUPPORT"
+      ],
+      "D309-P002": [
+        "SUPPORT"
+      ],
+      "D309-P005": [
+        "SUPPORT"
+      ],
+      "D309-P006": [
+        "OPPOSE"
+      ],
+      "D309-P007": [
+        "OPPOSE"
+      ],
+      "D309-P010": [
+        "OPPOSE"
+      ],
+      "D307-P013": [
+        "SUPPORT"
+      ],
+      "D307-P037": [
+        "SUPPORT"
+      ],
+      "D307-P042": [
+        "SUPPORT"
+      ],
+      "D307-P051": [
+        "OPPOSE"
+      ]
+    },
+    "Q005": {
+      "D091-P001": [
+        "SUPPORT"
+      ],
+      "D091-P003": [
+        "SUPPORT"
+      ],
+      "D091-P005": [
+        "OPPOSE"
+      ],
+      "D091-P006": [
+        "SUPPORT"
+      ],
+      "D091-P008": [
+        "SUPPORT"
+      ],
+      "D091-P009": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q006": {
+      "D002-P002": [
+        "SUPPORT"
+      ],
+      "D002-P003": [
+        "SUPPORT"
+      ],
+      "D002-P026": [
+        "SUPPORT"
+      ],
+      "D002-P027": [
+        "SUPPORT"
+      ],
+      "D003-P001": [
+        "SUPPORT"
+      ],
+      "D003-P006": [
+        "QUALIFICATION"
+      ],
+      "D003-P009": [
+        "SUPPORT"
+      ],
+      "D003-P010": [
+        "SUPPORT"
+      ],
+      "D003-P012": [
+        "SUPPORT"
+      ],
+      "D004-P023": [
+        "SUPPORT"
+      ],
+      "D004-P024": [
+        "SUPPORT"
+      ],
+      "D007-P001": [
+        "QUALIFICATION"
+      ],
+      "D165-P013": [
+        "SUPPORT"
+      ],
+      "D165-P014": [
+        "SUPPORT"
+      ],
+      "D226-P006": [
+        "SUPPORT"
+      ],
+      "D226-P007": [
+        "SUPPORT"
+      ],
+      "D226-P008": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q007": {
+      "D333-P002": [
+        "SUPPORT"
+      ],
+      "D333-P003": [
+        "SUPPORT"
+      ],
+      "D333-P101": [
+        "SUPPORT"
+      ],
+      "D333-P103": [
+        "SUPPORT"
+      ],
+      "D333-P104": [
+        "SUPPORT"
+      ],
+      "D333-P111": [
+        "SUPPORT"
+      ],
+      "D333-P114": [
+        "SUPPORT"
+      ],
+      "D333-P166": [
+        "SUPPORT"
+      ],
+      "D013-P012": [
+        "SUPPORT"
+      ],
+      "D013-P019": [
+        "SUPPORT"
+      ],
+      "D013-P020": [
+        "SUPPORT"
+      ],
+      "D013-P035": [
+        "SUPPORT"
+      ],
+      "D013-P046": [
+        "SUPPORT"
+      ],
+      "D013-P047": [
+        "SUPPORT"
+      ],
+      "D013-P048": [
+        "SUPPORT"
+      ],
+      "D013-P049": [
+        "SUPPORT"
+      ],
+      "D013-P051": [
+        "SUPPORT"
+      ],
+      "D013-P057": [
+        "SUPPORT"
+      ],
+      "D013-P069": [
+        "SUPPORT"
+      ],
+      "D226-P019": [
+        "SUPPORT"
+      ],
+      "D226-P020": [
+        "SUPPORT"
+      ],
+      "D226-P022": [
+        "SUPPORT"
+      ],
+      "D226-P023": [
+        "SUPPORT"
+      ]
+    },
+    "Q008": {
+      "D312-P002": [
+        "SUPPORT"
+      ],
+      "D312-P008": [
+        "SUPPORT"
+      ],
+      "D312-P009": [
+        "SUPPORT"
+      ],
+      "D312-P010": [
+        "SUPPORT"
+      ],
+      "D312-P012": [
+        "SUPPORT"
+      ],
+      "D312-P016": [
+        "OPPOSE"
+      ],
+      "D312-P017": [
+        "OPPOSE"
+      ],
+      "D312-P018": [
+        "OPPOSE"
+      ],
+      "D314-P002": [
+        "SUPPORT"
+      ],
+      "D314-P003": [
+        "OPPOSE"
+      ],
+      "D314-P004": [
+        "OPPOSE"
+      ],
+      "D314-P005": [
+        "SUPPORT"
+      ],
+      "D314-P011": [
+        "SUPPORT"
+      ],
+      "D316-P005": [
+        "SUPPORT"
+      ],
+      "D316-P006": [
+        "SUPPORT"
+      ],
+      "D316-P008": [
+        "SUPPORT"
+      ],
+      "D316-P009": [
+        "SUPPORT"
+      ],
+      "D316-P011": [
+        "SUPPORT"
+      ],
+      "D338-P040": [
+        "SUPPORT"
+      ],
+      "D338-P041": [
+        "SUPPORT"
+      ]
+    }
+  },
+  "discovery_failures": 0,
+  "discovery_attempts": 129,
+  "verified_discovery": 128,
+  "edges": [
+    {
+      "from_passage_id": "D022-P001",
+      "to_passage_id": "D022-P003",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The 2008 Branch 106129 call attributes the non-zero trading position to a known software problem, and the later record shows the defect cause being updated to development-code and the call being transferred for BIMS handling.",
+      "question_id": "Q001"
+    },
+    {
+      "from_passage_id": "D186-P003",
+      "to_passage_id": "D186-P004",
+      "type": "FOLLOWED_BY",
+      "explanation": "The 2013 investigation notes Branch 122946's non-zero trading position, and the following passage explains that it followed a migration problem where opening figures were not copied into the Branch Database.",
+      "question_id": "Q001"
+    },
+    {
+      "from_passage_id": "D186-P010",
+      "to_passage_id": "D186-P013",
+      "type": "FOLLOWED_BY",
+      "explanation": "The October 2010 summary lists 122946, 113459 and 374632 as not attributable to the main receipts-and-payments problem, and the later exchange confirms 122946 was different and that 113459 needed separate investigation.",
+      "question_id": "Q001"
+    },
+    {
+      "from_passage_id": "D180-P004",
+      "to_passage_id": "D180-P002",
+      "type": "TECHNICAL_CORROBORATION",
+      "explanation": "The technical account describes duplicate transactions and receipts/payments mismatches from Callendar Square stock transfers, and the forwarded note records that the Callendar Square problem was fixed in S90 rolled out in February/March 2006.",
+      "question_id": "Q002"
+    },
+    {
+      "from_passage_id": "D263-P008",
+      "to_passage_id": "D263-P010",
+      "type": "FOLLOWED_BY",
+      "explanation": "The call record says the timeout events were apparently fixed in a new Riposte version at S90, and the later record reports that since S90 distribution the timeout events across the estate had gone right down.",
+      "question_id": "Q002"
+    },
+    {
+      "from_passage_id": "D289-P001",
+      "to_passage_id": "D289-P002",
+      "type": "FOLLOWED_BY",
+      "explanation": "The problem manager records that a code fix was developed but could not be tested in Release 12.88 without impacting that release, and the following proposal is to KEL the condition and include it in counter Release 13.05.",
+      "question_id": "Q003"
+    },
+    {
+      "from_passage_id": "D291-P029",
+      "to_passage_id": "D291-P034",
+      "type": "TECHNICAL_CORROBORATION",
+      "explanation": "The reproduction by timeout and repeated Enter after pouch delivery is corroborated by the later test note that the code patch resolved the issue in the two reproduced scenarios.",
+      "question_id": "Q003"
+    },
+    {
+      "from_passage_id": "D291-P034",
+      "to_passage_id": "D291-P044",
+      "type": "FOLLOWED_BY",
+      "explanation": "After the patch was reported to resolve the issue, the later record says testing in LST completed successfully and the fix was released to live via COUNTER APP 77_7.",
+      "question_id": "Q003"
+    },
+    {
+      "from_passage_id": "D299-P002",
+      "to_passage_id": "D299-P001",
+      "type": "QUALIFIES",
+      "explanation": "The branch report that phantom transactions continued for months is qualified by the record that a faulty resistance monitor was replaced and that the replaced monitor was causing the problems.",
+      "question_id": "Q004"
+    },
+    {
+      "from_passage_id": "D301-P007",
+      "to_passage_id": "D301-P010",
+      "type": "FOLLOWED_BY",
+      "explanation": "The earlier exhaustive checks found no conclusive interference cause, and the later record says the postmaster reported the phantom transactions had stopped and training was cancelled.",
+      "question_id": "Q004"
+    },
+    {
+      "from_passage_id": "D307-P037",
+      "to_passage_id": "D307-P051",
+      "type": "FOLLOWED_BY",
+      "explanation": "The record of kit replacement and worsening symptoms is followed by the closure finding that phantom transactions were not proven where user error was precluded and that a user-error cause could be attributed in all cases.",
+      "question_id": "Q004"
+    },
+    {
+      "from_passage_id": "D309-P005",
+      "to_passage_id": "D309-P010",
+      "type": "FOLLOWED_BY",
+      "explanation": "The list of suspected hardware, user-error and environmental causes is later reconciled by the master-spreadsheet conclusion that each phantom-transaction call was explained as hardware, interference or user error rather than one underlying cause.",
+      "question_id": "Q004"
+    },
+    {
+      "from_passage_id": "D091-P001",
+      "to_passage_id": "D091-P003",
+      "type": "DISTINCT_OBSERVATION",
+      "explanation": "The opening summary records both a \u00a3159 cash shortage and a minus \u00a3155 cheque discrepancy, and the later notes treat the cheque-side \u00a3155 as a separate remming/listing discrepancy requiring checks of rem summaries and reversals.",
+      "question_id": "Q005"
+    },
+    {
+      "from_passage_id": "D091-P005",
+      "to_passage_id": "D091-P006",
+      "type": "FOLLOWED_BY",
+      "explanation": "The initial closure as a training issue and not a software problem was followed by the call being reopened to examine how the transaction appeared after the report was cut off.",
+      "question_id": "Q005"
+    },
+    {
+      "from_passage_id": "D091-P008",
+      "to_passage_id": "D091-P009",
+      "type": "FOLLOWED_BY",
+      "explanation": "The later investigation explains that the cheque report showed 4768.22 but 4923.22 was remmed out, giving the \u00a3155 difference, and that adjusting stock by \u00a3155 and remming out \u00a3155 more resolved it.",
+      "question_id": "Q005"
+    },
+    {
+      "from_passage_id": "D002-P002",
+      "to_passage_id": "D002-P003",
+      "type": "QUALIFIES",
+      "explanation": "The EPOSS reconciliation document states that exceptions may arise from user, reference-data, hardware, communications or software error, but its process definitions are limited to EPOSS products, stock-unit balancing and cash-account production at Horizon offices using NR2.",
+      "question_id": "Q006"
+    },
+    {
+      "from_passage_id": "D002-P026",
+      "to_passage_id": "D002-P027",
+      "type": "FOLLOWED_BY",
+      "explanation": "The scope exclusion list explicitly excludes detailed APS reconciliation, detailed reference-data error management, unrelated hardware/software/communications incidents, consumables, external supplies and detailed POCL settlement or client processes.",
+      "question_id": "Q006"
+    },
+    {
+      "from_passage_id": "D003-P006",
+      "to_passage_id": "D003-P010",
+      "type": "QUALIFIES",
+      "explanation": "The EPOSS/TIP design is marked as a draft with approval authorities still to be defined, and its scope is limited to reconciling counter transaction and cash-account details passed to POCL TIP against the outlet records.",
+      "question_id": "Q006"
+    },
+    {
+      "from_passage_id": "D004-P023",
+      "to_passage_id": "D004-P024",
+      "type": "FOLLOWED_BY",
+      "explanation": "The APS reconciliation document excludes detailed EPOSS reconciliation and reference-data management, and continues with the same exclusion of unrelated hardware/software/communications incidents, consumables, external supplies and detailed POCL settlement or client processes.",
+      "question_id": "Q006"
+    },
+    {
+      "from_passage_id": "D165-P013",
+      "to_passage_id": "D165-P014",
+      "type": "FOLLOWED_BY",
+      "explanation": "The APS procedure's scope is limited to reconciliation report distribution and associated APS business incidents, and the following list specifies those as report differences, delayed transactions, software faults affecting reconciliation and settlement, client enquiries and TPS output-file delivery failures.",
+      "question_id": "Q006"
+    },
+    {
+      "from_passage_id": "D013-P035",
+      "to_passage_id": "D013-P046",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The BIMS/MER process is described as notifying PO Ltd of the symptom resolution rather than the underlying cause, and the System Incident Log is the separate mechanism tracking the underlying system fault.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D013-P047",
+      "to_passage_id": "D013-P048",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "An initial BIMS report is due on the same working day or next morning, and the dependent final completed BIMS/MER is to be cleared within five working days, with corrected data files also due within five working days.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D013-P049",
+      "to_passage_id": "D013-P051",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "If a BIMS/MER is not cleared within five working days, the procedure requires immediate notification and a meeting within two working days, while a System Incident gets root-cause analysis within five working days and final analysis within ten.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D226-P022",
+      "to_passage_id": "D226-P023",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The final BIMS report must be completed within five working days and any correction file delivered to TIP within the same period, but there is no strict timescale for resolving the associated System incident.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D333-P103",
+      "to_passage_id": "D333-P104",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The transaction-correction process starts with a central adjustment being defined and a daily file generated from POL FS to TPS, which TPS then validates, translates using reference data and sends to the specified branches.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D333-P111",
+      "to_passage_id": "D333-P114",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The pre-process job validates the transaction-correction file structure and header/trailer records, rejecting the entire file on header or trailer errors, and the later steps create an error file and bulk-load the valid corrections to the counter.",
+      "question_id": "Q007"
+    },
+    {
+      "from_passage_id": "D312-P002",
+      "to_passage_id": "D312-P018",
+      "type": "DISTINCT_OBSERVATION",
+      "explanation": "The earlier observation that only staffing changed and the temporary postmaster showed no large losses is distinct from the later observation that the same computer kit was used by the temps and balances remained fine.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D312-P012",
+      "to_passage_id": "D312-P017",
+      "type": "QUALIFIES",
+      "explanation": "LC's Girobank example of a changed figure accompanied by corresponding error notices is challenged by the decision paper's record that Chesterfield and Girobank had no outstanding error notices to issue.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P004",
+      "to_passage_id": "D312-P017",
+      "type": "TECHNICAL_CORROBORATION",
+      "explanation": "The Fujitsu investigation reports no system problem and attributes the discrepancies to recorded transactions differing from declared cash, corroborating the decision paper's statement that Horizon found no software problems.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P005",
+      "to_passage_id": "D314-P011",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The postmaster's use of the slave machine for rems, and the assurance that it is safe if attached to the correct stock unit, is to be tested by taking a snapshot before and after a remittance.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P011",
+      "to_passage_id": "D316-P005",
+      "type": "QUALIFIES",
+      "explanation": "The snapshot-before/after-remittance test is limited by the later statement that the accountants' report wrongly assumed daily trial balances or snapshots represented the cash actually in the office.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D316-P005",
+      "to_passage_id": "D316-P006",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "After Fujitsu data and helpline logs for Marine Drive are obtained, the next required step is to confirm whether they are complete and drill down into the support actions and whether those cured the alleged problems.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P011",
+      "to_passage_id": "D338-P040",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The snapshot-before/after-remittance check depends on the audit records listed as an office snapshot and a balance snapshot for each stock unit.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P005",
+      "to_passage_id": "D338-P041",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "The slave-machine rem assertion can be tested against the remittance summary, remittance-by-product summary and reversal reports for the trading period.",
+      "question_id": "Q008"
+    }
+  ],
+  "invalid_edges": [],
+  "reconciliation_failed": false,
+  "usage": {
+    "input_tokens": 25691,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 11267,
+    "output_tokens_details": {
+      "reasoning_tokens": 8208
+    },
+    "total_tokens": 36958,
+    "reasoning_tokens": 8208
+  },
+  "usage_missing": 0,
+  "requests": 1,
+  "cumulative": 137.406,
+  "wall": 137.406,
+  "reconciliation_overflow": 0,
+  "usage_scope": "new reconciliation only"
+}

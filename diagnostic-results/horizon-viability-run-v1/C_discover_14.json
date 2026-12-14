@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_14",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 716362,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "c32a311c4b6106a927095faa63ca5fcb0b7c01292f57105a060cbfdf6d3a1394",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.672,
+  "x_request_id": "req_proxy_mxm3tnht_mshst6",
+  "first_event_s": 0.672,
+  "request_id": "resp_01a27066a807763497a89bad9947e1c3",
+  "reasoning_started_s": 11.64,
+  "first_answer_token_s": 38.375,
+  "output": "{\n \"coverage\": [\n  {\n   \"missing_categories\": [\"recorded cause for Branch 106129\", \"recorded cause for FAD138824\", \"release identifiers\", \"attribution evidence\"],\n   \"question_id\": \"Q001\",\n   \"search_result\": \"NONE_LOCATED\"\n  },\n  {\n   \"missing_categories\": [\"mismatch mechanism for Callendar Square\", \"records of what was reported after S90\", \"release or version identifier for S90\"],\n   \"question_id\": \"Q002\",\n   \"search_result\": \"NONE_LOCATED\"\n  },\n  {\n   \"missing_categories\": [\"record of PC0246997\", \"record of PC0247207\", \"proposed remedy\"],\n   \"question_id\": \"Q003\",\n   \"search_result\": \"NONE_LOCATED\"\n  },\n  {\n   \"missing_categories\": [\"hardware replacement record at FAD111025\", \"competing explanations for phantom transactions\", \"related call records\"],\n   \"question_id\": \"Q004\",\n   \"search_result\": \"NONE_LOCATED\"\n  },\n  {\n   \"missing_categories\": [\"record of PC0052526\", \"cash discrepancy details\", \"cheque discrepancy details\", \"closure explanation\"],\n   \"question_id\": \"Q005\",\n   \"search_result\": \"NONE_LOCATED\"\n  },\n  {\n   \"missing_categories\": [\"measurement basis for the reconciliation controls\", \"limits of what the controls establish\"],\n   \"question_id\": \"Q006\",\n   \"search_result\": \"FOUND\"\n  },\n  {\n   \"missing_categories\": [\"records of individual correction delivery dates at an incident\", \"records of escalation outcomes at an incident\"],\n   \"question_id\": \"Q007\",\n   \"search_result\": \"FOUND\"\n  },\n  {\n   \"missing_categories\": [\"Marine Drive 2004 kit or remming assertions\", \"independent records capable of testing them\"],\n   \"question_id\": \"Q008\",\n   \"search_result\": \"NONE_LOCATED\"\n  }\n ]\n,\n \"passages\": [\n  {\n   \"passage_id\": \"FUJ00118194 [96afd914f34a6d18]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118194 [c6a3f30aea74ef53]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"QUALIFICATION\"\n  },\n  {\n   \"passage_id\": \"FUJ00118150 [84580da9923530e1]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118150 [b56b09f85adaf656]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118156 [ddedcf7e319605af]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00119319 [8e6c083f26ba9ab4]\",\n   \"question_id\": \"Q006\",\n   \"role\": \"OPPOSE\"\n  }\n, \n  {\n   \"passage_id\": \"FUJ00118150 [1791de06a5e2df86]\",\n   \"question_id\": \"Q007\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118150 [d12e7cc3531e961d]\",\n   \"question_id\": \"Q007\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118156 [85cf746e5a90ccfe]\",\n   \"question_id\": \"Q007\",\n   \"role\": \"SUPPORT\"\n  },\n  {\n   \"passage_id\": \"FUJ00118194 [e4c3bc45482cc61b]\",\n   \"question_id\": \"Q007\",\n   \"role\": \"QUALIFICATION\"\n  }\n ]\n}",
+  "usage": {
+    "input_tokens": 181364,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2137,
+    "output_tokens_details": {
+      "reasoning_tokens": 1229
+    },
+    "total_tokens": 183501
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 49.422
+}

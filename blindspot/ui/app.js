@@ -29,7 +29,8 @@ let atlasCaseFilter = 0; // index into certificates for highlighting on Overview
 let selectedCase = 0;
 let workspaceTab = 'graph'; // 'graph' | 'walkthrough' | 'narrative' | 'certificate' | 'adversarial'
 let wtPresentMode = false;
-let wtStep = 0; // 0..6 for C1 guided walkthrough
+let wtMode = 'q007'; // 'q007' | 'c1'
+let wtStep = 0; // 0..4 (Q007) or 0..6 (C1)
 let graphState = { zoom: 1, panX: 0, panY: 0, relFilter: 'all', verFilter: 'all', showContext: true, selectedNode: null };
 let activeDocId = 'POL00001313';
 let activeDocData = null;
@@ -37,7 +38,7 @@ let docReadingMode = 'formatted'; // 'formatted' | 'raw'
 let activeSpanIdx = 0;
 let docSearchQuery = '';
 let copyFeedback = '';
-let benchView = 'v2'; // 'v2' | 'v1' | 'heldout' | 'scaling' | 'matrix'
+let benchView = 'discovery'; // 'discovery' | 'v2' | 'v1' | 'heldout' | 'scaling' | 'matrix'
 let liveFilesList = [];
 let liveTitle = 'Operational Evidence Audit';
 let liveObjective = 'Audit whether the reported operational conclusion or discrepancy is independently supported, contradicted, unresolved, or lacks sufficient evidence across the supplied records.';
@@ -302,7 +303,7 @@ function overview() {
           : esc(d.executive_summary || d.objective || '')}</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
           <button class="primary" data-view="workspace">Explore the investigation →</button>
-          ${isRec ? `<button class="outline" id="open-flagship-wt">Launch C1 guided walkthrough</button>` : `<button class="outline" data-view="report">Open investigation report →</button>`}
+          ${isRec ? `<button class="outline" id="open-q007-wt">Launch Q007 guided walkthrough</button><button class="outline" id="open-flagship-wt">Launch C1 guided walkthrough</button>` : `<button class="outline" data-view="report">Open investigation report →</button>`}
         </div>
       </div>
       <aside class="stats">
@@ -707,17 +708,121 @@ function renderWalkthroughVisual(stepIdx) {
     </div>`;
 }
 
-function renderC1Walkthrough() {
-  const st = C1_WALKTHROUGH_STEPS[wtStep];
-  const pct = Math.round(((wtStep + 1) / C1_WALKTHROUGH_STEPS.length) * 100);
+const Q007_WALKTHROUGH_STEPS = [
+  {
+    ch: 'Chapter 1 · The Question (Q007)',
+    title: 'Does a TPS correction delivery log establish financial integrity?',
+    body: 'Question Q007 asks a reviewer to trace Transaction Processing System (TPS) correction delivery and escalation and distinguish them from financial-integrity verification. Inside the 434-record (2.2M-token) corpus, one 2005 Fujitsu specification (FUJ00001967, CS/PRO/111 v5.0) holds all three required passages.',
+    takeaway: 'Full Context recovered 3/3 required passages from FUJ00001967. Adaptive Retrieval (54 records) recovered 0/3.',
+  },
+  {
+    ch: 'Chapter 2 · Passage 1 (D031-P014)',
+    title: 'Delivery: Daily corrections file and load log',
+    body: 'Under release S80, Post Office Ltd forwards daily transaction corrections from POLFS to Fujitsu for onward transmission to branches. A daily file is received and a load log records how many corrections loaded into TPS.',
+    takeaway: 'Establishes the daily correction delivery mechanism and load logging — not whether branch accounts balance.',
+  },
+  {
+    ch: 'Chapter 3 · Passage 2 (D031-P015)',
+    title: 'Escalation: Day J Service Level Target & BIM reporting',
+    body: 'If any transaction corrections cannot be delivered to an individual branch, Fujitsu Management Support Unit (MSU) must raise a Business Incident Management (BIM) report to POL Finance under the Day J Service Level Target.',
+    takeaway: 'Establishes exception escalation for undelivered corrections — still not financial-integrity verification.',
+  },
+  {
+    ch: 'Chapter 4 · Passage 3 (D031-P012)',
+    title: 'Verification limit: Do not use POLMIS to verify financial integrity',
+    body: 'The same specification explicitly warns that there is no formal reconciliation produced between the POLFS and POLMIS transaction streams. POLMIS must therefore not be used to verify financial integrity; Post Office Ltd must use the TPS Report Set and POLFS instead.',
+    takeaway: 'Keeping all three passages together prevents equating a delivery/escalation log with independent financial verification.',
+  },
+  {
+    ch: 'Chapter 5 · Adaptive Retrieval Miss & Open Limits',
+    title: 'Why retrieval missed 0/3 — and what neither arm can automate',
+    body: 'Adaptive retrieval’s 54-record selection cited 23 passages across three other documents (FUJ00090327, an earlier spec FUJ00001627, and ICL Pathway POL00043734) and missed FUJ00001967 completely. Yet even with 3/3 passages found, both arms matched 0/13 registered directed typed relationships and 0/8 complete chains in reconciliation replay.',
+    takeaway: 'Blindspot surfaces the primary source passages for human review; automated relationship chaining remains an open problem (0/13).',
+  },
+];
+
+function renderQ007WalkthroughVisual(stepIdx) {
+  const ed = (RECORDED && RECORDED.evidence_discovery) || {};
+  const q7 = ed.q007 || {};
+  const passages = q7.passages || [];
+  const bDocs = q7.arm_b_selected_docs || [];
+
+  const passageCard = (p, highlightPhrase) => {
+    if (!p) return '<p class="muted">Saved Q007 passage not loaded.</p>';
+    const raw = p.text || '';
+    const idx = highlightPhrase ? raw.indexOf(highlightPhrase) : -1;
+    const htmlText = idx >= 0
+      ? `${esc(raw.slice(0, idx))}<mark>${esc(raw.slice(idx, idx + highlightPhrase.length))}</mark>${esc(raw.slice(idx + highlightPhrase.length))}`
+      : esc(raw);
+    return `
+      <div class="wt-trace-col" style="border-left:3px solid ${p.role === 'opposing' ? 'var(--orange)' : 'var(--blue)'}">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+          <strong>${esc(p.doc_id)} · ${esc(p.passage_id)} (${esc(p.label)})</strong>
+          <span class="tag ${p.role === 'opposing' ? 'amber' : 'verified'}">${p.role === 'opposing' ? 'Opposing / Limit' : 'Required'} · ${p.start}..${p.end}</span>
+        </div>
+        <p style="font-size:12.5px;line-height:1.5;white-space:pre-wrap;margin:0 0 8px">${htmlText}</p>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <small class="muted">SHA-256: <code>${esc((p.sha256 || '').slice(0, 16))}…</code></small>
+          <button class="outline" style="padding:5px 10px;font-size:12px" data-docid="${esc(p.doc_id)}" data-offset="${p.start}" data-len="${p.end - p.start}">Inspect ${esc(p.doc_id)} →</button>
+        </div>
+      </div>`;
+  };
+
+  if (stepIdx === 0) {
+    return `
+      <div class="wt-trace-grid">
+        <div class="wt-trace-col" style="border-left:3px solid var(--orange)">
+          <span class="tag verified">Full Context (434 records)</span>
+          <h4 style="margin:8px 0 4px">3 / 3 Required Passages</h4>
+          <p class="muted" style="margin:0;font-size:12px">Located <code>FUJ00001967</code> (CS/PRO/111 v5.0, 2005): 2/2 decisive + 1/1 opposing passage (${q7.arm_a_total_verified_passages || 25} total verified Q007 passages).</p>
+        </div>
+        <div class="wt-trace-col" style="border-left:3px solid var(--blue)">
+          <span class="tag warn">Adaptive Retrieval (54 records)</span>
+          <h4 style="margin:8px 0 4px">0 / 3 Required Passages</h4>
+          <p class="muted" style="margin:0;font-size:12px">Missed <code>FUJ00001967</code> completely (${q7.arm_b_total_verified_passages || 23} passages cited across ${bDocs.length || 3} other documents).</p>
+        </div>
+      </div>`;
+  }
+  if (stepIdx === 1) return passageCard(passages[0], 'daily transaction corrections file is received');
+  if (stepIdx === 2) return passageCard(passages[1], 'Day J Service Level Target');
+  if (stepIdx === 3) return passageCard(passages[2], 'should therefore not be used\nto verify');
+
+  return `
+    <div style="display:grid;gap:10px">
+      <div class="wt-trace-col" style="border-left:3px solid var(--orange)">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <strong>Adaptive Retrieval Selection on Q007</strong>
+          <span class="tag warn">0/1 Required Docs · 0/3 Passages</span>
+        </div>
+        <ul class="clean" style="margin:8px 0 0;font-size:12.5px">
+          ${bDocs.map(d => `<li><code>${esc(d.doc_id)}</code> — ${esc(d.title)} (${d.count} cited passages)</li>`).join('') || '<li>FUJ00090327, FUJ00001627, POL00043734</li>'}
+        </ul>
+      </div>
+      <div class="wt-trace-col" style="border-left:3px solid var(--blue)">
+        <strong>Reconciliation Replay Disclosure (All 8 Questions)</strong>
+        <p class="muted" style="margin:6px 0 0;font-size:12.5px">Both arms matched <strong>0/13</strong> registered directed typed relationships and completed <strong>0/8</strong> evidence chains. On Q007 specifically, <code>0/2</code> required links matched under frozen direction and type rules.</p>
+      </div>
+    </div>`;
+}
+
+function renderWalkthrough() {
+  const isQ007 = wtMode === 'q007';
+  const steps = isQ007 ? Q007_WALKTHROUGH_STEPS : C1_WALKTHROUGH_STEPS;
+  if (wtStep >= steps.length) wtStep = 0;
+  const st = steps[wtStep];
+  const pct = Math.round(((wtStep + 1) / steps.length) * 100);
   return `
     <div class="walkthrough ${wtPresentMode ? 'presentation-mode' : ''}">
       <div class="wt-topbar">
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <small style="font-weight:700;color:var(--orange)">CHAPTER ${wtStep + 1} OF ${C1_WALKTHROUGH_STEPS.length}</small>
+          <div style="display:flex;gap:6px">
+            <button class="${isQ007 ? 'primary' : 'outline'}" data-wtmode="q007" style="padding:5px 10px;font-size:12px">Q007 · FUJ00001967 (3/3 vs 0/3)</button>
+            <button class="${!isQ007 ? 'primary' : 'outline'}" data-wtmode="c1" style="padding:5px 10px;font-size:12px">C1 · 2008/2010 Cross-Release</button>
+          </div>
+          <small style="font-weight:700;color:var(--orange)">CHAPTER ${wtStep + 1} OF ${steps.length}</small>
           <div class="wt-progress"><i style="width:${pct}%"></i></div>
           <div class="wt-dots">
-            ${C1_WALKTHROUGH_STEPS.map((_, i) => `<button class="wt-dot ${i === wtStep ? 'active' : ''}" data-wt="${i}" title="Chapter ${i + 1}">${i + 1}</button>`).join('')}
+            ${steps.map((_, i) => `<button class="wt-dot ${i === wtStep ? 'active' : ''}" data-wt="${i}" title="Chapter ${i + 1}">${i + 1}</button>`).join('')}
           </div>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap">
@@ -734,11 +839,11 @@ function renderC1Walkthrough() {
           <div class="notice">${esc(st.takeaway)}</div>
           <div style="display:flex;gap:10px;margin-top:16px">
             <button class="outline" id="wt-prev" ${wtStep === 0 ? 'disabled' : ''}>← Previous</button>
-            <button class="primary" id="wt-next" ${wtStep === C1_WALKTHROUGH_STEPS.length - 1 ? 'disabled' : ''}>Next chapter →</button>
+            <button class="primary" id="wt-next" ${wtStep === steps.length - 1 ? 'disabled' : ''}>Next chapter →</button>
           </div>
         </div>
         <div class="wt-visual">
-          ${renderWalkthroughVisual(wtStep)}
+          ${isQ007 ? renderQ007WalkthroughVisual(wtStep) : renderWalkthroughVisual(wtStep)}
         </div>
       </div>
     </div>`;
@@ -807,7 +912,7 @@ function workspace() {
   if (workspaceTab === 'graph') {
     center = renderEvidenceCanvas(c, selectedCase);
   } else if (workspaceTab === 'walkthrough') {
-    center = selectedCase === 0 ? renderC1Walkthrough() : `<p class="muted">Guided walkthrough is curated for C1 (Accounting discrepancies across releases). <button class="outline" data-case="0">Switch to C1 →</button></p>`;
+    center = ACTIVE_MODE === 'recorded' ? renderWalkthrough() : `<p class="muted">Guided walkthroughs are curated for the recorded Horizon investigation.</p>`;
   } else if (workspaceTab === 'narrative') {
     center = `
       ${c.claim_contract ? `
@@ -868,7 +973,7 @@ function workspace() {
         <p class="muted">${esc(c.claim_under_investigation)}</p>
         <div class="subtabs">
           <button class="${workspaceTab === 'graph' ? 'active' : ''}" data-wtab="graph">Evidence Graph</button>
-          ${selectedCase === 0 && ACTIVE_MODE === 'recorded' ? `<button class="${workspaceTab === 'walkthrough' ? 'active' : ''}" data-wtab="walkthrough">Flagship Walkthrough</button>` : ''}
+          ${ACTIVE_MODE === 'recorded' ? `<button class="${workspaceTab === 'walkthrough' ? 'active' : ''}" data-wtab="walkthrough">Guided Walkthrough</button>` : ''}
           <button class="${workspaceTab === 'narrative' ? 'active' : ''}" data-wtab="narrative">Narrative &amp; Quotes</button>
           <button class="${workspaceTab === 'certificate' ? 'active' : ''}" data-wtab="certificate">${ACTIVE_MODE === 'recorded' ? 'Assessment (7D)' : 'Assessment'}</button>
           <button class="${workspaceTab === 'adversarial' ? 'active' : ''}" data-wtab="adversarial">Adversarial Review</button>
@@ -1090,6 +1195,8 @@ function buildScatterSvg(v2, v1Map) {
 }
 
 function benchmark() {
+  const ed = RECORDED.evidence_discovery;
+  if (benchView === 'discovery' && !ed) benchView = 'v2';
   const v2 = RECORDED.v2_benchmark || [];
   const v1 = RECORDED.v1_benchmark || [];
   const v1Map = Object.fromEntries(v1.map(r => [r.arm, r]));
@@ -1098,7 +1205,53 @@ function benchmark() {
   const matrix = RECORDED.v2_per_case_matrix || [];
 
   let body = '';
-  if (benchView === 'v2') {
+  if (benchView === 'discovery' && ed) {
+    const a = ed.arm_a;
+    const b = ed.arm_b;
+    const pctA = ((a.passages_found / a.passages_total) * 100).toFixed(1);
+    const pctB = ((b.passages_found / b.passages_total) * 100).toFixed(1);
+    const ratio = (a.discovery_input_tokens / b.discovery_input_tokens).toFixed(2);
+    body = `
+      <div class="notice" style="margin-bottom:16px">
+        <strong>Evidence-discovery positioning &amp; open limits:</strong> Blindspot is an evidence discovery and human-review investigation platform, not an autonomous verdict engine. On these 8 development cases (with frozen passage targets), both arms matched <strong>${a.relationships_matched}/${a.relationships_total}</strong> registered directed typed relationships and completed <strong>${a.complete_chains}/${a.total_questions}</strong> evidence chains. Q007 accounts for the entire net passage difference (3/3 vs 0/3); across the other 7 questions, each arm recovered 12 passages with different misses. Do not treat development cases as fresh held-out validation or as universal full-context superiority.
+      </div>
+      <div class="chart-grid">
+        <div class="chart-box">
+          <h4>Required Passages Recovered (/${a.passages_total})</h4>
+          <div class="bars">
+            <div class="barrow"><span>Full context (434 docs)</span><div class="bar savant"><i style="width:${pctA}%"></i></div><b>${a.passages_found}/${a.passages_total} (${pctA}%)</b></div>
+            <div class="barrow"><span>Adaptive retrieval (54 docs)</span><div class="bar"><i style="width:${pctB}%"></i></div><b>${b.passages_found}/${b.passages_total} (${pctB}%)</b></div>
+          </div>
+          <small>Both arms used Savant High, the same 8 questions, and the same passage verification rules.</small>
+        </div>
+        <div class="chart-box">
+          <h4>Relationship Chaining &amp; Source Resolution</h4>
+          <div class="bars">
+            <div class="barrow"><span>Source refs resolved (Full)</span><div class="bar savant"><i style="width:${(a.verified_refs / a.attempted_refs) * 100}%"></i></div><b>${a.verified_refs}/${a.attempted_refs}</b></div>
+            <div class="barrow"><span>Source refs resolved (Retr.)</span><div class="bar"><i style="width:${(b.verified_refs / b.attempted_refs) * 100}%"></i></div><b>${b.verified_refs}/${b.attempted_refs}</b></div>
+            <div class="barrow"><span>Directed typed links (Both)</span><div class="bar"><i style="width:0%"></i></div><b>0/${a.relationships_total}</b></div>
+            <div class="barrow"><span>Complete chains (Both)</span><div class="bar"><i style="width:0%"></i></div><b>0/${a.total_questions}</b></div>
+          </div>
+          <small>All 138 full-context references resolved to source text; automated chaining remains 0/13.</small>
+        </div>
+      </div>
+      <div class="scroll"><table><thead><tr><th>Measure</th><th>Full context (434 records)</th><th>Adaptive retrieval (54 records)</th></tr></thead><tbody>
+        <tr><td><strong>Required passages recovered</strong></td><td><strong>${a.passages_found}/${a.passages_total} (${pctA}%)</strong></td><td>${b.passages_found}/${b.passages_total} (${pctB}%)</td></tr>
+        <tr><td>Decisive passages</td><td><strong>${a.decisive_found}/${a.decisive_total}</strong></td><td>${b.decisive_found}/${b.decisive_total}</td></tr>
+        <tr><td>Opposing passages</td><td><strong>${a.opposing_found}/${a.opposing_total}</strong></td><td>${b.opposing_found}/${b.opposing_total}</td></tr>
+        <tr><td>Required question–document pairs</td><td><strong>${a.required_docs_found}/${a.required_docs_total}</strong></td><td>${b.required_docs_found}/${b.required_docs_total}</td></tr>
+        <tr><td>Questions with every required passage</td><td><strong>${a.complete_questions}/${a.total_questions}</strong></td><td>${b.complete_questions}/${b.total_questions}</td></tr>
+        <tr><td>Returned references resolving to source text</td><td><strong>${a.verified_refs}/${a.attempted_refs}</strong></td><td>${b.verified_refs}/${b.attempted_refs}</td></tr>
+        <tr><td>Discovery input tokens (provider-reported)</td><td>${a.discovery_input_tokens.toLocaleString('en-US')} (${ratio}×)</td><td>${b.discovery_input_tokens.toLocaleString('en-US')}</td></tr>
+        <tr><td>Registered directed typed relationships matched</td><td>${a.relationships_matched}/${a.relationships_total}</td><td>${b.relationships_matched}/${b.relationships_total}</td></tr>
+        <tr><td>Complete evidence chains</td><td>${a.complete_chains}/${a.total_questions}</td><td>${b.complete_chains}/${b.total_questions}</td></tr>
+      </tbody></table></div>
+      <div style="margin:14px 0"><button class="primary" id="open-q007-from-bench">Open Q007 guided walkthrough (FUJ00001967 · 3/3 vs 0/3) →</button></div>
+      <h3>Question-by-Question Discovery &amp; Reconciliation</h3>
+      <div class="scroll"><table><thead><tr><th>Case</th><th>Question</th><th>Full Context Passages</th><th>Retrieval Passages</th><th>Links Matched (A / B)</th></tr></thead><tbody>
+      ${ed.per_question.map(q => `<tr style="${q.question_id === 'Q007' ? 'background:rgba(201,77,22,0.06)' : ''}"><td><strong>${esc(q.question_id)}</strong></td><td>${esc(q.question)}</td><td><span class="tag ${q.a_complete ? 'verified' : ''}">${q.a_anchors}/${q.expected_passages}</span></td><td><span class="tag ${q.b_complete ? 'verified' : (q.b_anchors === 0 ? 'warn' : '')}">${q.b_anchors}/${q.expected_passages}</span></td><td>${q.a_links_matched}/${q.expected_links} · ${q.b_links_matched}/${q.expected_links}</td></tr>`).join('')}
+      </tbody></table></div>`;
+  } else if (benchView === 'v2') {
     const blindV2 = v2.filter(r => armDisplay(r.arm).blind);
     const assistedV2 = v2.filter(r => !armDisplay(r.arm).blind);
     body = `
@@ -1150,8 +1303,9 @@ function benchmark() {
 
   return `
     <div class="eyebrow">Methods / Benchmark laboratory</div>
-    <h1>Reasoning benchmark.</h1>
+    <h1>Evidence discovery &amp; historical reasoning benchmarks.</h1>
     <div class="subtabs">
+      ${ed ? `<button class="${benchView === 'discovery' ? 'active' : ''}" data-bview="discovery">Evidence Discovery (15/23 vs 12/23)</button>` : ''}
       <button class="${benchView === 'v2' ? 'active' : ''}" data-bview="v2">v2 Epistemic Rescore</button>
       <button class="${benchView === 'v1' ? 'active' : ''}" data-bview="v1">v1 Latency &amp; Tokens</button>
       <button class="${benchView === 'matrix' ? 'active' : ''}" data-bview="matrix">Per-Case Matrix</button>
@@ -1299,8 +1453,10 @@ function render(v) {
   // Overview Atlas events
   const atlasSel = document.querySelector('#atlas-case-select');
   if (atlasSel) atlasSel.onchange = e => { atlasCaseFilter = Number(e.target.value); render('overview'); };
+  const openQ7 = document.querySelector('#open-q007-wt');
+  if (openQ7) openQ7.onclick = () => { wtMode = 'q007'; wtStep = 0; workspaceTab = 'walkthrough'; navigate('workspace'); };
   const openWt = document.querySelector('#open-flagship-wt');
-  if (openWt) openWt.onclick = () => { selectedCase = 0; workspaceTab = 'walkthrough'; navigate('workspace'); };
+  if (openWt) openWt.onclick = () => { selectedCase = 0; wtMode = 'c1'; wtStep = 0; workspaceTab = 'walkthrough'; navigate('workspace'); };
 
   const tip = document.querySelector('#atlas-tooltip');
   document.querySelectorAll('.atlas-mark').forEach(r => {
@@ -1356,7 +1512,7 @@ function render(v) {
   const wtPres = document.querySelector('#wt-present');
   const wtExit = document.querySelector('#wt-exit');
   if (wtPrev) wtPrev.onclick = () => { wtStep = Math.max(0, wtStep - 1); render('workspace'); };
-  if (wtNext) wtNext.onclick = () => { wtStep = Math.min(C1_WALKTHROUGH_STEPS.length - 1, wtStep + 1); render('workspace'); };
+  if (wtNext) wtNext.onclick = () => { const max = (wtMode === 'q007' ? Q007_WALKTHROUGH_STEPS.length : C1_WALKTHROUGH_STEPS.length) - 1; wtStep = Math.min(max, wtStep + 1); render('workspace'); };
   if (wtRep) wtRep.onclick = () => { wtStep = 0; render('workspace'); };
   if (wtPres) wtPres.onclick = () => { wtPresentMode = !wtPresentMode; render('workspace'); };
   if (wtExit) wtExit.onclick = () => { wtPresentMode = false; workspaceTab = 'graph'; render('workspace'); };
@@ -1522,7 +1678,9 @@ document.addEventListener('click', e => {
   if (b.dataset.case !== undefined) { selectedCase = Number(b.dataset.case); graphState.selectedNode = null; render('workspace'); }
   if (b.dataset.wtab) { workspaceTab = b.dataset.wtab; render('workspace'); }
   if (b.dataset.wt !== undefined) { wtStep = Number(b.dataset.wt); render('workspace'); }
+  if (b.dataset.wtmode) { wtMode = b.dataset.wtmode; wtStep = 0; render('workspace'); }
   if (b.dataset.bview) { benchView = b.dataset.bview; render('benchmark'); }
+  if (b.id === 'open-q007-from-bench') { wtMode = 'q007'; wtStep = 0; workspaceTab = 'walkthrough'; navigate('workspace'); }
   if (b.dataset.rmfile !== undefined) { liveFilesList.splice(Number(b.dataset.rmfile), 1); render('new'); }
   if (b.dataset.docid) {
     activeDocId = b.dataset.docid;
@@ -1536,7 +1694,8 @@ document.addEventListener('click', e => {
 
 document.addEventListener('keydown', e => {
   if (location.hash.slice(1) === 'workspace' && workspaceTab === 'walkthrough') {
-    if (e.key === 'ArrowRight' && wtStep < C1_WALKTHROUGH_STEPS.length - 1) { wtStep++; render('workspace'); }
+    const max = (wtMode === 'q007' ? Q007_WALKTHROUGH_STEPS.length : C1_WALKTHROUGH_STEPS.length) - 1;
+    if (e.key === 'ArrowRight' && wtStep < max) { wtStep++; render('workspace'); }
     if (e.key === 'ArrowLeft' && wtStep > 0) { wtStep--; render('workspace'); }
   }
   if (e.key === 'Escape' && graphState.selectedNode) { graphState.selectedNode = null; render('workspace'); }

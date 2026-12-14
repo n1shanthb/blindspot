@@ -1,0 +1,1331 @@
+{
+  "groups": {
+    "Q001": {
+      "D022-P001": [
+        "SUPPORT"
+      ],
+      "D022-P002": [
+        "SUPPORT"
+      ],
+      "D022-P003": [
+        "SUPPORT"
+      ],
+      "D022-P004": [
+        "SUPPORT"
+      ],
+      "D186-P003": [
+        "SUPPORT"
+      ],
+      "D186-P004": [
+        "SUPPORT"
+      ],
+      "D186-P005": [
+        "QUALIFICATION"
+      ],
+      "D186-P006": [
+        "SUPPORT"
+      ],
+      "D186-P008": [
+        "SUPPORT"
+      ],
+      "D186-P010": [
+        "OPPOSE"
+      ],
+      "D186-P013": [
+        "SUPPORT"
+      ],
+      "D186-P014": [
+        "OPPOSE"
+      ]
+    },
+    "Q002": {
+      "D263-P005": [
+        "SUPPORT"
+      ],
+      "D263-P006": [
+        "SUPPORT"
+      ],
+      "D263-P008": [
+        "QUALIFICATION"
+      ],
+      "D263-P010": [
+        "SUPPORT"
+      ],
+      "D263-P011": [
+        "SUPPORT"
+      ],
+      "D180-P002": [
+        "SUPPORT"
+      ],
+      "D180-P004": [
+        "SUPPORT"
+      ],
+      "D156-P007": [
+        "OPPOSE"
+      ],
+      "D271-P001": [
+        "SUPPORT"
+      ],
+      "D306-P001": [
+        "OPPOSE"
+      ],
+      "D306-P003": [
+        "SUPPORT"
+      ],
+      "D304-P003": [
+        "SUPPORT"
+      ],
+      "D304-P004": [
+        "SUPPORT"
+      ]
+    },
+    "Q003": {
+      "D144-P001": [
+        "SUPPORT"
+      ],
+      "D144-P002": [
+        "SUPPORT"
+      ],
+      "D144-P008": [
+        "SUPPORT"
+      ],
+      "D144-P009": [
+        "SUPPORT"
+      ],
+      "D144-P015": [
+        "OPPOSE"
+      ],
+      "D144-P026": [
+        "SUPPORT"
+      ],
+      "D144-P027": [
+        "QUALIFICATION"
+      ],
+      "D144-P028": [
+        "QUALIFICATION"
+      ],
+      "D289-P001": [
+        "OPPOSE"
+      ],
+      "D289-P002": [
+        "OPPOSE"
+      ],
+      "D289-P010": [
+        "SUPPORT"
+      ],
+      "D291-P002": [
+        "SUPPORT"
+      ],
+      "D291-P003": [
+        "SUPPORT"
+      ],
+      "D291-P021": [
+        "SUPPORT"
+      ],
+      "D291-P029": [
+        "SUPPORT"
+      ],
+      "D291-P032": [
+        "SUPPORT"
+      ],
+      "D291-P034": [
+        "SUPPORT"
+      ],
+      "D291-P044": [
+        "SUPPORT"
+      ],
+      "D291-P045": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "D299-P001": [
+        "SUPPORT"
+      ],
+      "D299-P002": [
+        "SUPPORT"
+      ],
+      "D299-P006": [
+        "OPPOSE"
+      ],
+      "D301-P005": [
+        "SUPPORT"
+      ],
+      "D301-P006": [
+        "SUPPORT"
+      ],
+      "D301-P007": [
+        "SUPPORT"
+      ],
+      "D301-P009": [
+        "SUPPORT"
+      ],
+      "D301-P010": [
+        "OPPOSE"
+      ],
+      "D301-P011": [
+        "SUPPORT"
+      ],
+      "D309-P002": [
+        "SUPPORT"
+      ],
+      "D309-P005": [
+        "SUPPORT"
+      ],
+      "D309-P006": [
+        "OPPOSE"
+      ],
+      "D309-P007": [
+        "OPPOSE"
+      ],
+      "D309-P010": [
+        "OPPOSE"
+      ],
+      "D307-P013": [
+        "SUPPORT"
+      ],
+      "D307-P037": [
+        "SUPPORT"
+      ],
+      "D307-P042": [
+        "SUPPORT"
+      ],
+      "D307-P051": [
+        "OPPOSE"
+      ]
+    },
+    "Q005": {
+      "D091-P001": [
+        "SUPPORT"
+      ],
+      "D091-P003": [
+        "SUPPORT"
+      ],
+      "D091-P005": [
+        "OPPOSE"
+      ],
+      "D091-P006": [
+        "SUPPORT"
+      ],
+      "D091-P008": [
+        "SUPPORT"
+      ],
+      "D091-P009": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q006": {
+      "D002-P002": [
+        "SUPPORT"
+      ],
+      "D002-P003": [
+        "SUPPORT"
+      ],
+      "D002-P026": [
+        "SUPPORT"
+      ],
+      "D002-P027": [
+        "SUPPORT"
+      ],
+      "D003-P001": [
+        "SUPPORT"
+      ],
+      "D003-P006": [
+        "QUALIFICATION"
+      ],
+      "D003-P009": [
+        "SUPPORT"
+      ],
+      "D003-P010": [
+        "SUPPORT"
+      ],
+      "D003-P012": [
+        "SUPPORT"
+      ],
+      "D004-P023": [
+        "SUPPORT"
+      ],
+      "D004-P024": [
+        "SUPPORT"
+      ],
+      "D007-P001": [
+        "QUALIFICATION"
+      ],
+      "D165-P013": [
+        "SUPPORT"
+      ],
+      "D165-P014": [
+        "SUPPORT"
+      ],
+      "D226-P006": [
+        "SUPPORT"
+      ],
+      "D226-P007": [
+        "SUPPORT"
+      ],
+      "D226-P008": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q007": {
+      "D333-P002": [
+        "SUPPORT"
+      ],
+      "D333-P003": [
+        "SUPPORT"
+      ],
+      "D333-P101": [
+        "SUPPORT"
+      ],
+      "D333-P103": [
+        "SUPPORT"
+      ],
+      "D333-P104": [
+        "SUPPORT"
+      ],
+      "D333-P111": [
+        "SUPPORT"
+      ],
+      "D333-P114": [
+        "SUPPORT"
+      ],
+      "D333-P166": [
+        "SUPPORT"
+      ],
+      "D013-P012": [
+        "SUPPORT"
+      ],
+      "D013-P019": [
+        "SUPPORT"
+      ],
+      "D013-P020": [
+        "SUPPORT"
+      ],
+      "D013-P035": [
+        "SUPPORT"
+      ],
+      "D013-P046": [
+        "SUPPORT"
+      ],
+      "D013-P047": [
+        "SUPPORT"
+      ],
+      "D013-P048": [
+        "SUPPORT"
+      ],
+      "D013-P049": [
+        "SUPPORT"
+      ],
+      "D013-P051": [
+        "SUPPORT"
+      ],
+      "D013-P057": [
+        "SUPPORT"
+      ],
+      "D013-P069": [
+        "SUPPORT"
+      ],
+      "D226-P019": [
+        "SUPPORT"
+      ],
+      "D226-P020": [
+        "SUPPORT"
+      ],
+      "D226-P022": [
+        "SUPPORT"
+      ],
+      "D226-P023": [
+        "SUPPORT"
+      ]
+    },
+    "Q008": {
+      "D312-P002": [
+        "SUPPORT"
+      ],
+      "D312-P008": [
+        "SUPPORT"
+      ],
+      "D312-P009": [
+        "SUPPORT"
+      ],
+      "D312-P010": [
+        "SUPPORT"
+      ],
+      "D312-P012": [
+        "SUPPORT"
+      ],
+      "D312-P016": [
+        "OPPOSE"
+      ],
+      "D312-P017": [
+        "OPPOSE"
+      ],
+      "D312-P018": [
+        "OPPOSE"
+      ],
+      "D314-P002": [
+        "SUPPORT"
+      ],
+      "D314-P003": [
+        "OPPOSE"
+      ],
+      "D314-P004": [
+        "OPPOSE"
+      ],
+      "D314-P005": [
+        "SUPPORT"
+      ],
+      "D314-P011": [
+        "SUPPORT"
+      ],
+      "D316-P005": [
+        "SUPPORT"
+      ],
+      "D316-P006": [
+        "SUPPORT"
+      ],
+      "D316-P008": [
+        "SUPPORT"
+      ],
+      "D316-P009": [
+        "SUPPORT"
+      ],
+      "D316-P011": [
+        "SUPPORT"
+      ],
+      "D338-P040": [
+        "SUPPORT"
+      ],
+      "D338-P041": [
+        "SUPPORT"
+      ]
+    }
+  },
+  "edges": [],
+  "invalid_edges": [
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00001313:D022-P001",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "The 2008 Peak call for Branch 106129 attributes the non-zero trading position, receipts and payments mismatch and incorrect discrepancy to known software problem PC0153498 and targets release T80, which supports the reported 2008 explanation while leaving the 2010 FAD138824 case unaddressed."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00001313:D022-P002",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It records the affected stock unit and the positive trading position for 106129 and shows the problem being notified onward, which supports the 2008 attribution but does not identify an individual cause beyond the known software problem."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00001313:D022-P003",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It records the defect cause as a development code fault and the transfer to MSU with a final BIMS issued to POL, supporting the 2008 software attribution while showing it was handled as a code fault rather than a migration loss."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00001313:D022-P004",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It shows 106129 being closed after investigation with the defect cause still recorded as development code, which supports the 2008 explanation but limits individual attribution because the record does not tie the discrepancy to a named release beyond T80."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P003",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It identifies 122946 as a migration-related case separate from the receipts and payments group, with a TP4-to-TP5 rollover on 11 August and a centrally settled gain, which distinguishes its cause from the 2008 software problem."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P004",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It explains that opening figures for TP4/BP5 were not copied into the Branch Database after a migration knock-on, so the TP rollover treated stock and cash as gain and produced the non-zero trading position, which is a different recorded cause from the 2008 code fault."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P005",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It limits attribution by saying the loss of opening figures is not fully understood, that further migration investigation has little benefit, that other affected branches lacked non-zero positions or large gains, and that the 45.82 discrepancy may need adjustment."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P006",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It seeks records of actions taken by Fujitsu or POL to resolve the migration issue and information about branch 113459, which is material to tracing what was recorded but does not establish a cause for FAD138824."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P008",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It characterises 122946 as a migration case in which the branch lost opening figures and explains why it was removed from the main spreadsheet, which supports the separation of migration losses from the main receipts and payments issue."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P010",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It separates 122946, 113459 and 374632 from the main receipts and payments problem, attributing them to lost opening figures or different event profiles, which opposes treating them as instances of a single cause."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P013",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It confirms that 122946 is different and that 113459 lacks the 902/903 events, so it should be investigated separately rather than grouped with the main issue, which limits any single-cause attribution."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "POL00029719:D186-P014",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "It notes no 902/903 events from the branch, treats 374632 as different, and narrows the only lost discrepancy above \u00a31000 to 220222, which further limits attribution of the 2010 discrepancies."
+    },
+    {
+      "question_id": "Q001",
+      "from_passage_id": "NOT_LOCATED",
+      "to_passage_id": "Q001",
+      "type": "QUALIFIES",
+      "explanation": "A FAD138824-specific call record and any release context for the 2010 discrepancy are not located in this input, so the 2010 cause and version cannot be traced here."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083667:D263-P005",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "The Callendar Square call records a stock unit transfer from node 7 to node 2 and a timeout event storm, with the branch having had the problem repeatedly in five weeks, which supports the timeout-storm mechanism."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083667:D263-P006",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It attributes the problem to a timeout event storm, notes PC0126376 already with development, and records that a retried balance succeeded while a transfer was not accepted twice, so there was no receipts and payments problem, though green giro reports were inconsistent with the cash account."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083667:D263-P008",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It states that the timeout events were apparently fixed in a new Riposte version released at S90 under PC0126376, which limits how far the pre-S90 mechanism explains later behaviour."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083667:D263-P010",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "After S90 distribution it reports timeout events across the estate sharply down with no per-counter storms, concluding that the Riposte change was effective before closing the call, which supports the post-S90 account."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083667:D263-P011",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It records the defect cause as development code at closure, which supports the software-fault explanation rather than a pure user-error explanation."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "FUJ00083721:D271-P001",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "Anne Chambers links the Callendar Square problem to a KEL and reports that it produced a discrepancy plus a receipts and payments mismatch when it persisted and rolled over, along with a flood of NT events that SMC should have noticed."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00070133:D304-P003",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It reports Fujitsu's account that the Callendar Square problem arose when stock was transferred between stock units and applied only where more than one position or stock unit existed, which scopes the mechanism."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00070133:D304-P004",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It repeats the multi-stock-unit condition and asks what was found at other branches and what POL and Fujitsu did, which is material to the scope of the mechanism."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00070135:D306-P001",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It says Anne Chambers would not claim no problem since Castleton's dismissal but would say none serious was elevated, that the glitch was known in 2004, that initial helpdesk response was usually user error, and that it was limited to counters with more than one stock unit, which opposes a broad post-S90 absence-of-problem inference."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00070135:D306-P003",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It records that the error was withdrawn and the unit removed, and that other branches in the statement were not investigated due to urgency, which supports the multi-stock-unit explanation while limiting its scope."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00029638:D180-P002",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It dates the fix to S90 rollout in February/March 2006 after the problem was first raised in September 2005, which supports the post-S90 account and fixes the relevant version."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "POL00029638:D180-P004",
+      "to_passage_id": "Q002",
+      "type": "QUALIFIES",
+      "explanation": "It describes duplicate transactions from re-input SMPRs and explains that a cash or stock transfer accepted more than once on different counters would produce a receipts and payments mismatch when the stock unit was next balanced, which supports the mechanism."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P001",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "PC0247207 is opened as a Dalmellington Outreach call covering PC0246997 and PC0246949, with target release HNG-X Rel. Ind. and priority C, which establishes the call linkage."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P002",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records the mail-generated incident, the SSC Adhoc Request product, the originator, and the request to check for an existing KEL or raise one, which supports the procedural route of the remedy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P008",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records repeated rems in the transaction log, four other outreach instances, that all but one removed the discrepancy by a rem out for the excess, that branch 224843 might do the same under NBSC advice, and that no fix will retrospectively change branch accounts."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P009",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It argues NBSC can resolve the discrepancy in the meantime even while Fujitsu investigates, which supports the proposed remedy rather than waiting for a code fix."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P015",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "NBSC is unwilling to advise because there is no process for this issue, it cannot see the branch's back-end accounting, the loss is already large, and advice could make matters worse, which opposes the proposed remedy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P026",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It relays Fujitsu's request that the branch remove the discrepancy by completing a rem out for the excess and records a KEL raised for the issue, which supports the remedy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P027",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It closes the call as an administrative response with a general procedure defect cause, which qualifies the proposed technical remedy as a procedural closure."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "POL00028742:D144-P028",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "PC0247207 is closed as a general procedure matter, so it does not record a technical fix for the discrepancy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085838:D289-P001",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It reports that PC0246997 was used by development, that a code fix exists but needs testing and release, and that LST could not take it into Release 12.88 without significant impact, which opposes an immediate code-fix remedy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085838:D289-P002",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It proposes avoiding the condition by warning postmasters not to press enter repeatedly and including a KEL in Release 13.05, which is a user-avoidance remedy rather than a branch-level correction."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085838:D289-P010",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It relays the four other outreach instances and the view that a rem out for the excess corrected the system cash holding, with NBSC to advise branch 224843."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P002",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records a \u00a324,000 discrepancy, four similar branches in two months, three resolved by remming out the excess, and explains that branch-to-branch rems remove the discrepancy because Horizon has no cross-branch accounting."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P003",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records PC0246997 and PC0246949 opening in October 2015, a target release of HNG-X 12.11, and NBSC's confirmation that the issue was not user error but required Fujitsu investigation."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P021",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records a clerk pressing Enter four times after delivery receipts and a rem in transaction being repeated, which supports the repeated-rem mechanism."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P029",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It reproduces the issue on a test system through an interrupted login and repeated Enter presses that printed rem in slips, which supports the mechanism."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P032",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It attributes the fault to code not cleaning up after a force logoff during post-login checks and identifies the CBA state and related code areas, which supports a code-fix remedy."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P034",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records reproduction of two scenarios, resolution after a code patch, and a proposed hot fix whose impact was weighed against avoidability."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P044",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It records completed LST testing that interrupted-login rem ins now work without duplication and the fix being released to live through the counter application in January 2016."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": "FUJ00085913:D291-P045",
+      "to_passage_id": "Q003",
+      "type": "QUALIFIES",
+      "explanation": "It closes PC0246997 with a software fix available and a development code root cause after the KEL was updated, which resolves the remedy question at code level while the earlier records show the interim rem-out route."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086578:D299-P001",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "The FAD111025 call records continuing phantom transactions for months and a target date in July 2001, which establishes the incident."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086578:D299-P002",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records two resistance monitors being sent, one replaced as faulty, the replaced monitor being blamed, the touch-sensitive finish icon being hard to use, items appearing away from the counter, and high-resistance monitors being fitted, which supports a hardware explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086578:D299-P006",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "After significant monitoring it reports no definitive link between equipment or environmental issues and any particular event, only possible correlations, which opposes a hardware-only explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P005",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records a decision to replace all kit to eliminate the problems, with the kit due to be swapped and returned to third-line support, which supports hardware replacement as a response."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P006",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records SSC recommending a kit change, the kit being swapped and monitored, references updated, and the outlet having exhausted many courses of action."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P007",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records replacement of all kit and cables on both counter positions, a Comtest rig, a resistive monitor, no evidence from the swipe head, and no relevant trends, which supports hardware replacement but not a confirmed hardware cause."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P009",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records that much of the work was advice and guidance, that further training for the postmaster was suggested, and that changing the old ISDN line would be expensive when user error might be at fault, which supports a user-error competing explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P010",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records training being arranged and then cancelled because the postmaster said he did not need it, the postmaster reporting that phantom transactions had stopped, and no remaining outlet issue, which opposes a continuing hardware cause."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086579:D301-P011",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records many remaining calls as simple reversals, reduced call volume, and agreement to close the problem because little else could be done, which supports the user-error/closure explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086680:D307-P013",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records ongoing phantom transactions despite keyboard and monitor swaps, with a TV licence appearing after a BT bill scan and the clerk discarding the transaction."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086680:D307-P037",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records a linked call in which Romec replaced the whole kit and split ferret cables were fitted, yet the postmaster reported the problem worsening, which qualifies the hardware-replacement explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086680:D307-P042",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records a BT bill producing an extra TV licence and TV stamp in the stack, the scanner lead being kept away, Comtest readings correlated with performance data, and resistive screens recommended."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086680:D307-P051",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It closes the call as no fault in product, stating that phantom transactions had not been proven where user error was excluded and that every case could be attributed to a user-error-related cause, which opposes the hardware explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086682:D309-P002",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It lists Old Isleworth 111025 among offices under investigation for phantom transactions and records that third-line investigation was awaited."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086682:D309-P005",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records Cefn Glas closing after collars, mains filters and an alarm box fix, complete kit replacement failing at Old Isleworth, Comfest diagnostics being installed, and four suspected causes: faulty screen or keyboard, faulty screen power supply, user error, and external environmental influence."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086682:D309-P006",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records that environmental effects were believed to be the cause, that ComfEst and performance monitoring were meant to identify interference, that SSC was developing diagnostics, and that Old Isleworth then looked like user error, which opposes a purely hardware explanation."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086682:D309-P007",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records Old Isleworth phantoms continuing with a resistive monitor, no logical explanation other than user error, the postmaster refusing observation, counter-position swaps being tried, Comtest showing nothing at Gamesley, and Riddings closing after user errors were highlighted."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "FUJ00086682:D309-P010",
+      "to_passage_id": "Q004",
+      "type": "QUALIFIES",
+      "explanation": "It records the master spreadsheet being updated with all calls resolved and no underlying cause of phantom transactions, each attributed to hardware, interference or user error, for POL closure discussion, which opposes any single-cause conclusion."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P001",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "PC0052526 is opened for a \u00a3159 cash shortfall and a \u00a3155 cheque shortfall on balance, with a target date, which separates the two discrepancy types at the outset."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P003",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "It records \u00a3155 in cheques in adjusted stock, \u00a3347 remmed out the previous Tuesday, the \u00a3155 remaining unremovable, a minus \u00a3155 cheque rollover, and checks for rem reversals, a wrong figure remmed out, or a POCL cheque remmed in incorrectly."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P005",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "It states that the matter was a training issue rather than a software problem and that SSC did not provide a find-the-transaction service, so the postmaster had to use the transaction log more creatively, which opposes a software explanation."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P006",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "It records the call being reopened to examine how a transaction appeared after a report was cut off and the only person in the stock unit had gone home."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P008",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "It records the cheque report showing 4768.22 on 1 August against a rem out of 4923.22, giving the \u00a3155 difference, which accounts for the cheque discrepancy."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "FUJ00066821:D091-P009",
+      "to_passage_id": "Q005",
+      "type": "QUALIFIES",
+      "explanation": "It records that the stock was adjusted by \u00a3155 and \u00a3155 more was remmed out than listed, after which the branch was content and the call closed as no fault in product with a user-knowledge defect cause, which qualifies the closure as a manual correction rather than a software fix."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001367:D003-P001",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It identifies the EPOSS/TIP logical design as a draft design specification whose scope is reconciling counter EPOSS transactions through to POCL TIP and the weekly cash account statements."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001367:D003-P006",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It qualifies the specification by defining the trading day and noting that report layouts are to change in line with the low-level design and that approval authorities remain to be defined."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001367:D003-P009",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It lists the report layouts and failure scenarios that the design covers, which shows the specification is a design-level document rather than an operational procedure."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001367:D003-P010",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It limits scope to POCL infrastructure reconciliation of transaction and cash account details against counter capture and states that the detail is only adequate to let POCL judge the business requirement."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001367:D003-P012",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It describes reconciliation of cash account period data and stock holdings and cash account lines across the TIP interface, delivered through new OPS and TPS functionality."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000776:D004-P023",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "The automated payment procedure includes management of reconciliation incidents but excludes detailed EPOSS reconciliation, reference data error management, and hardware, software, communications or operational incidents without direct impact on automated payment accounting records."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000776:D004-P024",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It further excludes POCL settlement and client processes and states the purpose as a process framework for managing and resolving automated payment reconciliation incidents."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000758:D002-P002",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It records joint ICL Pathway and POCL authorship, EPOSS Reconciliation Panel review, the December 1998 to April 1999 work period, and that exceptions may arise from user error, reference data error, hardware, communications or software failure."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000758:D002-P003",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It states that automated payment reconciliation and reference data error management are covered in separate documents and that this document concentrates on EPOSS products, stock unit balancing and cash account production on NR2."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000758:D002-P026",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It defines scope to include EPOSS reconciliation incident detection and resolution and OBCS business incidents affecting settlement while excluding detailed APS reconciliation, reference data error management, and incidents without direct EPOSS accounting impact."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00000758:D002-P027",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It excludes external supplies, detailed POCL settlement and client processes and describes the purpose as supporting local procedures."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00001567:D007-P001",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "The APS procedure is a draft version 1.0 dated 2 July 2001 with no release specified, which limits how far it can be treated as a settled specification."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00079885:D165-P013",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It refers to CCD definitions for data and not-data errors and to the associated TPS reconciliation procedure where an incident causes a TIP reconciliation or settlement error."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "FUJ00079885:D165-P014",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It defines the APS procedure's scope as APS report distribution, end-to-end reconciliation and associated APS business incidents including report differences, delayed transactions, software faults, client enquiries and TPS output file delivery failures."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00043734:D226-P006",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It describes the TPS report set as reconciling EPOSS data with TIP and daily transaction data with cash account data at the end of the cash account period and as identifying counter and harvesting exceptions."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00043734:D226-P007",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It limits the procedure to MSU handling of TPS report exceptions and POCL-raised incidents, including raising HSH incidents and BIMS reports, and notes that BIMS replaced RED from January 2000 subject to agreement."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "POL00043734:D226-P008",
+      "to_passage_id": "Q006",
+      "type": "QUALIFIES",
+      "explanation": "It says BIMS reports are used subject to agreement and that if BIMS cannot be delivered by January 2000 the existing RED reports continue, and it disclaims discussion of individual report format or content."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P012",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It describes the TPS report set as reconciling EPOSS counter transactions with TIP data and daily transactions with cash account data, identifying errors in counter transactions or transmission."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P019",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It defines business incidents as symptoms of an underlying cause affecting reconciliation or settlement information, categorised as data or not-data errors."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P020",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It defines system incidents as the underlying cause, covering file rejections, non-delivery and TPS report set delivery failures, with BIMS advising POL to expect a business incident."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P035",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It states that BIMS and MER communicate the resolution of the symptom rather than the cause, which distinguishes notification from verification of financial integrity."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P046",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It describes the System Incident Log as tracking progress to resolution of an underlying fault that may generate several business incident symptoms."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P047",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It sets the initial BIMS reporting timescale to the same working day or next morning."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P048",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It sets a five-working-day target for the final BIMS or MER and for delivery of corrected data to TIP."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P049",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It provides escalation where a BIMS is not cleared within five days, requiring immediate notification to POL's incident manager and a meeting within two working days."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P051",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It targets initial root-cause analysis within five working days and a final analysis with remedial evidence within ten, and closes a system incident only after a fix is developed, tested and delivered or reference data corrected."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P057",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It deals with widespread errors, corrective factors for cash account lines, and the charges that apply, which concerns correction rather than independent verification."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00001627:D013-P069",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It links to problem management and allows a problem to be raised where similar business incidents have no identifiable cause or data errors exceed a threshold."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00043734:D226-P019",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It records the agreed exception to BIMS where POL wants corrected transaction detail across the interface instead, with BIMS merely advising file details under the 50-plus ruling."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00043734:D226-P020",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It repeats that BIMS reports communicate only symptom resolution and that underlying cause detail is supplied through the System Incident Log."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00043734:D226-P022",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It sets the same-day initial BIMS, five-day final BIMS and five-day correction file timescales."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00043734:D226-P023",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It states there is no strict timescale for a system incident resolution, that the SIL is delivered weekly, and that POCL may telephone for updates."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P002",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It identifies the TPS SAP summarisation and transaction corrections high-level design as a 2004 Fujitsu document version 2.02.0."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P003",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It records the review authorities and review history for the transaction corrections design."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P101",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It describes transaction corrections as a new business process for central investigations to make corrections to branch accounts."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P103",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It summarises the correction flow from a central accounting decision through a defined transaction correction to a daily file passed from POL FS to TPS."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P104",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It records TPS validating and translating the correction file and sending per-branch messages through the bulk loader with acknowledgements."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P111",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It describes pre-processing checks on correction files, validation of header and trailer records, and rejection of the entire file on error."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P114",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It records creation of error files and the bulk loader agent sending correction messages to counters via Riposte."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "FUJ00090327:D333-P166",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It records file renaming, control-table updates, a check that a file was received for the business day with an alert if not, and rerunability."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00084287:D338-P040",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It lists audit records available at a branch, including un-reconciled transfers, transaction logs, office and balance snapshots, foreign currency holdings and outstanding summaries, which are verification records rather than correction-delivery records."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "POL00084287:D338-P041",
+      "to_passage_id": "Q007",
+      "type": "QUALIFIES",
+      "explanation": "It lists further records including suspense account, transaction corrections outstanding and processed, remittance summaries, reversal reports and user summaries, which distinguishes what can be verified from what is merely delivered."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P002",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records that only the people were changed while the same kit remained, with temporary staff producing no large losses over four weeks, which bears on whether kit or staffing explains the Marine Drive losses."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P008",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records altered cash declarations and snapshot-versus-declaration gains, including a week 46 cash account loss not evidenced by later snapshots."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P009",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It gives further snapshot and declaration examples with apparent surpluses that do not match the cash account, which the postmaster could not explain."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P010",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records that the evidence did not show the system doing something when rems were put through and that the postmaster was asked to run snapshots around rems, which bears on the remming assertion."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P012",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records that the postmaster could not show a figure changed by Horizon, that the system was described as double entry, and that he denied taking the money."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P016",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records the interview conclusion that the postmaster could not provide evidence of a computer problem, that entries were double-checked, that the only incorrect entry was the system cash figure against office cash, and that this appeared to be a loss rather than a computer problem."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P017",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records staff spending hours on transaction logs without finding support for computer error, the postmaster rejecting the suggestion of staff theft, no outstanding Chesterfield or Girobank error notices, and Horizon finding no software problem."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071236:D312-P018",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records that balances were fine after the staff were removed, that the temporary staff used the exact same kit, and that nothing suggested a computer problem."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071243:D314-P002",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records Anne Chambers' message-store investigation finding internal reconciliation checks correct and cheque handling correct except for an uncut report that did not cause the discrepancy."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071243:D314-P003",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records that cash declarations were mostly accurate, that a different drawer id can double amounts without causing a discrepancy, that declared cash was far from recorded transactions, and that the discrepancies were attributed to the gap between recorded transactions and declared cash rather than to a system problem."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071243:D314-P004",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records the conclusion that the discrepancies came from the difference between recorded transactions and declared cash rather than software or hardware, and notes the postmaster's use of the slave machine for rems."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071243:D314-P005",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records the postmaster's concerns about lottery figures entered in the wrong cash account period and about terminals not communicating, which are competing explanations to be tested."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071243:D314-P011",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records advice to run a manual side system and snapshot before and after rems, and the support team's view that Horizon was working properly."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071249:D316-P005",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It records Castleton's claim that the problem ran between December 2004 and 23 March 2005 and that an accountants' report was flawed because it treated trial balances as actual cash."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071249:D316-P006",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It asks for all HORIZON call-desk calls and for analysis of what was done for the postmaster and whether it cured the alleged problems, which identifies a record source that could test the assertions."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071249:D316-P008",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It proposes that Fujitsu check the whole network and Marine Drive over the relevant dates and state whether any problems occurred and whether they could explain the complaint."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071249:D316-P009",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It raises independent tests including a site inspection and considers hacking by family members or geographical conditions as alternative causes."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00071249:D316-P011",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It weighs the case on the quality of internal and external reports on the data and on the robustness of HORIZON, and mentions the Bajaj and Bilkhu cases and a formal application for further information."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00084287:D338-P040",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It lists audit records such as transaction logs, office and balance snapshots, and outstanding summaries that could independently test the Marine Drive assertions."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "POL00084287:D338-P041",
+      "to_passage_id": "Q008",
+      "type": "QUALIFIES",
+      "explanation": "It lists suspense, transaction correction, remittance and reversal reports that could independently test the remming assertions."
+    }
+  ],
+  "discovery_failures": 0,
+  "reconciliation_failed": false,
+  "discovery_attempts": 129,
+  "verified_discovery": 128,
+  "usage": {
+    "input_tokens": 636885,
+    "output_tokens": 40169,
+    "reasoning_tokens": 24803
+  },
+  "usage_missing": 0,
+  "requests": 2,
+  "cumulative": 352.046,
+  "wall": 352.1089999999999,
+  "reconciliation_overflow": 0
+}

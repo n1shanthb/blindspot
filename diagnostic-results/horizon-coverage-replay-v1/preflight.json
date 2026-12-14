@@ -1,0 +1,8 @@
+{
+  "calls": 2,
+  "input_cap": 128000,
+  "output_cap": 24000,
+  "reference": "e27862448fd387e654d6ac40945fddf10a730e24a59fd1f098a9159432a5e4ca",
+  "protocol": "b70212279123db24e7e97b08ea1580c3751910c0d0b32f2dc7901e1175a91a99",
+  "source": "horizon-recovery-high-v1"
+}

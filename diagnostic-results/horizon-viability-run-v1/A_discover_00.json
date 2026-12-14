@@ -1,0 +1,33 @@
+{
+  "label": "A_discover_00",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 10138447,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "6fa7872bb2124ed3624bcec7a316f6943b403cd6df76e920ec8bf227b994a882",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 2.141,
+  "x_request_id": "req_proxy_mxm37atk_fugeqa",
+  "first_event_s": 2.141,
+  "request_id": "resp_01a27056c457707eb6264e635e065ee0",
+  "reasoning_started_s": 66.407,
+  "first_answer_token_s": 67.375,
+  "output": "{\n  \"coverage\": [\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q001\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q002\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q003\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q004\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q005\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q006\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q007\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [],\n      \"question_id\": \"Q008\",\n      \"search_result\": \"NONE_LOCATED\"\n    }\n  ]\n  ,\n  \"passages\": []\n}",
+  "usage": {
+    "input_tokens": 2740020,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 428,
+    "output_tokens_details": {
+      "reasoning_tokens": 141
+    },
+    "total_tokens": 2740448
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 74.735
+}

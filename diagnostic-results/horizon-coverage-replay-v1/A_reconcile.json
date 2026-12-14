@@ -1,0 +1,32 @@
+{
+  "label": "A_reconcile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 111342,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "87584c044506523f676d732ac84b82dc701033e107a5efa8d8c7acefc3bde57d",
+  "schema_hash": "f4c3c10d9c357a9f58d1b82c2f9d396e886e2450e729317e226fe986bf127f9e",
+  "reasoning_effort": "high",
+  "hard_deadline": 1200,
+  "status": "incomplete",
+  "http": 200,
+  "headers_s": 1.125,
+  "x_request_id": "req_proxy_mxmq071v_6cgego",
+  "first_event_s": 1.125,
+  "request_id": "resp_01a2729f2891792184539469a9e653f7",
+  "reasoning_started_s": 1.546,
+  "first_reasoning_token_s": 1.562,
+  "usage": {
+    "input_tokens": 29593,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 12000,
+    "output_tokens_details": {
+      "reasoning_tokens": 12000
+    },
+    "total_tokens": 41593
+  },
+  "finish_reason": "max_output_tokens",
+  "elapsed_s": 209.0
+}

@@ -1,0 +1,33 @@
+{
+  "label": "B_reconcile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 103100,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "0b92cc91d262b58537d2e3509cf97b3a89e196cb17ae71bf40420a02aa2f0968",
+  "schema_hash": "f4c3c10d9c357a9f58d1b82c2f9d396e886e2450e729317e226fe986bf127f9e",
+  "reasoning_effort": "high",
+  "hard_deadline": 1200,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.5,
+  "x_request_id": "req_proxy_mxmpqz7m_g58jw3",
+  "first_event_s": 0.5,
+  "request_id": "resp_01a27298965a78f3b9bd2e2cca116554",
+  "reasoning_started_s": 1.078,
+  "first_answer_token_s": 68.297,
+  "output": "{\"relationships\":[{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P003\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P004\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P005\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P006\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P008\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P010\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P013\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P001\",\"to_passage_id\":\"D186-P014\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P003\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P004\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P005\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P006\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P008\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P010\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P013\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P002\",\"to_passage_id\":\"D186-P014\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P003\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P004\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P005\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P006\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P008\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P010\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P013\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P003\",\"to_passage_id\":\"D186-P014\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P003\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P004\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P005\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P006\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P008\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P010\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P013\",\"type\":\"QUALIFIES\",\"explanation\":\"\"},{\"question_id\":\"Q001\",\"from_passage_id\":\"D022-P004\",\"to_passage_id\":\"D186-P014\",\"type\":\"QUALIFIES\",\"explanation\":\"\"}]}",
+  "usage": {
+    "input_tokens": 26804,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 10005,
+    "output_tokens_details": {
+      "reasoning_tokens": 8812
+    },
+    "total_tokens": 36809
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 73.063
+}

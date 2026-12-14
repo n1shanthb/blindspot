@@ -1,0 +1,76 @@
+{
+  "groups": {},
+  "edges": [],
+  "invalid_edges": [
+    {
+      "question_id": "Q001",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so no recorded cause, release, or attribution limit can be mapped; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so the Callendar Square mismatch mechanism and post-S90 record cannot be traced; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q003",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so PC0246997, PC0247207, and the proposed remedy cannot be reconciled; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so hardware replacement and competing explanations for FAD111025 and related calls cannot be traced; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so the separate cash and cheque discrepancies in PC0052526 and the closure explanation cannot be reconciled; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so the scope and source limitations of the EPOSS/TIP and APS reconciliation specifications cannot be identified; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so TPS correction delivery and escalation cannot be distinguished from financial-integrity verification; the evidence category is not located in this input."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": ":",
+      "to_passage_id": ":",
+      "type": "QUALIFIES",
+      "explanation": "No operational source passages were supplied in this input, so the Marine Drive 2004 kit or remming assertions and the independent records that could test them cannot be identified; the evidence category is not located in this input."
+    }
+  ],
+  "discovery_failures": 0,
+  "reconciliation_failed": false,
+  "discovery_attempts": 0,
+  "verified_discovery": 0,
+  "usage": {
+    "input_tokens": 2740565,
+    "output_tokens": 1349,
+    "reasoning_tokens": 489
+  },
+  "usage_missing": 0,
+  "requests": 2,
+  "cumulative": 85.079,
+  "wall": 85.14099999999962,
+  "reconciliation_overflow": 0
+}

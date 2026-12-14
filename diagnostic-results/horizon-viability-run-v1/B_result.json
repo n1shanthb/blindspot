@@ -1,0 +1,19 @@
+{
+  "groups": {},
+  "edges": [],
+  "invalid_edges": [],
+  "discovery_failures": 1,
+  "reconciliation_failed": false,
+  "discovery_attempts": 0,
+  "verified_discovery": 0,
+  "usage": {
+    "input_tokens": 610580,
+    "output_tokens": 12071,
+    "reasoning_tokens": 12064
+  },
+  "usage_missing": 0,
+  "requests": 2,
+  "cumulative": 323.64,
+  "wall": 323.6710000000003,
+  "reconciliation_overflow": 0
+}

@@ -1,0 +1,16 @@
+{
+  "new_requests": 1,
+  "input_estimate": 26096,
+  "elapsed_s": 103.469,
+  "usage": {
+    "input_tokens": 26804,
+    "input_tokens_details": {
+      "cached_tokens": 26752
+    },
+    "output_tokens": 12000,
+    "output_tokens_details": {
+      "reasoning_tokens": 12000
+    },
+    "total_tokens": 38804
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "label": "horizon-case-oracle_oracle_Q006",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 112661,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "200189dada13e99778afdea7d57edac4e0dd35b8101bf2b12ab3b4534177db5a",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.547,
+  "x_request_id": "req_proxy_mxm2a4xa_65q3f1",
+  "first_event_s": 0.547,
+  "request_id": "resp_01a2703f223276f095ecbbe3a4e62f1c",
+  "reasoning_started_s": 2.093,
+  "first_answer_token_s": 16.531,
+  "output": "{\"assessments\":[{\"question_id\":\"Q006\",\"status\":\"INSUFFICIENT_CORPUS\",\"reasoning_summary\":\"The named specification AP/IFS/048 is not supplied, and the supplied material does not establish a software defect that corrupts individual branch/outlet accounts. FUJ00001367 is a draft reconciliation-control design specification whose stated purpose is to detect discrepancies, not to prove corruption. FUJ00001567 references AP/IFS/048 only as an associated document and discusses software faults/errors generically, without attributing account corruption to a defect.\",\"decisive_distinction\":\"A control specification can establish what reconciliation was required to detect; it does not by itself establish that a particular software defect existed or corrupted branch accounts. The missing AP/IFS/048 and absence of defect evidence control the conclusion.\",\"missing_evidence\":[\"AP/IFS/048 itself (only cited, not supplied)\",\"A defect record, incident report, or technical finding establishing corruption of individual branch accounts\"],\"alternative_explanations\":[],\"remaining_uncertainty\":\"AP/IFS/048 might contain something bearing on this question, but it cannot be evaluated because it is absent from the supplied corpus.\",\"citations\":[{\"doc_id\":\"FUJ00001367\",\"quote\":\"Status: Draft\",\"role\":\"QUALIFICATION\"},{\"doc_id\":\"FUJ00001367\",\"quote\":\"The level of detail given is adequate to enable POCL to ascertain that the solution will deliver the business requirement, which is to report all incidents in which either transactions recorded at the counter are not both sent to TIP and brought to account in the outlet Cash Account, or that the outlet cash account is not correctly transmitted to TIP.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00001567\",\"quote\":\"6. AP/IFS/048 4.0 10/04/00\",\"role\":\"QUALIFICATION\"},{\"doc_id\":\"FUJ00001567\",\"quote\":\"Software faults affecting reconciliation and settlement\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00001567\",\"quote\":\"Software errors causing transactions not be harvested\",\"role\":\"SUPPORT\"}]}]}",
+  "usage": {
+    "input_tokens": 28048,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 1899,
+    "output_tokens_details": {
+      "reasoning_tokens": 1434
+    },
+    "total_tokens": 29947
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 22.422
+}

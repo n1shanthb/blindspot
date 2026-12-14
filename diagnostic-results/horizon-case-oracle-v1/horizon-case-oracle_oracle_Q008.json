@@ -1,0 +1,33 @@
+{
+  "label": "horizon-case-oracle_oracle_Q008",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 18593,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "4dddbfa533be1ee66fdb73fcf371a6dec114fdc7bf466f8dbf81e7ae6d01c36d",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.313,
+  "x_request_id": "req_proxy_mxm2am87_9ltae1",
+  "first_event_s": 0.313,
+  "request_id": "resp_01a2703f790a71cfb6f38e3a118dbf30",
+  "reasoning_started_s": 1.938,
+  "first_answer_token_s": 5.063,
+  "output": "{\"assessments\":[{\"question_id\":\"Q008\",\"status\":\"INSUFFICIENT_CORPUS\",\"reasoning_summary\":\"The only supplied document is POL00071236 (Marine Drive interview notes, decision paper and termination letter, May 2004). It contains assertions about kit and remming, but no contemporaneous ARQ audit logs or PEAK records, so the independent-support question cannot be tested against the required evidence category.\",\"decisive_distinction\":\"The corpus holds the Post Office's own narrative record, not the independent system-level records (ARQ audit logs, PEAK) the question requires.\",\"missing_evidence\":[\"Contemporaneous ARQ audit logs for Marine Drive branch, 2004\",\"PEAK records for Marine Drive branch, 2004\"],\"alternative_explanations\":[],\"remaining_uncertainty\":\"Whether the absence of kit/remming problems was real or merely asserted by Post Office staff cannot be resolved without the system logs.\",\"citations\":[{\"doc_id\":\"POL00071236\",\"quote\":\"No problems occurred while remming in or with Lottery.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"POL00071236\",\"quote\":\"The system did crash on her and was re-booted but this did not affect the balance. She had problems with the AP card reader but was not allowed to change the kit under the circumstances.\",\"role\":\"QUALIFICATION\"},{\"doc_id\":\"POL00071236\",\"quote\":\"The computer equipment Lee and his staff were working with was the exact same kit that the temps have used.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"POL00071236\",\"quote\":\"Horizon have checked the software and cannot find any problems.\",\"role\":\"SUPPORT\"}]}]}",
+  "usage": {
+    "input_tokens": 4242,
+    "input_tokens_details": {
+      "cached_tokens": 640
+    },
+    "output_tokens": 746,
+    "output_tokens_details": {
+      "reasoning_tokens": 377
+    },
+    "total_tokens": 4988
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 8.735
+}

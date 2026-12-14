@@ -1,0 +1,38 @@
+{
+  "owner_signoff": "Accepted per latest user message; no outside reviewer claimed",
+  "free_access": "Owner confirmed dashboard shows free access",
+  "reference_sha256": "e27862448fd387e654d6ac40945fddf10a730e24a59fd1f098a9159432a5e4ca",
+  "protocol_sha256": "b70212279123db24e7e97b08ea1580c3751910c0d0b32f2dc7901e1175a91a99",
+  "safe_question_fields": [
+    "question_id",
+    "question"
+  ],
+  "passage_ids": 13568,
+  "estimator": "UTF-8 bytes / 3 (rounded up)",
+  "A_input_estimate": 3379908,
+  "C_chunk_input_estimates": [
+    170323,
+    168510,
+    177509,
+    179628,
+    179797,
+    179354,
+    173730,
+    172786,
+    169508,
+    163051,
+    163604,
+    177265,
+    170617,
+    175822,
+    88604,
+    126917,
+    178449,
+    176074,
+    166350,
+    179169,
+    56313
+  ],
+  "A_C_input_estimate": 6773288,
+  "authorized_input_estimate": 5900000
+}

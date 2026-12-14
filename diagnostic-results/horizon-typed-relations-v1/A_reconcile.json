@@ -1,0 +1,33 @@
+{
+  "label": "A_reconcile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 107382,
+  "max_output_tokens": 32000,
+  "strict": true,
+  "prompt_hash": "52cd2cfb96a78dfa82a8429ea040a27a0e6c5c590339245524c0b36d5e395a8d",
+  "schema_hash": "342115d846429cd410380569e0d41f56878e797fd0672e8a1e5b399461625681",
+  "reasoning_effort": "high",
+  "hard_deadline": 1200,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.735,
+  "x_request_id": "req_proxy_mxmsdweh_n54cbz",
+  "first_event_s": 0.735,
+  "request_id": "resp_01a272dc2a1b7936b6401ea7daed9be9",
+  "reasoning_started_s": 1.172,
+  "first_answer_token_s": 75.203,
+  "output": "{\"Q001\":[],\"Q002\":[],\"Q003\":[],\"Q004\":[],\"Q005\":[],\"Q006\":[],\"Q007\":[],\"Q008\":[{\"from_passage_id\":\"D314-P001\",\"to_passage_id\":\"D314-P002\",\"type\":\"PROCEDURAL_DEPENDENCY\",\"explanation\":\"D314-P001 records that prior checks and NBSC/HSH calls were sought as evidence, while D314-P002 states that Anne Chambers used message-store viewing and that extracts for particular incorrect declarations required an ad hoc request.\"},{\"from_passage_id\":\"D314-P002\",\"to_passage_id\":\"D314-P004\",\"type\":\"TECHNICAL_CORROBORATION\",\"explanation\":\"D314-P002 records Anne Chambers' checks that internal reconciliation and cheques were OK and that declared cash diverged from recorded cash transactions, while D314-P004 concludes there was no system problem and the discrepancy was between recorded transactions and declared cash, not software or hardware.\"},{\"from_passage_id\":\"D312-P003\",\"to_passage_id\":\"D326-P003\",\"type\":\"TECHNICAL_CORROBORATION\",\"explanation\":\"D312-P003 records a system crash/reboot that did not affect the balance and no remming-in problems, while D326-P003 records Anne Chambers' Tivoli-log observation of 'Nothing out of the Ordinary' for the relevant call.\"},{\"from_passage_id\":\"D312-P015\",\"to_passage_id\":\"D324-P003\",\"type\":\"QUALIFIES\",\"explanation\":\"D312-P015 explains that a transfer into suspense produced a further loss and thus the net discrepancy, while D324-P003 records Tony Kane's inability to explain why a \u00a3103.11 surplus and \u00a3100 authorised shortage remained after the transfer and his suspicion that the test setup was wrong.\"},{\"from_passage_id\":\"D312-P016\",\"to_passage_id\":\"D298-P004\",\"type\":\"QUALIFIES\",\"explanation\":\"D312-P016 concludes the Marine Drive discrepancy was a loss rather than a computer problem, while D298-P004 states that even with an opening audit the Horizon transaction logs are needed to calculate the amount due from transactions.\"},{\"from_passage_id\":\"D326-P003\",\"to_passage_id\":\"D326-P008\",\"type\":\"PROCEDURAL_DEPENDENCY\",\"explanation\":\"D326-P003 raises Anne Chambers' Tivoli-log statement for the skeleton, while D326-P008 sets conditions for recalling Simpson and Chambers, including judge permission, completing cross-examination that day, and costs in the case.\"},{\"from_passage_id\":\"D314-P011\",\"to_passage_id\":\"D312-P016\",\"type\":\"QUALIFIES\",\"explanation\":\"D314-P011 recommends snapshots before and after rems and a manual check, while D312-P016 records that Castleton did not take advice to do individual balancing or daily balance snapshots until several weeks into the losses.\"}]}",
+  "usage": {
+    "input_tokens": 28479,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 8748,
+    "output_tokens_details": {
+      "reasoning_tokens": 8126
+    },
+    "total_tokens": 37227
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 79.281
+}

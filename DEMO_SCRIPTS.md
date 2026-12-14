@@ -1,13 +1,22 @@
 # Blindspot — Demonstration Scripts
 
-## 30-Second X Submission Video Script
-- **0:00–0:07:** Show the 434-document, 2.20M-token pre-2016 Post Office & Fujitsu operational packet (`POL00001313` in 2008 Legacy Horizon `T80` and `POL00028898` in 2010 Horizon Online `HNG-X 01.00`).
-- **0:07–0:15:** Show why Map-Reduce failed `C1`: chunk compression dropped `+186.73`, `23.97`, and `"the branch accounts will need to be corrected"`, while chunk-level `NONE` absence statements caused the reducer to output `INSUFFICIENT_CORPUS`.
-- **0:15–0:24:** Show Full-Context Savant (`2,262,977` provider input tokens in 1 pass, `357.5s`) resolving `C1` as `CONTRADICTED` with highlighted verbatim spans verified by SHA-256 + character offset, while keeping `individual_causation_established = UNKNOWN`.
-- **0:24–0:30:** Show held-out `RLIT0000007` reference confirming the 2010 Receipts & Payments Mis-match bug. *"Blindspot: global evidence reconciliation over 2.26M tokens."*
+## 30-second demo
 
-## 3-Minute Walkthrough Script
-1. **0:00–0:40 (Problem & Leakage Control):** Explain reported completion vs. independently supported completion, pre-2016 date filtering, and content-level leakage screening (`10,462` title + `393` date + `155` content exclusions).
-2. **0:40–1:30 (Flagship `C1` Walkthrough):** Walk through `POL00001313` (`T80`, `+186.73`, `PC0153498`) and `POL00028898` (`HNG-X 01.00`, `23.97`, `PC0204765`, `KEL wrightm33145J`), clicking the verified quotes in the Source Document Viewer to show highlighted spans and SHA-256 hashes.
-3. **1:30–2:15 (Epistemic Rigor v2):** Contrast `C1` (`CONTRADICTED` on user-error-only claim, `UNKNOWN` on independent financial causation and same-code-defect identity) with `C6`/`C7` (`CONTROL_DOCUMENTED=SUPPORTED`, `CONTROL_OPERATION_VERIFIED=UNKNOWN`) and `C8` (`INSUFFICIENT_CORPUS`).
-4. **2:15–3:00 (Benchmark & Live Mode):** Show the v1 & v2 comparison tables (`Arm A` vs `Arm B` Retrieval vs `Arm C`/`C2` Map-Reduce vs `Arm D_blind` vs `Arm E` Oracle vs `Arm F` No-Context), then switch to the Live Investigation tab to demonstrate arbitrary operational record ingestion.
+Prepare the reader with `python setup_reader.py`. Open `FUJ00001967` under Documents. Crop to the relevant text and keep personal details out of the recording. Use the opening comparison as a video caption. The app's Benchmark tab shows the earlier experiment.
+
+| Time | Show | Narration |
+|---|---|---|
+| 0–5s | Q007 · Full context 3/3 · Adaptive retrieval 0/3 | “Three passages found. Retrieval missed all three. Can a delivery log prove the accounts balance?” |
+| 5–13s | Highlight the daily corrections file and the Day J service target. | “One specification explains how corrections arrive and what happens if delivery fails.” |
+| 13–20s | Highlight the warning about financial integrity. | “It also warns that one transaction stream cannot verify financial integrity.” |
+| 20–26s | Zoom out to the 434-record timeline. | “Blindspot gave Savant 2.2 million tokens of records in one request.” |
+| 26–30s | Show the aggregate discovery result and the repo link. | “Across eight questions, full context found 15 required passages. Retrieval found 12.” |
+
+## Three-minute walkthrough
+
+1. **0–20s · Q007.** Open with “Full context found all three passages. Adaptive retrieval found none.” Show the warning in `FUJ00001967`. The retrieval selection missed the document containing all three.
+2. **20–45s · The archive.** Show the 434-record timeline. Explain how Blindspot brought 2.2 million tokens of operational records into one Savant request and kept the 2019 judgment out of the input.
+3. **45–105s · The C1 walkthrough.** Open the 2008 and 2010 exhibits. Highlight +186.73, 23.97 and the account correction instruction. Show the release labels and explain why similar symptoms alone cannot establish an identical defect.
+4. **105–140s · Check a citation.** Follow a verified passage to the original document. Show its offset and source hash. Explain what the document says and what remains open.
+5. **140–165s · The comparison.** Show the README discovery table. Across eight development questions, full context recovered 15/23 passages versus 12/23 with 4.35 times the input. Q007 explains the net difference. Complete chains still require human review.
+6. **165–180s · Try it.** Open New investigation with sample files. End on the repository link and recorded demo instructions. Keep API keys and personal details off screen.

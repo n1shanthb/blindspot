@@ -1,0 +1,22 @@
+{
+  "issues": {
+    "Q001": "INCONSISTENT_COVERAGE",
+    "Q002": "MISSING_COVERAGE",
+    "Q003": "MISSING_COVERAGE",
+    "Q004": "MISSING_COVERAGE",
+    "Q005": "MISSING_COVERAGE",
+    "Q006": "MISSING_COVERAGE",
+    "Q007": "MISSING_COVERAGE",
+    "Q008": "MISSING_COVERAGE"
+  },
+  "reported": [
+    {
+      "missing_categories": [
+        "Independent evidence of individual financial loss at either branch: not located in this input.",
+        "Release-level root-cause confirmation independent of the helpdesk records: not located in this input."
+      ],
+      "question_id": "Q001",
+      "search_result": "NONE_LOCATED"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "reasoning": "high",
+  "discovery_limit": 24000,
+  "reconciliation_limit": 12000,
+  "prompts": {
+    "A": "c2d05f4d6b0d293ec5a52afddf443aa6593742300354b4640eb21a9eb3d9a5ca",
+    "B": "287b998c165a698c14a2dfa466af1fcefba60fa5837e42cc9a1fb1c180114265"
+  },
+  "documents": [
+    "FUJ00001367",
+    "FUJ00001567",
+    "FUJ00001627",
+    "FUJ00002042",
+    "FUJ00002120",
+    "FUJ00066821",
+    "FUJ00079885",
+    "FUJ00080087",
+    "FUJ00083375",
+    "FUJ00083662",
+    "FUJ00083664",
+    "FUJ00083667",
+    "FUJ00083721",
+    "FUJ00083722",
+    "FUJ00085831",
+    "FUJ00085838",
+    "FUJ00085913",
+    "FUJ00086490",
+    "FUJ00086578",
+    "FUJ00086579",
+    "FUJ00086680",
+    "FUJ00086682",
+    "FUJ00086822",
+    "FUJ00087118",
+    "FUJ00090327",
+    "FUJ00091411",
+    "FUJ00119320",
+    "POL00000758",
+    "POL00000776",
+    "POL00001313",
+    "POL00001538",
+    "POL00028357",
+    "POL00028464",
+    "POL00028742",
+    "POL00028984",
+    "POL00029638",
+    "POL00029719",
+    "POL00030241",
+    "POL00033200",
+    "POL00043734",
+    "POL00070133",
+    "POL00070135",
+    "POL00070237",
+    "POL00071236",
+    "POL00071243",
+    "POL00071249",
+    "POL00084287",
+    "POL00084801",
+    "POL00085534",
+    "POL00085652",
+    "POL00085794",
+    "POL00085977",
+    "POL00086353",
+    "POL00098189"
+  ],
+  "questions": [
+    {
+      "question_id": "Q001",
+      "question": "Trace the recorded causes of the 2008 Branch 106129 and 2010 FAD138824 discrepancies. Distinguish the releases and the limits of individual attribution."
+    },
+    {
+      "question_id": "Q002",
+      "question": "Trace the Callendar Square mismatch mechanism and what the records report after S90."
+    },
+    {
+      "question_id": "Q003",
+      "question": "Reconcile Dalmellington Outreach incidents PC0246997 and PC0247207 with the proposed remedy."
+    },
+    {
+      "question_id": "Q004",
+      "question": "Trace hardware replacement and competing explanations for the phantom transactions at FAD111025 and related calls."
+    },
+    {
+      "question_id": "Q005",
+      "question": "Reconcile the separate cash and cheque discrepancies in PC0052526 and what the closure explains."
+    },
+    {
+      "question_id": "Q006",
+      "question": "Identify the scope and source limitations of the EPOSS/TIP and APS reconciliation specifications."
+    },
+    {
+      "question_id": "Q007",
+      "question": "Trace TPS correction delivery and escalation and distinguish them from financial-integrity verification."
+    },
+    {
+      "question_id": "Q008",
+      "question": "Identify the Marine Drive 2004 assertions about kit or remming and which independent records could test them."
+    }
+  ],
+  "stop": "Skip reconciliation for empty arms. No further inference if A has no decisive anchor."
+}

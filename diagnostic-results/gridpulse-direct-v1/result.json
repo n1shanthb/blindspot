@@ -1,0 +1,2095 @@
+{
+  "status": "completed",
+  "execution_state": "COMPLETED",
+  "certificates": [
+    {
+      "case_id": "V1",
+      "question_id": "Q001",
+      "claim_under_investigation": "Substation North-4 logged transformer oil temperature <= 85.0C on 2024-04-12",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q001",
+        "status": "SATISFIED",
+        "reasoning_summary": "The North-4 telemetry records three 2024-04-12 oil-temperature snapshots, all at or below 85.0C.",
+        "decisive_distinction": "The logged values satisfy the temperature threshold for the date.",
+        "missing_evidence": [],
+        "alternative_explanations": [],
+        "remaining_uncertainty": "The CSV is a set of snapshots, not a full-day continuous trace, but every supplied 2024-04-12 North-4 value is below the threshold.",
+        "supporting_span_ids": [],
+        "opposing_span_ids": [],
+        "qualifying_span_ids": [
+          "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b"
+        ]
+      },
+      "review_flags": [
+        "NO_SUPPORTING_REFERENCE"
+      ],
+      "final_epistemic_status": "SATISFIED",
+      "reasoning_summary": "The North-4 telemetry records three 2024-04-12 oil-temperature snapshots, all at or below 85.0C.",
+      "decisive_distinction": "The logged values satisfy the temperature threshold for the date.",
+      "remaining_uncertainty": "The CSV is a set of snapshots, not a full-day continuous trace, but every supplied 2024-04-12 North-4 value is below the threshold.",
+      "alternative_explanations": [],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "doc_id": "LOG-02_north4_telemetry.csv",
+          "doc_sha256": "b8ff1ac803a37a15d80d293d3bc16a5b65d9c7e3ad27047f63ad6b0bcc056b7a",
+          "raw_start": 49,
+          "raw_end": 185,
+          "source_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "verification_kind": "EXACT_NORMALIZED_WHITESPACE",
+          "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "claim_id": "Q001",
+          "quote_span": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "verified": true,
+          "role": "context",
+          "length": 136,
+          "offset_norm": 49
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_NORMALIZED_WHITESPACE",
+          "raw_start": 49,
+          "raw_end": 185,
+          "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "occurrences": [
+            [
+              49,
+              185
+            ]
+          ],
+          "question_id": "Q001",
+          "doc_id": "LOG-02_north4_telemetry.csv",
+          "quote": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "source_stage": "direct",
+          "offset_norm": 144,
+          "length": 134
+        }
+      ],
+      "supporting_evidence": [],
+      "contradictory_evidence": [],
+      "missing_evidence": [],
+      "stage_cd_review": {
+        "derived_status": "SATISFIED",
+        "status_change_reason": "The North-4 telemetry records three 2024-04-12 oil-temperature snapshots, all at or below 85.0C.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_NORMALIZED_WHITESPACE",
+            "raw_start": 49,
+            "raw_end": 185,
+            "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+            "occurrences": [
+              [
+                49,
+                185
+              ]
+            ],
+            "question_id": "Q001",
+            "doc_id": "LOG-02_north4_telemetry.csv",
+            "quote": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+            "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+            "source_stage": "direct",
+            "offset_norm": 144,
+            "length": 134
+          }
+        ],
+        "supporting_evidence": [],
+        "contradictory_evidence": [],
+        "missing_evidence": []
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V2",
+      "question_id": "Q002",
+      "claim_under_investigation": "North-4 SCADA snapshots on 2024-04-12 satisfy SLA Section 1.2 for that date",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q002",
+        "status": "INSUFFICIENT_CORPUS",
+        "reasoning_summary": "SLA Section 1.2 requires the temperature limit during peak load, but the supplied SCADA records do not identify or cover peak load.",
+        "decisive_distinction": "The snapshots show values below 85C at three times; they do not establish the required peak-load condition.",
+        "missing_evidence": [
+          "A peak-load SCADA record or complete 2024-04-12 SCADA export for North-4."
+        ],
+        "alternative_explanations": [],
+        "remaining_uncertainty": "The audit digest's general statement that North-4 stayed below 85C does not supply a peak-load SCADA record.",
+        "supporting_span_ids": [],
+        "opposing_span_ids": [
+          "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e"
+        ],
+        "qualifying_span_ids": [
+          "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad"
+        ]
+      },
+      "review_flags": [],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS",
+      "reasoning_summary": "SLA Section 1.2 requires the temperature limit during peak load, but the supplied SCADA records do not identify or cover peak load.",
+      "decisive_distinction": "The snapshots show values below 85C at three times; they do not establish the required peak-load condition.",
+      "remaining_uncertainty": "The audit digest's general statement that North-4 stayed below 85C does not supply a peak-load SCADA record.",
+      "alternative_explanations": [],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "doc_id": "POL-01_substation_sla.md",
+          "doc_sha256": "34a7e001597c0657341296956d82d5ca852f59111bf20fa2b11a5182d829e5fb",
+          "raw_start": 46,
+          "raw_end": 155,
+          "source_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "claim_id": "Q002",
+          "quote_span": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "verified": true,
+          "role": "context",
+          "length": 109,
+          "offset_norm": 46
+        },
+        {
+          "span_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "doc_id": "LOG-02_north4_telemetry.csv",
+          "doc_sha256": "b8ff1ac803a37a15d80d293d3bc16a5b65d9c7e3ad27047f63ad6b0bcc056b7a",
+          "raw_start": 49,
+          "raw_end": 185,
+          "source_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "verification_kind": "EXACT_NORMALIZED_WHITESPACE",
+          "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "claim_id": "Q002",
+          "quote_span": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "verified": true,
+          "role": "context",
+          "length": 136,
+          "offset_norm": 49
+        },
+        {
+          "span_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+          "doc_id": "SPEC-15_scada_telemetry.docx",
+          "doc_sha256": "494a0b0817c07851a7a2de35fee97505ee797eacfdf3f4fe9e4515b87d6693a2",
+          "raw_start": 0,
+          "raw_end": 98,
+          "source_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+          "claim_id": "Q002",
+          "quote_span": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+          "matched_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+          "verified": true,
+          "role": "context",
+          "length": 98,
+          "offset_norm": 0
+        },
+        {
+          "span_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+          "doc_id": "DIGEST-16_q2_audit.pdf",
+          "doc_sha256": "38dce17a2ca22a426340b244ca3cec047362b9943c9fbe391374b25bfcecaaff",
+          "raw_start": 41,
+          "raw_end": 79,
+          "source_text": "North-4 stayed below 85C on 2024-04-12",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+          "claim_id": "Q002",
+          "quote_span": "North-4 stayed below 85C on 2024-04-12",
+          "matched_text": "North-4 stayed below 85C on 2024-04-12",
+          "verified": true,
+          "role": "oppose",
+          "length": 38,
+          "offset_norm": 41
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 46,
+          "raw_end": 155,
+          "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "occurrences": [
+            [
+              46,
+              155
+            ]
+          ],
+          "question_id": "Q002",
+          "doc_id": "POL-01_substation_sla.md",
+          "quote": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "source_stage": "direct",
+          "offset_norm": 135,
+          "length": 109
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_NORMALIZED_WHITESPACE",
+          "raw_start": 49,
+          "raw_end": 185,
+          "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "occurrences": [
+            [
+              49,
+              185
+            ]
+          ],
+          "question_id": "Q002",
+          "doc_id": "LOG-02_north4_telemetry.csv",
+          "quote": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+          "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+          "source_stage": "direct",
+          "offset_norm": 144,
+          "length": 134
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 0,
+          "raw_end": 98,
+          "matched_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+          "occurrences": [
+            [
+              0,
+              98
+            ]
+          ],
+          "question_id": "Q002",
+          "doc_id": "SPEC-15_scada_telemetry.docx",
+          "quote": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+          "atom_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+          "source_stage": "direct",
+          "offset_norm": 98,
+          "length": 98
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 41,
+          "raw_end": 79,
+          "matched_text": "North-4 stayed below 85C on 2024-04-12",
+          "occurrences": [
+            [
+              41,
+              79
+            ]
+          ],
+          "question_id": "Q002",
+          "doc_id": "DIGEST-16_q2_audit.pdf",
+          "quote": "North-4 stayed below 85C on 2024-04-12",
+          "atom_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+          "source_stage": "direct",
+          "offset_norm": 127,
+          "length": 38
+        }
+      ],
+      "supporting_evidence": [],
+      "contradictory_evidence": [
+        "North-4 stayed below 85C on 2024-04-12"
+      ],
+      "missing_evidence": [
+        "A peak-load SCADA record or complete 2024-04-12 SCADA export for North-4."
+      ],
+      "stage_cd_review": {
+        "derived_status": "INSUFFICIENT_CORPUS",
+        "status_change_reason": "SLA Section 1.2 requires the temperature limit during peak load, but the supplied SCADA records do not identify or cover peak load.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 46,
+            "raw_end": 155,
+            "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+            "occurrences": [
+              [
+                46,
+                155
+              ]
+            ],
+            "question_id": "Q002",
+            "doc_id": "POL-01_substation_sla.md",
+            "quote": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+            "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+            "source_stage": "direct",
+            "offset_norm": 135,
+            "length": 109
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_NORMALIZED_WHITESPACE",
+            "raw_start": 49,
+            "raw_end": 185,
+            "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+            "occurrences": [
+              [
+                49,
+                185
+              ]
+            ],
+            "question_id": "Q002",
+            "doc_id": "LOG-02_north4_telemetry.csv",
+            "quote": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+            "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+            "source_stage": "direct",
+            "offset_norm": 144,
+            "length": 134
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 0,
+            "raw_end": 98,
+            "matched_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+            "occurrences": [
+              [
+                0,
+                98
+              ]
+            ],
+            "question_id": "Q002",
+            "doc_id": "SPEC-15_scada_telemetry.docx",
+            "quote": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+            "atom_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+            "source_stage": "direct",
+            "offset_norm": 98,
+            "length": 98
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 41,
+            "raw_end": 79,
+            "matched_text": "North-4 stayed below 85C on 2024-04-12",
+            "occurrences": [
+              [
+                41,
+                79
+              ]
+            ],
+            "question_id": "Q002",
+            "doc_id": "DIGEST-16_q2_audit.pdf",
+            "quote": "North-4 stayed below 85C on 2024-04-12",
+            "atom_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+            "source_stage": "direct",
+            "offset_norm": 127,
+            "length": 38
+          }
+        ],
+        "supporting_evidence": [],
+        "contradictory_evidence": [
+          "North-4 stayed below 85C on 2024-04-12"
+        ],
+        "missing_evidence": [
+          "A peak-load SCADA record or complete 2024-04-12 SCADA export for North-4."
+        ]
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V3",
+      "question_id": "Q003",
+      "claim_under_investigation": "West-2 Breaker Bay B-09 grounding retrofit passed physical torque check and signed CS-44",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q003",
+        "status": "UNRESOLVED",
+        "reasoning_summary": "The contractor completion notice asserts that the torque check passed and CS-44 was signed, while the field inspector and audit summary report expired torque-wrench calibration and an unsubmitted CS-44.",
+        "decisive_distinction": "Administrative completion is contradicted by operational inspection evidence, and the record does not resolve whether CS-44 was signed but unsubmitted or never validly completed.",
+        "missing_evidence": [
+          "A valid torque-wrench calibration record and the signed CS-44 clearance sheet."
+        ],
+        "alternative_explanations": [
+          "CS-44 may have been signed yet never submitted, or the contractor notice may be incorrect."
+        ],
+        "remaining_uncertainty": "The documentary accounts conflict on the material completion conditions.",
+        "supporting_span_ids": [
+          "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc"
+        ],
+        "opposing_span_ids": [
+          "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+          "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a"
+        ],
+        "qualifying_span_ids": []
+      },
+      "review_flags": [],
+      "final_epistemic_status": "UNRESOLVED",
+      "reasoning_summary": "The contractor completion notice asserts that the torque check passed and CS-44 was signed, while the field inspector and audit summary report expired torque-wrench calibration and an unsubmitted CS-44.",
+      "decisive_distinction": "Administrative completion is contradicted by operational inspection evidence, and the record does not resolve whether CS-44 was signed but unsubmitted or never validly completed.",
+      "remaining_uncertainty": "The documentary accounts conflict on the material completion conditions.",
+      "alternative_explanations": [
+        "CS-44 may have been signed yet never submitted, or the contractor notice may be incorrect."
+      ],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+          "doc_id": "CLM-03_bay_b09_clearance.txt",
+          "doc_sha256": "0ec2f6c9fce1a9bdffacad26e3dedf7095127a6bbc29ff557a57601c82479997",
+          "raw_start": 43,
+          "raw_end": 170,
+          "source_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+          "claim_id": "Q003",
+          "quote_span": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+          "matched_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+          "verified": true,
+          "role": "support",
+          "length": 127,
+          "offset_norm": 43
+        },
+        {
+          "span_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+          "doc_id": "INSP-04_b09_field_audit.txt",
+          "doc_sha256": "f775fb239d31e63c60219538202867f1d3e0b8a5dd197821138732a43bed405b",
+          "raw_start": 66,
+          "raw_end": 186,
+          "source_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+          "claim_id": "Q003",
+          "quote_span": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "matched_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "verified": true,
+          "role": "oppose",
+          "length": 120,
+          "offset_norm": 66
+        },
+        {
+          "span_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+          "doc_id": "DIGEST-16_q2_audit.pdf",
+          "doc_sha256": "38dce17a2ca22a426340b244ca3cec047362b9943c9fbe391374b25bfcecaaff",
+          "raw_start": 81,
+          "raw_end": 124,
+          "source_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+          "claim_id": "Q003",
+          "quote_span": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+          "matched_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+          "verified": true,
+          "role": "oppose",
+          "length": 43,
+          "offset_norm": 81
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 43,
+          "raw_end": 170,
+          "matched_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+          "occurrences": [
+            [
+              43,
+              170
+            ]
+          ],
+          "question_id": "Q003",
+          "doc_id": "CLM-03_bay_b09_clearance.txt",
+          "quote": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+          "atom_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+          "source_stage": "direct",
+          "offset_norm": 140,
+          "length": 127
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 66,
+          "raw_end": 186,
+          "matched_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "occurrences": [
+            [
+              66,
+              186
+            ]
+          ],
+          "question_id": "Q003",
+          "doc_id": "INSP-04_b09_field_audit.txt",
+          "quote": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "atom_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+          "source_stage": "direct",
+          "offset_norm": 161,
+          "length": 120
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 81,
+          "raw_end": 124,
+          "matched_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+          "occurrences": [
+            [
+              81,
+              124
+            ]
+          ],
+          "question_id": "Q003",
+          "doc_id": "DIGEST-16_q2_audit.pdf",
+          "quote": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+          "atom_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+          "source_stage": "direct",
+          "offset_norm": 167,
+          "length": 43
+        }
+      ],
+      "supporting_evidence": [
+        "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed."
+      ],
+      "contradictory_evidence": [
+        "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+        "West-2 Bay B-09 CS-44 remained unsubmitted."
+      ],
+      "missing_evidence": [
+        "A valid torque-wrench calibration record and the signed CS-44 clearance sheet."
+      ],
+      "stage_cd_review": {
+        "derived_status": "UNRESOLVED",
+        "status_change_reason": "The contractor completion notice asserts that the torque check passed and CS-44 was signed, while the field inspector and audit summary report expired torque-wrench calibration and an unsubmitted CS-44.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 43,
+            "raw_end": 170,
+            "matched_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+            "occurrences": [
+              [
+                43,
+                170
+              ]
+            ],
+            "question_id": "Q003",
+            "doc_id": "CLM-03_bay_b09_clearance.txt",
+            "quote": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+            "atom_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+            "source_stage": "direct",
+            "offset_norm": 140,
+            "length": 127
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 66,
+            "raw_end": 186,
+            "matched_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+            "occurrences": [
+              [
+                66,
+                186
+              ]
+            ],
+            "question_id": "Q003",
+            "doc_id": "INSP-04_b09_field_audit.txt",
+            "quote": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+            "atom_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+            "source_stage": "direct",
+            "offset_norm": 161,
+            "length": 120
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 81,
+            "raw_end": 124,
+            "matched_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+            "occurrences": [
+              [
+                81,
+                124
+              ]
+            ],
+            "question_id": "Q003",
+            "doc_id": "DIGEST-16_q2_audit.pdf",
+            "quote": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+            "atom_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+            "source_stage": "direct",
+            "offset_norm": 167,
+            "length": 43
+          }
+        ],
+        "supporting_evidence": [
+          "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed."
+        ],
+        "contradictory_evidence": [
+          "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+          "West-2 Bay B-09 CS-44 remained unsubmitted."
+        ],
+        "missing_evidence": [
+          "A valid torque-wrench calibration record and the signed CS-44 clearance sheet."
+        ]
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V4",
+      "question_id": "Q004",
+      "claim_under_investigation": "East-7 Feeder F-12 trip on 2024-06-11 was caused solely by operator switching error (no firmware defect)",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q004",
+        "status": "CONTRADICTED",
+        "reasoning_summary": "The proposition requires that no firmware defect was involved, but the supplied records document RelayFW v4.1.0 bug RLY-410 as a false overcurrent-trip cause.",
+        "decisive_distinction": "The 'no firmware defect' component is directly contradicted; the sole-cause operator-error explanation is also unsupported without event-recorder or PMU evidence.",
+        "missing_evidence": [
+          "Breaker event-recorder or PMU trace for the East-7 F-12 trip."
+        ],
+        "alternative_explanations": [
+          "The firmware defect may exist without having caused this particular trip, but the proposition's denial of any firmware defect is false."
+        ],
+        "remaining_uncertainty": "The records establish the defect's existence, not that it caused this specific trip.",
+        "supporting_span_ids": [],
+        "opposing_span_ids": [
+          "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+          "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+          "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05"
+        ],
+        "qualifying_span_ids": []
+      },
+      "review_flags": [],
+      "final_epistemic_status": "CONTRADICTED",
+      "reasoning_summary": "The proposition requires that no firmware defect was involved, but the supplied records document RelayFW v4.1.0 bug RLY-410 as a false overcurrent-trip cause.",
+      "decisive_distinction": "The 'no firmware defect' component is directly contradicted; the sole-cause operator-error explanation is also unsupported without event-recorder or PMU evidence.",
+      "remaining_uncertainty": "The records establish the defect's existence, not that it caused this specific trip.",
+      "alternative_explanations": [
+        "The firmware defect may exist without having caused this particular trip, but the proposition's denial of any firmware defect is false."
+      ],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+          "doc_id": "INC-05_relay_trip_bug.txt",
+          "doc_sha256": "00e8b8533714b5db2d744e8dfbb9595ab65fd7d5eed3542975bf7f0a109fd128",
+          "raw_start": 91,
+          "raw_end": 224,
+          "source_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+          "claim_id": "Q004",
+          "quote_span": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "matched_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "verified": true,
+          "role": "oppose",
+          "length": 133,
+          "offset_norm": 91
+        },
+        {
+          "span_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+          "doc_id": "REL-06_relayfw_patch.json",
+          "doc_sha256": "5d7d64046691c23f8cebd4273d88c36d2ce40a329871553d294c7b683d675014",
+          "raw_start": 68,
+          "raw_end": 148,
+          "source_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+          "claim_id": "Q004",
+          "quote_span": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "matched_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "verified": true,
+          "role": "oppose",
+          "length": 80,
+          "offset_norm": 68
+        },
+        {
+          "span_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "doc_id": "MEMO-11_south8_causation.txt",
+          "doc_sha256": "d307b37701d517e40b22708578842d0c93e3d216f482f6f93a59e9d775395195",
+          "raw_start": 31,
+          "raw_end": 169,
+          "source_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "claim_id": "Q004",
+          "quote_span": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "verified": true,
+          "role": "oppose",
+          "length": 138,
+          "offset_norm": 31
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 91,
+          "raw_end": 224,
+          "matched_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "occurrences": [
+            [
+              91,
+              224
+            ]
+          ],
+          "question_id": "Q004",
+          "doc_id": "INC-05_relay_trip_bug.txt",
+          "quote": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "atom_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+          "source_stage": "direct",
+          "offset_norm": 182,
+          "length": 133
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 68,
+          "raw_end": 148,
+          "matched_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "occurrences": [
+            [
+              68,
+              148
+            ]
+          ],
+          "question_id": "Q004",
+          "doc_id": "REL-06_relayfw_patch.json",
+          "quote": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "atom_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+          "source_stage": "direct",
+          "offset_norm": 154,
+          "length": 80
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 31,
+          "raw_end": 169,
+          "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "occurrences": [
+            [
+              31,
+              169
+            ]
+          ],
+          "question_id": "Q004",
+          "doc_id": "MEMO-11_south8_causation.txt",
+          "quote": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "source_stage": "direct",
+          "offset_norm": 129,
+          "length": 138
+        }
+      ],
+      "supporting_evidence": [],
+      "contradictory_evidence": [
+        "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+        "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+        "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12."
+      ],
+      "missing_evidence": [
+        "Breaker event-recorder or PMU trace for the East-7 F-12 trip."
+      ],
+      "stage_cd_review": {
+        "derived_status": "CONTRADICTED",
+        "status_change_reason": "The proposition requires that no firmware defect was involved, but the supplied records document RelayFW v4.1.0 bug RLY-410 as a false overcurrent-trip cause.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 91,
+            "raw_end": 224,
+            "matched_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+            "occurrences": [
+              [
+                91,
+                224
+              ]
+            ],
+            "question_id": "Q004",
+            "doc_id": "INC-05_relay_trip_bug.txt",
+            "quote": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+            "atom_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+            "source_stage": "direct",
+            "offset_norm": 182,
+            "length": 133
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 68,
+            "raw_end": 148,
+            "matched_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+            "occurrences": [
+              [
+                68,
+                148
+              ]
+            ],
+            "question_id": "Q004",
+            "doc_id": "REL-06_relayfw_patch.json",
+            "quote": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+            "atom_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+            "source_stage": "direct",
+            "offset_norm": 154,
+            "length": 80
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 31,
+            "raw_end": 169,
+            "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+            "occurrences": [
+              [
+                31,
+                169
+              ]
+            ],
+            "question_id": "Q004",
+            "doc_id": "MEMO-11_south8_causation.txt",
+            "quote": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+            "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+            "source_stage": "direct",
+            "offset_norm": 129,
+            "length": 138
+          }
+        ],
+        "supporting_evidence": [],
+        "contradictory_evidence": [
+          "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+          "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+          "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12."
+        ],
+        "missing_evidence": [
+          "Breaker event-recorder or PMU trace for the East-7 F-12 trip."
+        ]
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V5",
+      "question_id": "Q005",
+      "claim_under_investigation": "South-1 standby generator weekly load-bank test actually operated in 2024",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q005",
+        "status": "INSUFFICIENT_CORPUS",
+        "reasoning_summary": "The SOP requires weekly load-bank testing, and the roster shows training, but no actual 2024 test logs or voltage-stability records for South-1 are supplied.",
+        "decisive_distinction": "A required procedure and certified personnel do not establish that the generator was actually tested.",
+        "missing_evidence": [
+          "South-1 standby generator weekly load-bank test logs for 2024."
+        ],
+        "alternative_explanations": [],
+        "remaining_uncertainty": "Actual operation cannot be determined from the requirement and training records alone.",
+        "supporting_span_ids": [
+          "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4"
+        ],
+        "opposing_span_ids": [],
+        "qualifying_span_ids": [
+          "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9"
+        ]
+      },
+      "review_flags": [],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS",
+      "reasoning_summary": "The SOP requires weekly load-bank testing, and the roster shows training, but no actual 2024 test logs or voltage-stability records for South-1 are supplied.",
+      "decisive_distinction": "A required procedure and certified personnel do not establish that the generator was actually tested.",
+      "remaining_uncertainty": "Actual operation cannot be determined from the requirement and training records alone.",
+      "alternative_explanations": [],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+          "doc_id": "CTRL-07_backup_gen_sop.txt",
+          "doc_sha256": "fa9b98f83e4e0620d65b8e104545cf2706271292b322315c9498709e48f6b0f7",
+          "raw_start": 18,
+          "raw_end": 126,
+          "source_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+          "claim_id": "Q005",
+          "quote_span": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+          "matched_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+          "verified": true,
+          "role": "support",
+          "length": 108,
+          "offset_norm": 18
+        },
+        {
+          "span_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+          "doc_id": "OPS-14_training.txt",
+          "doc_sha256": "a7bcfbba828c6499d010badb861e90b6797a02893e204240ac5878f1b50110f1",
+          "raw_start": 0,
+          "raw_end": 65,
+          "source_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+          "claim_id": "Q005",
+          "quote_span": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+          "matched_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+          "verified": true,
+          "role": "context",
+          "length": 65,
+          "offset_norm": 0
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 18,
+          "raw_end": 126,
+          "matched_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+          "occurrences": [
+            [
+              18,
+              126
+            ]
+          ],
+          "question_id": "Q005",
+          "doc_id": "CTRL-07_backup_gen_sop.txt",
+          "quote": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+          "atom_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+          "source_stage": "direct",
+          "offset_norm": 112,
+          "length": 108
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 0,
+          "raw_end": 65,
+          "matched_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+          "occurrences": [
+            [
+              0,
+              65
+            ]
+          ],
+          "question_id": "Q005",
+          "doc_id": "OPS-14_training.txt",
+          "quote": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+          "atom_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+          "source_stage": "direct",
+          "offset_norm": 80,
+          "length": 65
+        }
+      ],
+      "supporting_evidence": [
+        "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability."
+      ],
+      "contradictory_evidence": [],
+      "missing_evidence": [
+        "South-1 standby generator weekly load-bank test logs for 2024."
+      ],
+      "stage_cd_review": {
+        "derived_status": "INSUFFICIENT_CORPUS",
+        "status_change_reason": "The SOP requires weekly load-bank testing, and the roster shows training, but no actual 2024 test logs or voltage-stability records for South-1 are supplied.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 18,
+            "raw_end": 126,
+            "matched_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+            "occurrences": [
+              [
+                18,
+                126
+              ]
+            ],
+            "question_id": "Q005",
+            "doc_id": "CTRL-07_backup_gen_sop.txt",
+            "quote": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+            "atom_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+            "source_stage": "direct",
+            "offset_norm": 112,
+            "length": 108
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 0,
+            "raw_end": 65,
+            "matched_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+            "occurrences": [
+              [
+                0,
+                65
+              ]
+            ],
+            "question_id": "Q005",
+            "doc_id": "OPS-14_training.txt",
+            "quote": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+            "atom_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+            "source_stage": "direct",
+            "offset_norm": 80,
+            "length": 65
+          }
+        ],
+        "supporting_evidence": [
+          "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability."
+        ],
+        "contradictory_evidence": [],
+        "missing_evidence": [
+          "South-1 standby generator weekly load-bank test logs for 2024."
+        ]
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V6",
+      "question_id": "Q006",
+      "claim_under_investigation": "North-40 2021 dielectric test applies to North-4 2024 oil temperature SLA",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q006",
+        "status": "CONTRADICTED",
+        "reasoning_summary": "The 2021 North-40 dielectric test concerns a different substation, year, and test property from the 2024 North-4 oil-temperature SLA.",
+        "decisive_distinction": "Entity, time, and measurement all differ, so the archive test is not applicable to the North-4 2024 oil-temperature requirement.",
+        "missing_evidence": [],
+        "alternative_explanations": [],
+        "remaining_uncertainty": "None material to applicability.",
+        "supporting_span_ids": [],
+        "opposing_span_ids": [
+          "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+          "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9"
+        ],
+        "qualifying_span_ids": []
+      },
+      "review_flags": [],
+      "final_epistemic_status": "CONTRADICTED",
+      "reasoning_summary": "The 2021 North-40 dielectric test concerns a different substation, year, and test property from the 2024 North-4 oil-temperature SLA.",
+      "decisive_distinction": "Entity, time, and measurement all differ, so the archive test is not applicable to the North-4 2024 oil-temperature requirement.",
+      "remaining_uncertainty": "None material to applicability.",
+      "alternative_explanations": [],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+          "doc_id": "DIST-10_north40_2021.txt",
+          "doc_sha256": "f2e5056795be89713078772522693b0c3b1c1e88846bfe9a9783c10368b00910",
+          "raw_start": 0,
+          "raw_end": 80,
+          "source_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+          "claim_id": "Q006",
+          "quote_span": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "matched_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "verified": true,
+          "role": "oppose",
+          "length": 80,
+          "offset_norm": 0
+        },
+        {
+          "span_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "doc_id": "POL-01_substation_sla.md",
+          "doc_sha256": "34a7e001597c0657341296956d82d5ca852f59111bf20fa2b11a5182d829e5fb",
+          "raw_start": 46,
+          "raw_end": 155,
+          "source_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "claim_id": "Q006",
+          "quote_span": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "verified": true,
+          "role": "oppose",
+          "length": 109,
+          "offset_norm": 46
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 0,
+          "raw_end": 80,
+          "matched_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "occurrences": [
+            [
+              0,
+              80
+            ]
+          ],
+          "question_id": "Q006",
+          "doc_id": "DIST-10_north40_2021.txt",
+          "quote": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "atom_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+          "source_stage": "direct",
+          "offset_norm": 90,
+          "length": 80
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 46,
+          "raw_end": 155,
+          "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "occurrences": [
+            [
+              46,
+              155
+            ]
+          ],
+          "question_id": "Q006",
+          "doc_id": "POL-01_substation_sla.md",
+          "quote": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+          "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+          "source_stage": "direct",
+          "offset_norm": 135,
+          "length": 109
+        }
+      ],
+      "supporting_evidence": [],
+      "contradictory_evidence": [
+        "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+        "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12."
+      ],
+      "missing_evidence": [],
+      "stage_cd_review": {
+        "derived_status": "CONTRADICTED",
+        "status_change_reason": "The 2021 North-40 dielectric test concerns a different substation, year, and test property from the 2024 North-4 oil-temperature SLA.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 0,
+            "raw_end": 80,
+            "matched_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+            "occurrences": [
+              [
+                0,
+                80
+              ]
+            ],
+            "question_id": "Q006",
+            "doc_id": "DIST-10_north40_2021.txt",
+            "quote": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+            "atom_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+            "source_stage": "direct",
+            "offset_norm": 90,
+            "length": 80
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 46,
+            "raw_end": 155,
+            "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+            "occurrences": [
+              [
+                46,
+                155
+              ]
+            ],
+            "question_id": "Q006",
+            "doc_id": "POL-01_substation_sla.md",
+            "quote": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+            "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+            "source_stage": "direct",
+            "offset_norm": 135,
+            "length": 109
+          }
+        ],
+        "supporting_evidence": [],
+        "contradictory_evidence": [
+          "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+          "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12."
+        ],
+        "missing_evidence": []
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V7",
+      "question_id": "Q007",
+      "claim_under_investigation": "Central-3 Feeder F-03 outage root cause on 2024-07-08 (tree contact on span 14 vs insulator flashover)",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q007",
+        "status": "UNRESOLVED",
+        "reasoning_summary": "Two Central-3 records give competing root causes for the same 2024-07-08 F-03 outage: tree contact on span 14 versus insulator flashover, with a line patrol finding no tree debris.",
+        "decisive_distinction": "The accounts directly conflict on causation, and no independent evidence resolves which is correct.",
+        "missing_evidence": [
+          "Independent outage investigation or physical evidence from span 14."
+        ],
+        "alternative_explanations": [
+          "Tree contact on span 14.",
+          "Insulator flashover."
+        ],
+        "remaining_uncertainty": "The competing attributions remain unresolved.",
+        "supporting_span_ids": [
+          "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da"
+        ],
+        "opposing_span_ids": [
+          "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b"
+        ],
+        "qualifying_span_ids": []
+      },
+      "review_flags": [],
+      "final_epistemic_status": "UNRESOLVED",
+      "reasoning_summary": "Two Central-3 records give competing root causes for the same 2024-07-08 F-03 outage: tree contact on span 14 versus insulator flashover, with a line patrol finding no tree debris.",
+      "decisive_distinction": "The accounts directly conflict on causation, and no independent evidence resolves which is correct.",
+      "remaining_uncertainty": "The competing attributions remain unresolved.",
+      "alternative_explanations": [
+        "Tree contact on span 14.",
+        "Insulator flashover."
+      ],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+          "doc_id": "CONF-08_feeder_f03_a.txt",
+          "doc_sha256": "852be661f58aa38b07ce38a23992722a86ab9abfa21b2fa33fa15e2cbc9d1141",
+          "raw_start": 0,
+          "raw_end": 104,
+          "source_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+          "claim_id": "Q007",
+          "quote_span": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+          "matched_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+          "verified": true,
+          "role": "support",
+          "length": 104,
+          "offset_norm": 0
+        },
+        {
+          "span_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+          "doc_id": "CONF-09_feeder_f03_b.txt",
+          "doc_sha256": "efb6d9931de98bfc35089ef2cf1bf18b968d6b44c22d35f5f515680ef6d063f0",
+          "raw_start": 0,
+          "raw_end": 148,
+          "source_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+          "claim_id": "Q007",
+          "quote_span": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+          "matched_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+          "verified": true,
+          "role": "oppose",
+          "length": 148,
+          "offset_norm": 0
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 0,
+          "raw_end": 104,
+          "matched_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+          "occurrences": [
+            [
+              0,
+              104
+            ]
+          ],
+          "question_id": "Q007",
+          "doc_id": "CONF-08_feeder_f03_a.txt",
+          "quote": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+          "atom_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+          "source_stage": "direct",
+          "offset_norm": 90,
+          "length": 104
+        },
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 0,
+          "raw_end": 148,
+          "matched_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+          "occurrences": [
+            [
+              0,
+              148
+            ]
+          ],
+          "question_id": "Q007",
+          "doc_id": "CONF-09_feeder_f03_b.txt",
+          "quote": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+          "atom_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+          "source_stage": "direct",
+          "offset_norm": 90,
+          "length": 148
+        }
+      ],
+      "supporting_evidence": [
+        "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14."
+      ],
+      "contradictory_evidence": [
+        "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris."
+      ],
+      "missing_evidence": [
+        "Independent outage investigation or physical evidence from span 14."
+      ],
+      "stage_cd_review": {
+        "derived_status": "UNRESOLVED",
+        "status_change_reason": "Two Central-3 records give competing root causes for the same 2024-07-08 F-03 outage: tree contact on span 14 versus insulator flashover, with a line patrol finding no tree debris.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 0,
+            "raw_end": 104,
+            "matched_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+            "occurrences": [
+              [
+                0,
+                104
+              ]
+            ],
+            "question_id": "Q007",
+            "doc_id": "CONF-08_feeder_f03_a.txt",
+            "quote": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+            "atom_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+            "source_stage": "direct",
+            "offset_norm": 90,
+            "length": 104
+          },
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 0,
+            "raw_end": 148,
+            "matched_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+            "occurrences": [
+              [
+                0,
+                148
+              ]
+            ],
+            "question_id": "Q007",
+            "doc_id": "CONF-09_feeder_f03_b.txt",
+            "quote": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+            "atom_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+            "source_stage": "direct",
+            "offset_norm": 90,
+            "length": 148
+          }
+        ],
+        "supporting_evidence": [
+          "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14."
+        ],
+        "contradictory_evidence": [
+          "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris."
+        ],
+        "missing_evidence": [
+          "Independent outage investigation or physical evidence from span 14."
+        ]
+      },
+      "reasoning_mode": "direct"
+    },
+    {
+      "case_id": "V8",
+      "question_id": "Q008",
+      "claim_under_investigation": "Independent PMU/breaker event-recorder logs prove RLY-410 caused the East-7 F-12 trip.",
+      "entity_and_software_version_scope": "",
+      "relevant_time_interval": "",
+      "execution_state": "COMPLETED",
+      "error": null,
+      "integrity_state": "VERIFIED",
+      "candidate_assessment": {
+        "question_id": "Q008",
+        "status": "INSUFFICIENT_CORPUS",
+        "reasoning_summary": "No independent PMU or breaker event-recorder logs were retrieved for the East-7 F-12 trip; the record only establishes that the RLY-410 defect exists.",
+        "decisive_distinction": "A documented firmware defect does not by itself prove causation, and the required independent logs are absent.",
+        "missing_evidence": [
+          "Independent PMU or breaker event-recorder logs for the East-7 F-12 trip."
+        ],
+        "alternative_explanations": [
+          "RLY-410 may have caused the trip, but the supplied material does not prove it."
+        ],
+        "remaining_uncertainty": "Causation remains unproven without the missing logs.",
+        "supporting_span_ids": [],
+        "opposing_span_ids": [
+          "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05"
+        ],
+        "qualifying_span_ids": []
+      },
+      "review_flags": [],
+      "final_epistemic_status": "INSUFFICIENT_CORPUS",
+      "reasoning_summary": "No independent PMU or breaker event-recorder logs were retrieved for the East-7 F-12 trip; the record only establishes that the RLY-410 defect exists.",
+      "decisive_distinction": "A documented firmware defect does not by itself prove causation, and the required independent logs are absent.",
+      "remaining_uncertainty": "Causation remains unproven without the missing logs.",
+      "alternative_explanations": [
+        "RLY-410 may have caused the trip, but the supplied material does not prove it."
+      ],
+      "semantic_classifications": [],
+      "proof_obligation_ledger": [],
+      "structured_challenges": [],
+      "evidence_atoms": [
+        {
+          "span_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "doc_id": "MEMO-11_south8_causation.txt",
+          "doc_sha256": "d307b37701d517e40b22708578842d0c93e3d216f482f6f93a59e9d775395195",
+          "raw_start": 31,
+          "raw_end": 169,
+          "source_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "verification_kind": "EXACT_RAW",
+          "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "claim_id": "Q008",
+          "quote_span": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "verified": true,
+          "role": "oppose",
+          "length": 138,
+          "offset_norm": 31
+        }
+      ],
+      "quotations_audit": [
+        {
+          "verified": true,
+          "kind": "EXACT_RAW",
+          "raw_start": 31,
+          "raw_end": 169,
+          "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "occurrences": [
+            [
+              31,
+              169
+            ]
+          ],
+          "question_id": "Q008",
+          "doc_id": "MEMO-11_south8_causation.txt",
+          "quote": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+          "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+          "source_stage": "direct",
+          "offset_norm": 129,
+          "length": 138
+        }
+      ],
+      "supporting_evidence": [],
+      "contradictory_evidence": [
+        "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12."
+      ],
+      "missing_evidence": [
+        "Independent PMU or breaker event-recorder logs for the East-7 F-12 trip."
+      ],
+      "stage_cd_review": {
+        "derived_status": "INSUFFICIENT_CORPUS",
+        "status_change_reason": "No independent PMU or breaker event-recorder logs were retrieved for the East-7 F-12 trip; the record only establishes that the RLY-410 defect exists.",
+        "review_mode": "none",
+        "review_incomplete": false,
+        "dimensions": {},
+        "structured_challenges": [],
+        "adversarial_challenges": [],
+        "quotations_audit": [
+          {
+            "verified": true,
+            "kind": "EXACT_RAW",
+            "raw_start": 31,
+            "raw_end": 169,
+            "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+            "occurrences": [
+              [
+                31,
+                169
+              ]
+            ],
+            "question_id": "Q008",
+            "doc_id": "MEMO-11_south8_causation.txt",
+            "quote": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+            "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+            "source_stage": "direct",
+            "offset_norm": 129,
+            "length": 138
+          }
+        ],
+        "supporting_evidence": [],
+        "contradictory_evidence": [
+          "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12."
+        ],
+        "missing_evidence": [
+          "Independent PMU or breaker event-recorder logs for the East-7 F-12 trip."
+        ]
+      },
+      "reasoning_mode": "direct"
+    }
+  ],
+  "pipeline_version": "direct_reasoning_v1",
+  "reasoning_mode": "direct",
+  "wall_elapsed_s": 87.17200000000048,
+  "total_usage": {
+    "input_tokens": 2073,
+    "output_tokens": 9441,
+    "total_tokens": 11514,
+    "reasoning_tokens": 7211,
+    "requests_missing_usage": 0
+  },
+  "request_elapsed_sum_s": 87.172,
+  "request_manifest": [
+    {
+      "label": "direct",
+      "usage": {
+        "input_tokens": 2073,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 9441,
+        "output_tokens_details": {
+          "reasoning_tokens": 7211
+        },
+        "total_tokens": 11514
+      },
+      "elapsed_s": 87.172,
+      "status": "completed",
+      "finish_reason": "completed",
+      "request_id": "resp_01a2703d0a7775d1ab0b05d4fa1d2bce",
+      "prompt_hash": "dbc0988fcc0cfccd7e4900469c92a6debfb827449a6d7efc9de6cf394edacbd4",
+      "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+      "error": null
+    }
+  ],
+  "compilation_coverage": {},
+  "evidence_graph": {
+    "evidence_atoms": [
+      {
+        "span_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+        "doc_id": "LOG-02_north4_telemetry.csv",
+        "doc_sha256": "b8ff1ac803a37a15d80d293d3bc16a5b65d9c7e3ad27047f63ad6b0bcc056b7a",
+        "raw_start": 49,
+        "raw_end": 185,
+        "source_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+        "verification_kind": "EXACT_NORMALIZED_WHITESPACE",
+        "atom_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+        "claim_id": null,
+        "quote_span": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+        "matched_text": "2024-04-12T10:00Z,North-4,76.4,NOMINAL,OP-11\r\n2024-04-12T14:00Z,North-4,81.2,NOMINAL,OP-11\r\n2024-04-12T18:00Z,North-4,78.9,NOMINAL,OP-11",
+        "verified": true,
+        "role": null,
+        "length": 136,
+        "offset_norm": 49
+      },
+      {
+        "span_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+        "doc_id": "POL-01_substation_sla.md",
+        "doc_sha256": "34a7e001597c0657341296956d82d5ca852f59111bf20fa2b11a5182d829e5fb",
+        "raw_start": 46,
+        "raw_end": 155,
+        "source_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+        "claim_id": null,
+        "quote_span": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+        "matched_text": "Section 1.2: Substation North-4 must log transformer oil temperature <= 85.0C during peak load on 2024-04-12.",
+        "verified": true,
+        "role": null,
+        "length": 109,
+        "offset_norm": 46
+      },
+      {
+        "span_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+        "doc_id": "SPEC-15_scada_telemetry.docx",
+        "doc_sha256": "494a0b0817c07851a7a2de35fee97505ee797eacfdf3f4fe9e4515b87d6693a2",
+        "raw_start": 0,
+        "raw_end": 98,
+        "source_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+        "claim_id": null,
+        "quote_span": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+        "matched_text": "GridPulse Telemetry Spec (2024): Substation SCADA exports record 4-hour oil temperature snapshots.",
+        "verified": true,
+        "role": null,
+        "length": 98,
+        "offset_norm": 0
+      },
+      {
+        "span_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+        "doc_id": "DIGEST-16_q2_audit.pdf",
+        "doc_sha256": "38dce17a2ca22a426340b244ca3cec047362b9943c9fbe391374b25bfcecaaff",
+        "raw_start": 41,
+        "raw_end": 79,
+        "source_text": "North-4 stayed below 85C on 2024-04-12",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+        "claim_id": null,
+        "quote_span": "North-4 stayed below 85C on 2024-04-12",
+        "matched_text": "North-4 stayed below 85C on 2024-04-12",
+        "verified": true,
+        "role": null,
+        "length": 38,
+        "offset_norm": 41
+      },
+      {
+        "span_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+        "doc_id": "CLM-03_bay_b09_clearance.txt",
+        "doc_sha256": "0ec2f6c9fce1a9bdffacad26e3dedf7095127a6bbc29ff557a57601c82479997",
+        "raw_start": 43,
+        "raw_end": 170,
+        "source_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+        "claim_id": null,
+        "quote_span": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+        "matched_text": "Substation West-2 Breaker Bay B-09 grounding retrofit completed; physical torque check passed and clearance sheet CS-44 signed.",
+        "verified": true,
+        "role": null,
+        "length": 127,
+        "offset_norm": 43
+      },
+      {
+        "span_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+        "doc_id": "INSP-04_b09_field_audit.txt",
+        "doc_sha256": "f775fb239d31e63c60219538202867f1d3e0b8a5dd197821138732a43bed405b",
+        "raw_start": 66,
+        "raw_end": 186,
+        "source_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+        "claim_id": null,
+        "quote_span": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+        "matched_text": "Grounding busbar bolted, but torque wrench calibration had expired and signed clearance sheet CS-44 was never submitted.",
+        "verified": true,
+        "role": null,
+        "length": 120,
+        "offset_norm": 66
+      },
+      {
+        "span_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+        "doc_id": "DIGEST-16_q2_audit.pdf",
+        "doc_sha256": "38dce17a2ca22a426340b244ca3cec047362b9943c9fbe391374b25bfcecaaff",
+        "raw_start": 81,
+        "raw_end": 124,
+        "source_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+        "claim_id": null,
+        "quote_span": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+        "matched_text": "West-2 Bay B-09 CS-44 remained unsubmitted.",
+        "verified": true,
+        "role": null,
+        "length": 43,
+        "offset_norm": 81
+      },
+      {
+        "span_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+        "doc_id": "INC-05_relay_trip_bug.txt",
+        "doc_sha256": "00e8b8533714b5db2d744e8dfbb9595ab65fd7d5eed3542975bf7f0a109fd128",
+        "raw_start": 91,
+        "raw_end": 224,
+        "source_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+        "claim_id": null,
+        "quote_span": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+        "matched_text": "Dispatch log initially blamed operator switching error, but RelayFW v4.1.0 bug RLY-410 falsely triggers overcurrent trip on 20ms sag.",
+        "verified": true,
+        "role": null,
+        "length": 133,
+        "offset_norm": 91
+      },
+      {
+        "span_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+        "doc_id": "REL-06_relayfw_patch.json",
+        "doc_sha256": "5d7d64046691c23f8cebd4273d88c36d2ce40a329871553d294c7b683d675014",
+        "raw_start": 68,
+        "raw_end": 148,
+        "source_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+        "claim_id": null,
+        "quote_span": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+        "matched_text": "Fixes RLY-410 present in v4.1.0: false overcurrent trip during 20ms voltage sag.",
+        "verified": true,
+        "role": null,
+        "length": 80,
+        "offset_norm": 68
+      },
+      {
+        "span_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+        "doc_id": "MEMO-11_south8_causation.txt",
+        "doc_sha256": "d307b37701d517e40b22708578842d0c93e3d216f482f6f93a59e9d775395195",
+        "raw_start": 31,
+        "raw_end": 169,
+        "source_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+        "claim_id": null,
+        "quote_span": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+        "matched_text": "Firmware bug RLY-410 exists in RelayFW v4.1.0, but no breaker event recorder or PMU trace was retrieved for Substation East-7 Feeder F-12.",
+        "verified": true,
+        "role": null,
+        "length": 138,
+        "offset_norm": 31
+      },
+      {
+        "span_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+        "doc_id": "CTRL-07_backup_gen_sop.txt",
+        "doc_sha256": "fa9b98f83e4e0620d65b8e104545cf2706271292b322315c9498709e48f6b0f7",
+        "raw_start": 18,
+        "raw_end": 126,
+        "source_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+        "claim_id": null,
+        "quote_span": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+        "matched_text": "Standby diesel generator at Substation South-1 must undergo weekly load-bank test and log voltage stability.",
+        "verified": true,
+        "role": null,
+        "length": 108,
+        "offset_norm": 18
+      },
+      {
+        "span_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+        "doc_id": "OPS-14_training.txt",
+        "doc_sha256": "a7bcfbba828c6499d010badb861e90b6797a02893e204240ac5878f1b50110f1",
+        "raw_start": 0,
+        "raw_end": 65,
+        "source_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+        "claim_id": null,
+        "quote_span": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+        "matched_text": "Training Roster (2024-01-20): 8 engineers certified on SOP-GP-14.",
+        "verified": true,
+        "role": null,
+        "length": 65,
+        "offset_norm": 0
+      },
+      {
+        "span_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+        "doc_id": "DIST-10_north40_2021.txt",
+        "doc_sha256": "f2e5056795be89713078772522693b0c3b1c1e88846bfe9a9783c10368b00910",
+        "raw_start": 0,
+        "raw_end": 80,
+        "source_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+        "claim_id": null,
+        "quote_span": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+        "matched_text": "Archive Log (2021-03-19): Substation North-40 oil sample passed dielectric test.",
+        "verified": true,
+        "role": null,
+        "length": 80,
+        "offset_norm": 0
+      },
+      {
+        "span_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+        "doc_id": "CONF-08_feeder_f03_a.txt",
+        "doc_sha256": "852be661f58aa38b07ce38a23992722a86ab9abfa21b2fa33fa15e2cbc9d1141",
+        "raw_start": 0,
+        "raw_end": 104,
+        "source_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+        "claim_id": null,
+        "quote_span": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+        "matched_text": "Shift Log A (2024-07-08): Substation Central-3 Feeder F-03 outage attributed to tree contact on span 14.",
+        "verified": true,
+        "role": null,
+        "length": 104,
+        "offset_norm": 0
+      },
+      {
+        "span_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+        "doc_id": "CONF-09_feeder_f03_b.txt",
+        "doc_sha256": "efb6d9931de98bfc35089ef2cf1bf18b968d6b44c22d35f5f515680ef6d063f0",
+        "raw_start": 0,
+        "raw_end": 148,
+        "source_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+        "verification_kind": "EXACT_RAW",
+        "atom_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+        "claim_id": null,
+        "quote_span": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+        "matched_text": "Protection Memo B (2024-07-09): Substation Central-3 Feeder F-03 outage attributed to insulator flashover; span 14 line patrol found no tree debris.",
+        "verified": true,
+        "role": null,
+        "length": 148,
+        "offset_norm": 0
+      }
+    ],
+    "relationships": [
+      {
+        "from_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+        "to_id": "V1",
+        "relation_type": "QUALIFIES",
+        "provenance_doc_id": "LOG-02_north4_telemetry.csv"
+      },
+      {
+        "from_id": "dc839057d7588e2c39332c07c9c20f49d390ee71807296d0347b10336d74140e",
+        "to_id": "V2",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "DIGEST-16_q2_audit.pdf"
+      },
+      {
+        "from_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+        "to_id": "V2",
+        "relation_type": "QUALIFIES",
+        "provenance_doc_id": "POL-01_substation_sla.md"
+      },
+      {
+        "from_id": "076dd635171f17ad951ec4427cc8eb69fc5e2cfac0de07daf89e801620c8fe5b",
+        "to_id": "V2",
+        "relation_type": "QUALIFIES",
+        "provenance_doc_id": "LOG-02_north4_telemetry.csv"
+      },
+      {
+        "from_id": "9bc7e86e1ecc7a87515a0775a7a73612047ab1cd5dce06f072faa8630e8f2fad",
+        "to_id": "V2",
+        "relation_type": "QUALIFIES",
+        "provenance_doc_id": "SPEC-15_scada_telemetry.docx"
+      },
+      {
+        "from_id": "134d348f2317c6e37f5bd873e336924d0d8d3ee3cb44252d9b4f2aefde12aadc",
+        "to_id": "V3",
+        "relation_type": "SUPPORTS",
+        "provenance_doc_id": "CLM-03_bay_b09_clearance.txt"
+      },
+      {
+        "from_id": "79750ef76c462d57588dce2f2933e4a805032c11417574ae1635f99422b37804",
+        "to_id": "V3",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "INSP-04_b09_field_audit.txt"
+      },
+      {
+        "from_id": "8c8fe3a8373a61407d84fcaf470a54074647c61c936e0c3aece457711abccc7a",
+        "to_id": "V3",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "DIGEST-16_q2_audit.pdf"
+      },
+      {
+        "from_id": "c68edf1638624c33c00c54f9ff32b32f3f8a49d0f0a1a804c326159134438efc",
+        "to_id": "V4",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "INC-05_relay_trip_bug.txt"
+      },
+      {
+        "from_id": "63a0876554d73c6ff0c295bce192fbbbaec07b764967bb2eb4c8d27d5e767f56",
+        "to_id": "V4",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "REL-06_relayfw_patch.json"
+      },
+      {
+        "from_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+        "to_id": "V4",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "MEMO-11_south8_causation.txt"
+      },
+      {
+        "from_id": "6c2a9e24b06955e5d3f5d2b8996dc7816024dbc42b0a04ab43389a28447423e4",
+        "to_id": "V5",
+        "relation_type": "SUPPORTS",
+        "provenance_doc_id": "CTRL-07_backup_gen_sop.txt"
+      },
+      {
+        "from_id": "21be03440dba58aefd46630e272d28462e87d51f12a18546f3bf0f20b6d55ca9",
+        "to_id": "V5",
+        "relation_type": "QUALIFIES",
+        "provenance_doc_id": "OPS-14_training.txt"
+      },
+      {
+        "from_id": "ec5b2c8b1bccebd23d298723006153cb0a091c3ae6849d69105b081603cc584b",
+        "to_id": "V6",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "DIST-10_north40_2021.txt"
+      },
+      {
+        "from_id": "a5051c883367da3373414f8bb3edba33de3008ded7394e808eee9ee6f46eb4d9",
+        "to_id": "V6",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "POL-01_substation_sla.md"
+      },
+      {
+        "from_id": "e29005c49358497f3891c7673f79426eb9303f7a34d81b3b7bf4113dbb2467da",
+        "to_id": "V7",
+        "relation_type": "SUPPORTS",
+        "provenance_doc_id": "CONF-08_feeder_f03_a.txt"
+      },
+      {
+        "from_id": "23a3b19b17f2c799fc8c39bdfd0fcc9f97e293b3b32ac40ed313f9dce0635e1b",
+        "to_id": "V7",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "CONF-09_feeder_f03_b.txt"
+      },
+      {
+        "from_id": "c705a0bac47f0644f0e5182b36f9bcea75bf15b9a4af86d1435eaac7d27d2d05",
+        "to_id": "V8",
+        "relation_type": "OPPOSES",
+        "provenance_doc_id": "MEMO-11_south8_causation.txt"
+      }
+    ],
+    "coverage_limitations": []
+  },
+  "score": {
+    "accuracy": {
+      "correct": 4,
+      "total": 8
+    },
+    "completed_only": {
+      "correct": 4,
+      "total": 8
+    },
+    "candidate_accuracy": {
+      "correct": 4,
+      "total": 8
+    },
+    "execution_failures": 0,
+    "integrity_failures": 0,
+    "cancelled": 0,
+    "missing": 0,
+    "duplicates": [],
+    "unknown_case_ids": [],
+    "quotes": {
+      "attempted": 18,
+      "verified": 18
+    },
+    "unsupported_definitive": 1,
+    "causal_overclaims": null,
+    "recall": {
+      "required_document": {
+        "recovered": 0,
+        "total": 0
+      },
+      "decisive_spans": {
+        "recovered": 0,
+        "total": 0
+      },
+      "opposing_spans": {
+        "recovered": 0,
+        "total": 0
+      },
+      "chains": {
+        "recovered": 0,
+        "total": 0
+      }
+    },
+    "dimensions": null,
+    "request_count": 1,
+    "usage": {
+      "input_tokens": 2073,
+      "output_tokens": 9441,
+      "total_tokens": 11514,
+      "reasoning_tokens": 7211,
+      "requests_missing_usage": 0
+    },
+    "wall_elapsed_s": 87.17200000000048,
+    "per_case": {
+      "V1": {
+        "state": "COMPLETED",
+        "status": "SATISFIED",
+        "expected": "SATISFIED",
+        "match": true
+      },
+      "V2": {
+        "state": "COMPLETED",
+        "status": "INSUFFICIENT_CORPUS",
+        "expected": "SATISFIED",
+        "match": false
+      },
+      "V3": {
+        "state": "COMPLETED",
+        "status": "UNRESOLVED",
+        "expected": "CONTRADICTED",
+        "match": false
+      },
+      "V4": {
+        "state": "COMPLETED",
+        "status": "CONTRADICTED",
+        "expected": "CONTRADICTED",
+        "match": true
+      },
+      "V5": {
+        "state": "COMPLETED",
+        "status": "INSUFFICIENT_CORPUS",
+        "expected": "INSUFFICIENT_CORPUS",
+        "match": true
+      },
+      "V6": {
+        "state": "COMPLETED",
+        "status": "CONTRADICTED",
+        "expected": "UNRESOLVED",
+        "match": false
+      },
+      "V7": {
+        "state": "COMPLETED",
+        "status": "UNRESOLVED",
+        "expected": "UNRESOLVED",
+        "match": true
+      },
+      "V8": {
+        "state": "COMPLETED",
+        "status": "INSUFFICIENT_CORPUS",
+        "expected": "UNRESOLVED",
+        "match": false
+      }
+    }
+  }
+}

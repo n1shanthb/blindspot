@@ -1,0 +1,34 @@
+{
+  "label": "horizon-case-oracle_oracle_Q005",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 10049,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "1dd2ff9746ba88512c37a65066a1b4c65870b2d56d2f0c5c74b35de195d66eb8",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.953,
+  "x_request_id": "req_proxy_mxm29pb1_hcm86i",
+  "first_event_s": 0.953,
+  "request_id": "resp_01a2703ed4c07bdf8f223e6756b29ad9",
+  "reasoning_started_s": 1.125,
+  "first_reasoning_token_s": 1.125,
+  "first_answer_token_s": 90.266,
+  "output": "{\"assessments\":[{\"question_id\":\"Q005\",\"status\":\"UNRESOLVED\",\"reasoning_summary\":\"The closure asserts a user-knowledge/no-product-fault explanation for the \u00a3155 cheque difference, but the record does not reconcile the \u00a3159 cash shortage; earlier operational entries show the \u00a3155 remained after helpline advice and the PM could not remove it. Administrative closure therefore does not fully resolve the recorded discrepancy.\",\"decisive_distinction\":\"The final note explains and closes the \u00a3155 cheque item, but it does not establish that the separate \u00a3159 cash shortage was cleared.\",\"missing_evidence\":[\"A reconciliation or later balance showing how the \u00a3159 cash shortage was cleared after the \u00a3155 adjustment/rem-out.\"] ,\"alternative_explanations\":[\"The \u00a3159 cash figure may have been a downstream effect of the \u00a3155 cheque mis-rem-out and later correction, but the supplied record does not state that.\"],\"remaining_uncertainty\":\"Whether the \u00a3159 cash shortage was fully resolved by the 9 Aug adjustment and extra \u00a3155 rem-out, or remained unexplained.\",\"citations\":[{\"doc_id\":\"FUJ00066821\",\"quote\":\"Summary pm \u00a3159 short in cash & minus \u00a3155 in chqs on bala\",\"role\":\"OPPOSE\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"pm called and jas told to zero this, pm did this and now showing \u00a3159 short in cash on bal report.\",\"role\":\"OPPOSE\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"now figure is showing zero on chgs but still \u00a3159 short in cash\",\"role\":\"OPPOSE\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"\u00a3155 was still there, pm called hsh several times and was unable to remove this amount, rolled over on wed with a minus of \u00a3155 in chs.\",\"role\":\"OPPOSE\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"they had 4768.22 on the cheque report on Ist Aug, but they remmed out 4923.22. This gives a difference of 155.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"They are Ok with this now, and this call can be closed.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"Responded to call type 1 as Category 62 -No fault in product\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00066821\",\"quote\":\"Defect cause updated to 39:General - User Knowledge\",\"role\":\"SUPPORT\"}]}]}",
+  "usage": {
+    "input_tokens": 2526,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 5078,
+    "output_tokens_details": {
+      "reasoning_tokens": 4529
+    },
+    "total_tokens": 7604
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 99.282
+}

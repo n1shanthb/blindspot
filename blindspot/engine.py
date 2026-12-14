@@ -401,6 +401,161 @@ def cancel_live_job(job_id: str) -> bool:
         return True
 
 
+def _load_evidence_discovery_benchmark(manifest: dict) -> dict | None:
+    """Load saved 15/23 vs 12/23 evidence-discovery & 0/13 reconciliation replay metrics."""
+    diag_dir = BASE / "diagnostic-results"
+    cov_path = diag_dir / "horizon-coverage-replay-32k" / "coverage-score.json"
+    typed_path = diag_dir / "horizon-typed-relations-v1" / "coverage-score.json"
+    ref_path = diag_dir / "horizon-viability-reference-v1.json"
+    if not cov_path.exists() or not ref_path.exists():
+        return None
+
+    cov = json.loads(cov_path.read_text(encoding="utf-8"))
+    ref = json.loads(ref_path.read_text(encoding="utf-8"))
+    typed = json.loads(typed_path.read_text(encoding="utf-8")) if typed_path.exists() else {}
+    a_rep = json.loads((diag_dir / "horizon-coverage-replay-32k" / "A_replay_usage.json").read_text(encoding="utf-8"))
+    b_rep = json.loads((diag_dir / "horizon-coverage-replay-32k" / "B_replay_usage.json").read_text(encoding="utf-8"))
+    a_disc = json.loads((diag_dir / "horizon-coverage-replay-32k" / "A_discovery_verified.json").read_text(encoding="utf-8"))
+    b_disc = json.loads((diag_dir / "horizon-coverage-replay-32k" / "B_discovery_verified.json").read_text(encoding="utf-8"))
+    source_idx = json.loads((diag_dir / "horizon-coverage-replay-32k" / "source-index.json").read_text(encoding="utf-8"))
+
+    docs_by_id = {d["id"]: d for d in manifest.get("documents", [])}
+    ref_by_qid = {c["question_id"]: c for c in ref.get("cases", [])}
+
+    def summarize_arm(arm_key: str, label: str, records_seen: int, rep_usage: dict) -> dict:
+        arm_cov = cov[arm_key]
+        cases = arm_cov["cases"]
+        anchors_found = sum(sum(1 for v in c["nodes"].values() if v) for c in cases)
+        anchors_total = sum(len(c["nodes"]) for c in cases)
+        dec_found = sum(c["decisive"][0] for c in cases)
+        dec_total = sum(c["decisive"][1] for c in cases)
+        opp_found = sum(c["opposing"][0] for c in cases)
+        opp_total = sum(c["opposing"][1] for c in cases)
+        doc_found = sum(c["required_docs"][0] for c in cases)
+        doc_total = sum(c["required_docs"][1] for c in cases)
+        complete_q = sum(1 for c in cases if c["complete_passages"])
+        disc_in_tok = arm_cov["usage"]["input_tokens"] - rep_usage["usage"]["input_tokens"]
+
+        t_arm = typed.get(arm_key, {})
+        t_cases = t_arm.get("cases", [])
+        rel_matched = sum(c.get("review", {}).get("correct_registered", 0) for c in t_cases) if t_cases else 0
+        rel_total = sum(c.get("expected_edges", 0) for c in cases)
+        chains_complete = sum(1 for c in t_cases if c.get("complete_chain")) if t_cases else 0
+
+        return {
+            "arm": arm_key,
+            "label": label,
+            "records_seen": records_seen,
+            "passages_found": anchors_found,
+            "passages_total": anchors_total,
+            "decisive_found": dec_found,
+            "decisive_total": dec_total,
+            "opposing_found": opp_found,
+            "opposing_total": opp_total,
+            "required_docs_found": doc_found,
+            "required_docs_total": doc_total,
+            "complete_questions": complete_q,
+            "total_questions": len(cases),
+            "verified_refs": arm_cov["verified_discovery"],
+            "attempted_refs": arm_cov["discovery_attempts"],
+            "discovery_input_tokens": disc_in_tok,
+            "relationships_matched": rel_matched,
+            "relationships_total": rel_total,
+            "complete_chains": chains_complete,
+            "reconcile_typed_usage": t_arm.get("usage"),
+            "reconcile_typed_wall_s": t_arm.get("wall"),
+        }
+
+    arm_a_summary = summarize_arm("A", "Full context (Savant High)", manifest.get("frozen_doc_count", 434), a_rep)
+    arm_b_summary = summarize_arm("B", "Adaptive retrieval (Savant High)", 54, b_rep)
+
+    per_question = []
+    b_by_qid = {c["question_id"]: c for c in cov["B"]["cases"]}
+    t_a_by_qid = {c["question_id"]: c for c in typed.get("A", {}).get("cases", [])}
+    t_b_by_qid = {c["question_id"]: c for c in typed.get("B", {}).get("cases", [])}
+    for ac in cov["A"]["cases"]:
+        qid = ac["question_id"]
+        bc = b_by_qid.get(qid, {})
+        rq = ref_by_qid.get(qid, {})
+        per_question.append({
+            "question_id": qid,
+            "question": rq.get("question", ""),
+            "expected_passages": len(ac["nodes"]),
+            "expected_links": ac["expected_edges"],
+            "a_anchors": sum(1 for v in ac["nodes"].values() if v),
+            "b_anchors": sum(1 for v in bc.get("nodes", {}).values() if v),
+            "a_decisive": ac["decisive"],
+            "b_decisive": bc.get("decisive"),
+            "a_opposing": ac["opposing"],
+            "b_opposing": bc.get("opposing"),
+            "a_complete": ac["complete_passages"],
+            "b_complete": bc.get("complete_passages", False),
+            "a_links_matched": t_a_by_qid.get(qid, {}).get("review", {}).get("correct_registered", 0),
+            "b_links_matched": t_b_by_qid.get(qid, {}).get("review", {}).get("correct_registered", 0),
+        })
+
+    q007_ref = ref_by_qid.get("Q007", {})
+    q007_passages = []
+    for pid, role, label, summary in [
+        ("D031-P014", "required", "Delivery", "S80 introduces daily Transaction Corrections from POLFS to Fujitsu with a load log."),
+        ("D031-P015", "required", "Escalation", "Undelivered corrections trigger a BIM report to POL Finance under the Day J Service Level Target."),
+        ("D031-P012", "opposing", "Verification limit", "No formal reconciliation exists between POLFS and POLMIS; POLMIS must not be used to verify financial integrity."),
+    ]:
+        raw_item = source_idx.get(pid)
+        if raw_item:
+            q007_passages.append({
+                "passage_id": pid,
+                "doc_id": raw_item[0],
+                "start": raw_item[1],
+                "end": raw_item[2],
+                "text": raw_item[3],
+                "sha256": raw_item[4],
+                "role": role,
+                "label": label,
+                "summary": summary,
+            })
+
+    b_q007_pids = list((b_disc.get("associations") or {}).get("Q007", {}).keys())
+    b_q007_docs = {}
+    for pid in b_q007_pids:
+        item = source_idx.get(pid)
+        if not item:
+            continue
+        did = item[0]
+        if did not in b_q007_docs:
+            meta = docs_by_id.get(did, {})
+            b_q007_docs[did] = {
+                "doc_id": did,
+                "title": meta.get("title", did),
+                "count": 0,
+            }
+        b_q007_docs[did]["count"] += 1
+
+    a_q007_pids = list((a_disc.get("associations") or {}).get("Q007", {}).keys())
+    fuj_meta = docs_by_id.get("FUJ00001967", {})
+
+    return {
+        "protocol": "Savant High · 8-question Horizon evidence-discovery & reconciliation replay (development cases with frozen targets)",
+        "arm_a": arm_a_summary,
+        "arm_b": arm_b_summary,
+        "per_question": per_question,
+        "q007": {
+            "question_id": "Q007",
+            "question": q007_ref.get("question", ""),
+            "limitation": q007_ref.get("limitation", ""),
+            "target_doc_id": "FUJ00001967",
+            "target_doc_title": fuj_meta.get("title", "FUJ00001967 - Fujitsu Services: TPS Reconciliation & Incident Management CS/PRO/111 v5.0"),
+            "target_doc_years": fuj_meta.get("detected_years", ["2005"]),
+            "passages": q007_passages,
+            "arm_a_total_verified_passages": len(a_q007_pids),
+            "arm_a_required_found": "3/3",
+            "arm_b_total_verified_passages": len(b_q007_pids),
+            "arm_b_required_found": "0/3",
+            "arm_b_selected_docs": list(b_q007_docs.values()),
+        },
+    }
+
+
 def load_recorded_investigation() -> dict:
     """Load the actual saved Horizon experimental results in the unified schema (no fabrication)."""
     manifest = json.loads((BENCH / "corpus_manifest.json").read_text(encoding="utf-8"))
@@ -485,4 +640,5 @@ def load_recorded_investigation() -> dict:
         ],
         "heldout_results": heldout,
         "scaling_results": scaling,
+        "evidence_discovery": _load_evidence_discovery_benchmark(manifest),
     }

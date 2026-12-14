@@ -1,0 +1,411 @@
+{
+  "associations": {
+    "Q001": {
+      "D022-P001": [
+        "SUPPORT"
+      ],
+      "D022-P002": [
+        "SUPPORT"
+      ],
+      "D022-P003": [
+        "SUPPORT"
+      ],
+      "D022-P004": [
+        "SUPPORT"
+      ],
+      "D186-P003": [
+        "SUPPORT"
+      ],
+      "D186-P004": [
+        "SUPPORT"
+      ],
+      "D186-P005": [
+        "QUALIFICATION"
+      ],
+      "D186-P006": [
+        "SUPPORT"
+      ],
+      "D186-P008": [
+        "SUPPORT"
+      ],
+      "D186-P010": [
+        "OPPOSE"
+      ],
+      "D186-P013": [
+        "SUPPORT"
+      ],
+      "D186-P014": [
+        "OPPOSE"
+      ]
+    },
+    "Q002": {
+      "D263-P005": [
+        "SUPPORT"
+      ],
+      "D263-P006": [
+        "SUPPORT"
+      ],
+      "D263-P008": [
+        "QUALIFICATION"
+      ],
+      "D263-P010": [
+        "SUPPORT"
+      ],
+      "D263-P011": [
+        "SUPPORT"
+      ],
+      "D180-P002": [
+        "SUPPORT"
+      ],
+      "D180-P004": [
+        "SUPPORT"
+      ],
+      "D156-P007": [
+        "OPPOSE"
+      ],
+      "D271-P001": [
+        "SUPPORT"
+      ],
+      "D306-P001": [
+        "OPPOSE"
+      ],
+      "D306-P003": [
+        "SUPPORT"
+      ],
+      "D304-P003": [
+        "SUPPORT"
+      ],
+      "D304-P004": [
+        "SUPPORT"
+      ]
+    },
+    "Q003": {
+      "D144-P001": [
+        "SUPPORT"
+      ],
+      "D144-P002": [
+        "SUPPORT"
+      ],
+      "D144-P008": [
+        "SUPPORT"
+      ],
+      "D144-P009": [
+        "SUPPORT"
+      ],
+      "D144-P015": [
+        "OPPOSE"
+      ],
+      "D144-P026": [
+        "SUPPORT"
+      ],
+      "D144-P027": [
+        "QUALIFICATION"
+      ],
+      "D144-P028": [
+        "QUALIFICATION"
+      ],
+      "D289-P001": [
+        "OPPOSE"
+      ],
+      "D289-P002": [
+        "OPPOSE"
+      ],
+      "D289-P010": [
+        "SUPPORT"
+      ],
+      "D291-P002": [
+        "SUPPORT"
+      ],
+      "D291-P003": [
+        "SUPPORT"
+      ],
+      "D291-P021": [
+        "SUPPORT"
+      ],
+      "D291-P029": [
+        "SUPPORT"
+      ],
+      "D291-P032": [
+        "SUPPORT"
+      ],
+      "D291-P034": [
+        "SUPPORT"
+      ],
+      "D291-P044": [
+        "SUPPORT"
+      ],
+      "D291-P045": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "D299-P001": [
+        "SUPPORT"
+      ],
+      "D299-P002": [
+        "SUPPORT"
+      ],
+      "D299-P006": [
+        "OPPOSE"
+      ],
+      "D301-P005": [
+        "SUPPORT"
+      ],
+      "D301-P006": [
+        "SUPPORT"
+      ],
+      "D301-P007": [
+        "SUPPORT"
+      ],
+      "D301-P009": [
+        "SUPPORT"
+      ],
+      "D301-P010": [
+        "OPPOSE"
+      ],
+      "D301-P011": [
+        "SUPPORT"
+      ],
+      "D309-P002": [
+        "SUPPORT"
+      ],
+      "D309-P005": [
+        "SUPPORT"
+      ],
+      "D309-P006": [
+        "OPPOSE"
+      ],
+      "D309-P007": [
+        "OPPOSE"
+      ],
+      "D309-P010": [
+        "OPPOSE"
+      ],
+      "D307-P013": [
+        "SUPPORT"
+      ],
+      "D307-P037": [
+        "SUPPORT"
+      ],
+      "D307-P042": [
+        "SUPPORT"
+      ],
+      "D307-P051": [
+        "OPPOSE"
+      ]
+    },
+    "Q005": {
+      "D091-P001": [
+        "SUPPORT"
+      ],
+      "D091-P003": [
+        "SUPPORT"
+      ],
+      "D091-P005": [
+        "OPPOSE"
+      ],
+      "D091-P006": [
+        "SUPPORT"
+      ],
+      "D091-P008": [
+        "SUPPORT"
+      ],
+      "D091-P009": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q006": {
+      "D002-P002": [
+        "SUPPORT"
+      ],
+      "D002-P003": [
+        "SUPPORT"
+      ],
+      "D002-P026": [
+        "SUPPORT"
+      ],
+      "D002-P027": [
+        "SUPPORT"
+      ],
+      "D003-P001": [
+        "SUPPORT"
+      ],
+      "D003-P006": [
+        "QUALIFICATION"
+      ],
+      "D003-P009": [
+        "SUPPORT"
+      ],
+      "D003-P010": [
+        "SUPPORT"
+      ],
+      "D003-P012": [
+        "SUPPORT"
+      ],
+      "D004-P023": [
+        "SUPPORT"
+      ],
+      "D004-P024": [
+        "SUPPORT"
+      ],
+      "D007-P001": [
+        "QUALIFICATION"
+      ],
+      "D165-P013": [
+        "SUPPORT"
+      ],
+      "D165-P014": [
+        "SUPPORT"
+      ],
+      "D226-P006": [
+        "SUPPORT"
+      ],
+      "D226-P007": [
+        "SUPPORT"
+      ],
+      "D226-P008": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q007": {
+      "D333-P002": [
+        "SUPPORT"
+      ],
+      "D333-P003": [
+        "SUPPORT"
+      ],
+      "D333-P101": [
+        "SUPPORT"
+      ],
+      "D333-P103": [
+        "SUPPORT"
+      ],
+      "D333-P104": [
+        "SUPPORT"
+      ],
+      "D333-P111": [
+        "SUPPORT"
+      ],
+      "D333-P114": [
+        "SUPPORT"
+      ],
+      "D333-P166": [
+        "SUPPORT"
+      ],
+      "D013-P012": [
+        "SUPPORT"
+      ],
+      "D013-P019": [
+        "SUPPORT"
+      ],
+      "D013-P020": [
+        "SUPPORT"
+      ],
+      "D013-P035": [
+        "SUPPORT"
+      ],
+      "D013-P046": [
+        "SUPPORT"
+      ],
+      "D013-P047": [
+        "SUPPORT"
+      ],
+      "D013-P048": [
+        "SUPPORT"
+      ],
+      "D013-P049": [
+        "SUPPORT"
+      ],
+      "D013-P051": [
+        "SUPPORT"
+      ],
+      "D013-P057": [
+        "SUPPORT"
+      ],
+      "D013-P069": [
+        "SUPPORT"
+      ],
+      "D226-P019": [
+        "SUPPORT"
+      ],
+      "D226-P020": [
+        "SUPPORT"
+      ],
+      "D226-P022": [
+        "SUPPORT"
+      ],
+      "D226-P023": [
+        "SUPPORT"
+      ]
+    },
+    "Q008": {
+      "D312-P002": [
+        "SUPPORT"
+      ],
+      "D312-P008": [
+        "SUPPORT"
+      ],
+      "D312-P009": [
+        "SUPPORT"
+      ],
+      "D312-P010": [
+        "SUPPORT"
+      ],
+      "D312-P012": [
+        "SUPPORT"
+      ],
+      "D312-P016": [
+        "OPPOSE"
+      ],
+      "D312-P017": [
+        "OPPOSE"
+      ],
+      "D312-P018": [
+        "OPPOSE"
+      ],
+      "D314-P002": [
+        "SUPPORT"
+      ],
+      "D314-P003": [
+        "OPPOSE"
+      ],
+      "D314-P004": [
+        "OPPOSE"
+      ],
+      "D314-P005": [
+        "SUPPORT"
+      ],
+      "D314-P011": [
+        "SUPPORT"
+      ],
+      "D316-P005": [
+        "SUPPORT"
+      ],
+      "D316-P006": [
+        "SUPPORT"
+      ],
+      "D316-P008": [
+        "SUPPORT"
+      ],
+      "D316-P009": [
+        "SUPPORT"
+      ],
+      "D316-P011": [
+        "SUPPORT"
+      ],
+      "D338-P040": [
+        "SUPPORT"
+      ],
+      "D338-P041": [
+        "SUPPORT"
+      ]
+    }
+  },
+  "rejected": [
+    {
+      "question_id": "Q001",
+      "passage_id": "",
+      "role": "SUPPORT"
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "associations": {
+    "Q001": {
+      "D022-P001": [
+        "SUPPORT"
+      ],
+      "D022-P002": [
+        "SUPPORT"
+      ],
+      "D154-P001": [
+        "SUPPORT"
+      ],
+      "D154-P006": [
+        "SUPPORT"
+      ],
+      "D154-P007": [
+        "SUPPORT"
+      ],
+      "D154-P008": [
+        "QUALIFICATION"
+      ],
+      "D154-P009": [
+        "QUALIFICATION"
+      ],
+      "D170-P001": [
+        "QUALIFICATION"
+      ],
+      "D170-P003": [
+        "QUALIFICATION"
+      ]
+    }
+  },
+  "rejected": [
+    {
+      "passage_id": "D263-P002",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D263-P003",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D263-P005",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D263-P007",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D180-P003",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D180-P005",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D156-P005",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D156-P006",
+      "question_id": "Q002",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D156-P012",
+      "question_id": "Q002",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D271-P002",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D271-P004",
+      "question_id": "Q002",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D263-P010",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D306-P001",
+      "question_id": "Q002",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D306-P004",
+      "question_id": "Q002",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D287-P001",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D291-P001",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D144-P001",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D287-P020",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D287-P025",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D287-P026",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D287-P027",
+      "question_id": "Q003",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D289-P001",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D289-P002",
+      "question_id": "Q003",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D291-P035",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D291-P036",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D291-P037",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D291-P038",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D291-P044",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D144-P026",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D144-P027",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D144-P028",
+      "question_id": "Q003",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D299-P001",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D299-P003",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D299-P004",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D299-P006",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P002",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P033",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P034",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P037",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P040",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P041",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P047",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D307-P050",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D307-P051",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D309-P001",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P003",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P004",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P005",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P007",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P008",
+      "question_id": "Q004",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D309-P010",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D309-P011",
+      "question_id": "Q004",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D091-P001",
+      "question_id": "Q005",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D091-P003",
+      "question_id": "Q005",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D091-P004",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D091-P005",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D091-P006",
+      "question_id": "Q005",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D091-P008",
+      "question_id": "Q005",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D091-P009",
+      "question_id": "Q005",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D091-P010",
+      "question_id": "Q005",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D003-P001",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P009",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P010",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P011",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P012",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P029",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D003-P041",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D003-P042",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P001",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P002",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P003",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P007",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P008",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P022",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P023",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D004-P024",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D153-P001",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D153-P020",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P001",
+      "question_id": "Q006",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P011",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P012",
+      "question_id": "Q006",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P014",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P015",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P101",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P103",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P105",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P108",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P110",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P112",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P113",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P114",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P115",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D333-P117",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D323-P001",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D323-P002",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D323-P003",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D323-P004",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P011",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P012",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P033",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P034",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D031-P038",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P039",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D031-P040",
+      "question_id": "Q007",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D285-P031",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D129-P020",
+      "question_id": "Q007",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D324-P001",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D324-P002",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D324-P003",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D298-P001",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D298-P004",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D298-P005",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D314-P001",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P002",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P003",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P004",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P005",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P008",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P011",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P012",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D314-P013",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D312-P003",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D312-P013",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D312-P015",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D312-P016",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D326-P001",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    },
+    {
+      "passage_id": "D326-P003",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D326-P006",
+      "question_id": "Q008",
+      "role": "QUALIFICATION"
+    },
+    {
+      "passage_id": "D326-P008",
+      "question_id": "Q008",
+      "role": "SUPPORT"
+    }
+  ]
+}

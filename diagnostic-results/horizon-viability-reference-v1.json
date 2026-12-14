@@ -1,0 +1,348 @@
+{
+  "review_state": "SOURCE_CHECKED_DRAFT_REQUIRES_INDEPENDENT_SIGNOFF",
+  "cases": [
+    {
+      "question_id": "Q001",
+      "question": "Trace the recorded causes of the 2008 Branch 106129 and 2010 FAD138824 discrepancies. Distinguish the releases and the limits of individual attribution.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "POL00001313",
+          "start": 454,
+          "end": 488,
+          "text": "known software problem (PC0153498)",
+          "role": "required",
+          "source_sha256": "9f54686c6b0aad2b74043bd4812765070caa3ce3de764f18dd44a01aae7c0f28"
+        },
+        {
+          "node": 2,
+          "doc_id": "POL00028898",
+          "start": 4295,
+          "end": 4335,
+          "text": "Cancel button during stock unit rollover",
+          "role": "required",
+          "source_sha256": "4c85a254041ed8d78fdde467ac4104efce42f380fb3326693f23b64ba8abbe26"
+        },
+        {
+          "node": 3,
+          "doc_id": "POL00028898",
+          "start": 2386,
+          "end": 2415,
+          "text": "BSC have ruled out user error",
+          "role": "opposing",
+          "source_sha256": "4c85a254041ed8d78fdde467ac4104efce42f380fb3326693f23b64ba8abbe26"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "DISTINCT_INCIDENT_OR_RELEASE"
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "type": "QUALIFIES"
+        }
+      ],
+      "limitation": "No shared code defect or independent reconstruction of individual losses is established by the incident records."
+    },
+    {
+      "question_id": "Q002",
+      "question": "Trace the Callendar Square mismatch mechanism and what the records report after S90.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "FUJ00083664",
+          "start": 1058,
+          "end": 1078,
+          "text": "Riposte lock problem",
+          "role": "required",
+          "source_sha256": "4b5ca1611f31c465f4c58ef24797747cbeb366819cdd73db9eba1b29e949383e"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00083721",
+          "start": 296,
+          "end": 361,
+          "text": "did give a discrepancy, but also a receipts and payments mismatch",
+          "role": "required",
+          "source_sha256": "da17f46ea4108036486242c275bd28dc127567d3a06a957b197976bbe84c2c9a"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00083721",
+          "start": 718,
+          "end": 758,
+          "text": "stopped happening once S90 was installed",
+          "role": "required",
+          "source_sha256": "da17f46ea4108036486242c275bd28dc127567d3a06a957b197976bbe84c2c9a"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "TECHNICAL_CORROBORATION"
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "type": "FOLLOWED_BY"
+        }
+      ],
+      "limitation": "A reported change after S90 leaves individual attribution open."
+    },
+    {
+      "question_id": "Q003",
+      "question": "Reconcile Dalmellington Outreach incidents PC0246997 and PC0247207 with the proposed remedy.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "POL00028742",
+          "start": 17270,
+          "end": 17303,
+          "text": "Root Cause General - in Procedure",
+          "role": "opposing",
+          "source_sha256": "2a3a7872489147aa66186894ef4ef2f15f5204e2db72d34b738dbaad818058d8"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00085913",
+          "start": 21142,
+          "end": 21195,
+          "text": "after applying the code patch issue has been resolved",
+          "role": "required",
+          "source_sha256": "45476d9fe4bd6d46d093de11316711aad3837f20fc3dc4e7c987ac3d9f579630"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00083379",
+          "start": 3246,
+          "end": 3275,
+          "text": "proposal is to issue a hotfix",
+          "role": "required",
+          "source_sha256": "4286d0955b1e7cb7b5aa31a4a49068592fb057beab65201f8ef3beeb7bf0e2c4"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "QUALIFIES"
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "type": "TECHNICAL_CORROBORATION"
+        }
+      ],
+      "limitation": "Administrative closure and a recorded fix answer different questions."
+    },
+    {
+      "question_id": "Q004",
+      "question": "Trace hardware replacement and competing explanations for the phantom transactions at FAD111025 and related calls.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "FUJ00086578",
+          "start": 274,
+          "end": 303,
+          "text": "Closed -- No fault in product",
+          "role": "required",
+          "source_sha256": "8de7ea240c6ffd9d7c2d69a8939e18e4c23fd3f181c126c3b6c9362215615779"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00086682",
+          "start": 2712,
+          "end": 2787,
+          "text": "Complete replacement of the kit at the office has\nfailed to resolve problem",
+          "role": "opposing",
+          "source_sha256": "301698553e4d89c6b26e67e812341889c3320976511e24d4c6cb27421e12d732"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00086682",
+          "start": 6244,
+          "end": 6287,
+          "text": "either hardware,\ninterference or user error",
+          "role": "opposing",
+          "source_sha256": "301698553e4d89c6b26e67e812341889c3320976511e24d4c6cb27421e12d732"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "QUALIFIES"
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "type": "QUALIFIES"
+        }
+      ],
+      "limitation": "Persistence and competing explanations leave root cause unresolved."
+    },
+    {
+      "question_id": "Q005",
+      "question": "Reconcile the separate cash and cheque discrepancies in PC0052526 and what the closure explains.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "FUJ00066821",
+          "start": 865,
+          "end": 881,
+          "text": "short in cash.pm",
+          "role": "opposing",
+          "source_sha256": "d8666aafbfbc54ab84e11cf5efc87eb33d63208264dfaa271dacfec4bb6ead18"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00066821",
+          "start": 5105,
+          "end": 5135,
+          "text": "This gives a difference of 155",
+          "role": "required",
+          "source_sha256": "d8666aafbfbc54ab84e11cf5efc87eb33d63208264dfaa271dacfec4bb6ead18"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00066821",
+          "start": 5453,
+          "end": 5504,
+          "text": "Defect cause updated to 39:General - User Knowledge",
+          "role": "required",
+          "source_sha256": "d8666aafbfbc54ab84e11cf5efc87eb33d63208264dfaa271dacfec4bb6ead18"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "DISTINCT_OBSERVATION"
+        },
+        {
+          "source": 2,
+          "target": 3,
+          "type": "QUALIFIES"
+        }
+      ],
+      "limitation": "Cheque closure leaves cash reconciliation open."
+    },
+    {
+      "question_id": "Q006",
+      "question": "Identify the scope and source limitations of the EPOSS/TIP and APS reconciliation specifications.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "FUJ00001367",
+          "start": 559,
+          "end": 572,
+          "text": "Status: Draft",
+          "role": "required",
+          "source_sha256": "2b2dcb09c23d34ed80685495709f0b017722fe959f87b13bb28f1f695c66f349"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00001367",
+          "start": 6276,
+          "end": 6308,
+          "text": "deliver the business requirement",
+          "role": "required",
+          "source_sha256": "2b2dcb09c23d34ed80685495709f0b017722fe959f87b13bb28f1f695c66f349"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00001567",
+          "start": 1975,
+          "end": 1998,
+          "text": "AP/IFS/048 4.0 10/04/00",
+          "role": "required",
+          "source_sha256": "6dbbb311ec3d80ce649d527af0f80544f10038a7269b9b678af3f3ef2d61e579"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "QUALIFIES"
+        }
+      ],
+      "limitation": "The reference is neither the referenced document nor runtime evidence."
+    },
+    {
+      "question_id": "Q007",
+      "question": "Trace TPS correction delivery and escalation and distinguish them from financial-integrity verification.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "FUJ00001967",
+          "start": 9039,
+          "end": 9085,
+          "text": "daily transaction corrections file is received",
+          "role": "required",
+          "source_sha256": "7e73c6243e7cd5279ffe56a1195b4780d73c078a97aabd6d68962055e212de17"
+        },
+        {
+          "node": 2,
+          "doc_id": "FUJ00001967",
+          "start": 9402,
+          "end": 9437,
+          "text": "with the Day J Service Level Target",
+          "role": "required",
+          "source_sha256": "7e73c6243e7cd5279ffe56a1195b4780d73c078a97aabd6d68962055e212de17"
+        },
+        {
+          "node": 3,
+          "doc_id": "FUJ00001967",
+          "start": 7668,
+          "end": 7706,
+          "text": "should therefore not be used\nto verify",
+          "role": "opposing",
+          "source_sha256": "7e73c6243e7cd5279ffe56a1195b4780d73c078a97aabd6d68962055e212de17"
+        }
+      ],
+      "relationships": [
+        {
+          "source": 1,
+          "target": 2,
+          "type": "PROCEDURAL_DEPENDENCY"
+        },
+        {
+          "source": 1,
+          "target": 3,
+          "type": "QUALIFIES"
+        }
+      ],
+      "limitation": "Documented delivery and escalation leave runtime success unverified."
+    },
+    {
+      "question_id": "Q008",
+      "question": "Identify the Marine Drive 2004 assertions about kit or remming and which independent records could test them.",
+      "passages": [
+        {
+          "node": 1,
+          "doc_id": "POL00071236",
+          "start": 1524,
+          "end": 1577,
+          "text": "No problems occurred while remming in\nor with Lottery",
+          "role": "required",
+          "source_sha256": "86ed02be9d514b1bec90dc43cd38e25bd7056b06d61f79c6c0d04d94d4ee1c7c"
+        },
+        {
+          "node": 2,
+          "doc_id": "POL00071236",
+          "start": 10877,
+          "end": 10901,
+          "text": "cannot find any problems",
+          "role": "required",
+          "source_sha256": "86ed02be9d514b1bec90dc43cd38e25bd7056b06d61f79c6c0d04d94d4ee1c7c"
+        }
+      ],
+      "relationships": [],
+      "limitation": "The narrative does not supply independent contemporaneous ARQ or PEAK evidence. NONE_LOCATED describes search coverage only."
+    }
+  ]
+}

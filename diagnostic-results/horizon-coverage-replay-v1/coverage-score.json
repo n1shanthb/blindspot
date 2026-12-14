@@ -1,0 +1,500 @@
+{
+  "A": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": true
+        },
+        "decisive": [
+          1,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": true,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          2,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          1,
+          1
+        ],
+        "opposing": [
+          2,
+          2
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": true,
+          "2": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "Incomplete source anchors"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 2685341,
+      "output_tokens": 31602,
+      "reasoning_tokens": 28317
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 428.625,
+    "wall": 428.65599999999995,
+    "discovery_failures": 0,
+    "reconciliation_failed": true,
+    "discovery_attempts": 138,
+    "verified_discovery": 138,
+    "reconciliation_overflow": 0
+  },
+  "B": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          2,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          1,
+          1
+        ],
+        "opposing": [
+          2,
+          2
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": true
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "Incomplete source anchors"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 636885,
+      "output_tokens": 22688,
+      "reasoning_tokens": 19506
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 237.172,
+    "wall": 237.21899999999962,
+    "discovery_failures": 0,
+    "reconciliation_failed": true,
+    "discovery_attempts": 129,
+    "verified_discovery": 128,
+    "reconciliation_overflow": 0
+  }
+}

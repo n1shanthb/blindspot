@@ -1,0 +1,893 @@
+{
+  "A": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D022-P002",
+            "type": "QUALIFIES",
+            "explanation": "D022-P001 attributes the 18-Feb-2008 Branch 106129 non-zero trading position to known software problem PC0153498 with target release T80, while D022-P002 records only the 14-Feb stock-unit roll and +186.73 trading position, so the cause attribution is not independently established by the second passage."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D022-P001",
+            "to_passage_id": "D154-P001",
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "explanation": "D022-P001 concerns the 2008 Branch 106129 incident under target release T80, whereas D154-P001 concerns the 2010 FAD138824 office-rollover incident reported in HNG-X 01.00 and referencing KEL wrightm33145J."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P007",
+            "to_passage_id": "D154-P001",
+            "type": "QUALIFIES",
+            "explanation": "D154-P001 records FAD138824 under HNG-X 01.00 with KEL wrightm33145J, and D154-P007 states the 15/09/10 stock unit 02 rollover was tied to the known Cancel-button rollover problem in that KEL while noting the earlier related call was closed without investigation."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D154-P008",
+            "to_passage_id": "D154-P009",
+            "type": "QUALIFIES",
+            "explanation": "D154-P008 and D154-P009 show the 27-29 Sep 2010 handling routed FAD138824 for correction advice and said branch accounts needed correction, which limits individual technical attribution to a correction workflow rather than a proven cause."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D170-P001",
+            "to_passage_id": "D154-P001",
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "explanation": "D170-P001 records a separate 2010 Counter Log4j error KEL under Peak PC0194381, but it does not identify FAD138824 or Branch 106129, so it cannot be used for attribution to either incident."
+          },
+          {
+            "question_id": "Q001",
+            "from_passage_id": "D170-P003",
+            "to_passage_id": "D154-P007",
+            "type": "QUALIFIES",
+            "explanation": "D170-P003 gives correction advice referencing wrightm33145J for a Log4j counter error, while D154-P007 ties FAD138824 to the Cancel-button rollover problem in the same KEL, so the KEL reference alone does not distinguish the incidents."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": true
+        },
+        "decisive": [
+          1,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D180-P003",
+            "to_passage_id": "D263-P005",
+            "type": "QUALIFIES",
+            "explanation": "D180-P003 describes the Callendar Square mechanism as transactions not being copied correctly between counters and says S90 was rolled out in Feb/Mar 2006, while D263-P005 records the FAD160868 stock-transfer failure as a storm of timeout events and the third such branch occurrence."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D263-P007",
+            "to_passage_id": "D263-P010",
+            "type": "QUALIFIES",
+            "explanation": "D263-P007 shows the 13-Oct-2005 event storm was isolated between counters 2 and 7 with no post-16:48 replication to counter 7, and D263-P010 reports on 27-Mar-2006 that after S90 the estate-wide timeout events dropped and no individual-counter storms were seen."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D271-P002",
+            "to_passage_id": "D180-P003",
+            "type": "QUALIFIES",
+            "explanation": "D271-P002 reports the problem stopped once S90 was installed around 4-Mar-2006 and affected only multi-stock-unit branches, while D180-P003 gives the underlying cross-counter data-copy root cause and the S90 rollout timing."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D156-P006",
+            "to_passage_id": "D263-P010",
+            "type": "QUALIFIES",
+            "explanation": "D156-P006 on 23-Feb-2006 left the Callendar Square call open to verify the whole estate after S90 because is did not accept Escher's fix claim, whereas D263-P010 on 27-Mar-2006 records the post-S90 timeout-event reduction as the basis for closing the call."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D156-P012",
+            "to_passage_id": "D271-P004",
+            "type": "QUALIFIES",
+            "explanation": "D156-P012 asks whether S90 is the cure and notes the counter release was due in week 4 March with a 24th pilot or 4th March general release, while D271-P004 says further branch-procedure investigation was not worthwhile until the S90 position was known."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D306-P001",
+            "to_passage_id": "D306-P004",
+            "type": "QUALIFIES",
+            "explanation": "D306-P001 records Fujitsu saying the Callendar Square software glitch was known in 2004 and limited to multi-stock-unit counters, and D306-P004 says it was present before 2004 and badly hit from Sept 05 but reports it as fixed during Horizon release 39, which qualifies a simple S90-only attribution."
+          },
+          {
+            "question_id": "Q002",
+            "from_passage_id": "D306-P004",
+            "to_passage_id": "D271-P002",
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "explanation": "D306-P004 attributes the Callendar Square fix to Horizon release 39 and distinguishes Marine Drive as showing no symptoms, while D271-P002 attributes the stop to S90 installed around 4-Mar-2006, so the release attribution differs."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": true,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          2,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D144-P001",
+            "to_passage_id": "D287-P001",
+            "type": "QUALIFIES",
+            "explanation": "D144-P001 links PC0247207 to Dalmellington Outreach PC0246997 and PC0246949 under HNG-X Rel. Ind., and D287-P001 identifies PC0246949 as the clone master for PC0246997 with KEL acha621P."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D287-P025",
+            "to_passage_id": "D287-P026",
+            "type": "QUALIFIES",
+            "explanation": "D287-P025 describes the interrupted-login plus manual pouch rem-in duplicate Enter mechanism, and D287-P026 confirms repeated rem slips with different session numbers, notes only two months checked, and records rem-out for excess as the correction used in most other outreach instances."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D144-P026",
+            "to_passage_id": "D287-P027",
+            "type": "QUALIFIES",
+            "explanation": "D144-P026 asks the team to remove the discrepancy by remming out the excess to correct the system cash holding, while D287-P027 says any fix will not retrospectively change the branch accounts."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D289-P002",
+            "to_passage_id": "D291-P035",
+            "type": "QUALIFIES",
+            "explanation": "D289-P002 says the code fix needed testing and could not enter Release 12.88 without impact, proposing KEL inclusion in counter Release 13.05, and D291-P035 records the target moved to Proposed For HNG-X 13.05 on 27-Oct-2015."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D291-P001",
+            "to_passage_id": "D291-P037",
+            "type": "DISTINCT_INCIDENT_OR_RELEASE",
+            "explanation": "D291-P001 records PC0246997 closed with S/W Fix Available under HNG-X 12.88, while D291-P035 and D291-P037 show the target was moved to 13.05 and later back to 12.88 on 25-26 Nov-2015."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D291-P044",
+            "to_passage_id": "D291-P038",
+            "type": "QUALIFIES",
+            "explanation": "D291-P038 states the repeated-Enter impact on rem-in slips and cash settlements, and D291-P044 reports LST testing on 9-Dec-2015 found interrupted-login rem-ins worked without duplication before live release via COUNTER APP 77_7 from 12-Jan-2016."
+          },
+          {
+            "question_id": "Q003",
+            "from_passage_id": "D144-P027",
+            "to_passage_id": "D291-P044",
+            "type": "QUALIFIES",
+            "explanation": "D144-P027 closed PC0247207 on 22-Oct-2015 as an administrative response with cause General - in Procedure, while D291-P044 records the later software fix release and rollout in Jan-2016 for the related PC0246997 issue."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          1,
+          1
+        ],
+        "opposing": [
+          2,
+          2
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D299-P003",
+            "to_passage_id": "D309-P005",
+            "type": "QUALIFIES",
+            "explanation": "D299-P003 records high-resistance monitors fitted for FAD111025 phantom transactions without stopping them, and D309-P005 records that complete kit replacement at Isleworth 111025 also failed and lists four suspected causes including hardware, user error and environmental influence."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D307-P037",
+            "to_passage_id": "D309-P005",
+            "type": "QUALIFIES",
+            "explanation": "D307-P037 records ROMEC replacing the whole FAD111025 kit while the PM said the problem worsened, and D309-P005 records the same office's complete replacement failing with Comfest diagnostics installed."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D299-P004",
+            "to_passage_id": "D309-P010",
+            "type": "QUALIFIES",
+            "explanation": "D299-P004 suggested progressing FAD111025 to software development, while D309-P010 says the master phantom-call spreadsheet resolved every call as hardware, interference or user error with no underlying cause."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D299-P006",
+            "to_passage_id": "D309-P007",
+            "type": "QUALIFIES",
+            "explanation": "D299-P006 says monitoring could not definitively link equipment or environmental issues to any particular event, and D309-P007 later records Isleworth still reporting phantoms with a resistive monitor and no logical explanation other than user error while POM and assistant positions were swapped."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D307-P051",
+            "to_passage_id": "D309-P010",
+            "type": "QUALIFIES",
+            "explanation": "D307-P051 closes the call as no fault in product because phantoms were not proven in circumstances precluding user error, and D309-P010 records the broader resolution set as hardware, interference or user error without an underlying cause."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D309-P011",
+            "to_passage_id": "D309-P010",
+            "type": "QUALIFIES",
+            "explanation": "D309-P011 says POL accepted the individual phantom-call resolutions except Redditch, where the POM asked for a written response, so D309-P010's multi-cause resolution was not uniformly accepted."
+          },
+          {
+            "question_id": "Q004",
+            "from_passage_id": "D309-P008",
+            "to_passage_id": "D307-P051",
+            "type": "QUALIFIES",
+            "explanation": "D309-P008 records a Gamesley balancing incident as user error from not following the correct balance sequence, supporting D307-P051's user-error attribution for at least one phantom-related call."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q005",
+            "from_passage_id": "D091-P004",
+            "to_passage_id": "D091-P001",
+            "type": "QUALIFIES",
+            "explanation": "D091-P001 records PC0052526 as \u00a3159 cash short and minus \u00a3155 cheques, while D091-P004 records the summary change from \u00a3195 in cheques in adjusted stock to the cash-short and cheque-minus figures and adds target release CSR-CI3_2R."
+          },
+          {
+            "question_id": "Q005",
+            "from_passage_id": "D091-P008",
+            "to_passage_id": "D091-P004",
+            "type": "QUALIFIES",
+            "explanation": "D091-P004 separates the cash and cheque discrepancies, and D091-P008 explains the cheque side as a \u00a3155 difference between the 1-Aug cheque report and the amount remmed out, later resolved by adjusting stock and remming out \u00a3155 more than the listing."
+          },
+          {
+            "question_id": "Q005",
+            "from_passage_id": "D091-P005",
+            "to_passage_id": "D091-P009",
+            "type": "QUALIFIES",
+            "explanation": "D091-P005 initially called the matter a training issue rather than software and closed it as advice with cause General Unknown, while D091-P009 records the later closure as no fault in product with cause General - User Knowledge."
+          },
+          {
+            "question_id": "Q005",
+            "from_passage_id": "D091-P006",
+            "to_passage_id": "D091-P008",
+            "type": "QUALIFIES",
+            "explanation": "D091-P006 reopened the call to examine how the transaction appeared after the report cut off and the only SU person had gone home, and D091-P008 then reconciled the cheque difference by reference to the rem-out and listing figures."
+          },
+          {
+            "question_id": "Q005",
+            "from_passage_id": "D091-P010",
+            "to_passage_id": "D091-P009",
+            "type": "QUALIFIES",
+            "explanation": "D091-P010 records the metadata root cause as General - User Knowledge and the EPOSS & DeskTop product as version unspecified, matching D091-P009's no-fault/user-knowledge closure without establishing a software defect."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D003-P010",
+            "to_passage_id": "D003-P011",
+            "type": "QUALIFIES",
+            "explanation": "D003-P010 states the EPOSS/TIP reconciliation scope covers transaction and cash-account details passed to TIP versus counter-captured details, and D003-P011 enumerates the TIP-interface, daily Cash Account and Outlet Stock Holdings reconciliations."
+          },
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D003-P029",
+            "to_passage_id": "D003-P042",
+            "type": "QUALIFIES",
+            "explanation": "D003-P029 says the process covers normal and extended cash accounts and non-trading days via end-of-day resilience, while D003-P042 records that daily control totals exclude transfers, transfer settlements and remittance settlements."
+          },
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D031-P011",
+            "to_passage_id": "D031-P012",
+            "type": "QUALIFIES",
+            "explanation": "D031-P011 describes the TPS Report Set as reconciling EPOSS branch transactions sent to POLFS and POLMIS, but D031-P012 states there is no formal reconciliation between POLFS and POLMIS and POLMIS must not be used to verify financial integrity."
+          },
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D004-P022",
+            "to_passage_id": "D004-P023",
+            "type": "QUALIFIES",
+            "explanation": "D004-P022 lists the APS reconciliation scope as outlet service, information flow to central POCL, incident detection/raising and resolution, while D004-P023 excludes detailed EPOSS reconciliation, detailed reference-data management, non-accounting hardware/software/comms incidents, consumables, external supplies and detailed POCL settlement/client processes."
+          },
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D004-P002",
+            "to_passage_id": "D004-P003",
+            "type": "QUALIFIES",
+            "explanation": "D004-P002 records the APS process document as jointly produced by ICL Pathway and POCL, reviewed by the APS Reconciliation Panel and covering Jan-Apr 1999 work, and D004-P003 limits it to Horizon NR2 APS transactions while listing user, reference-data, hardware, communications and software causes."
+          },
+          {
+            "question_id": "Q006",
+            "from_passage_id": "D153-P001",
+            "to_passage_id": "D153-P020",
+            "type": "QUALIFIES",
+            "explanation": "D153-P001 identifies the TPS Reconciliation & Incident Management procedure as a draft-to-definitive V1.0 from ICL Pathway MSU, and D153-P020 describes the older 0.51.0 TPS report set as reconciling EPOSS OPS transactions to TIP and daily data to Cash Account at CAP."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D031-P014",
+            "to_passage_id": "D031-P015",
+            "type": "QUALIFIES",
+            "explanation": "D031-P014 records S80 transaction corrections coming from POLFS to Fujitsu for branch onward transmission with a daily file and log, and D031-P015 says undelivered corrections trigger a BIM report to POL Finance under the Day J service level target."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D031-P012",
+            "to_passage_id": "D031-P033",
+            "type": "QUALIFIES",
+            "explanation": "D031-P012 says POLMIS is not to be used to verify financial integrity, and D031-P033 says BIM/MER reports describe errors but not the underlying software cause, which distinguishes correction reporting from causal or financial-integrity verification."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D031-P034",
+            "to_passage_id": "D031-P038",
+            "type": "QUALIFIES",
+            "explanation": "D031-P034 records monthly MER spreadsheets with chargeable/nonchargeable errors for POL Operations Control approval and says file-transfer transaction corrections are not chargeable, while D031-P038 sets the MER agreement deadline at the 10th working day."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D031-P039",
+            "to_passage_id": "D031-P040",
+            "type": "QUALIFIES",
+            "explanation": "D031-P039 sets same-working-day initial BIM reporting via HSD or PEAK with possible temporary extension, and D031-P040 sets a five-working-day SLT for final BIM/MER clearance with escalation to POL Finance if delayed."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D333-P103",
+            "to_passage_id": "D333-P105",
+            "type": "QUALIFIES",
+            "explanation": "D333-P103 describes POL FS generating a daily Transaction Correction file for TPS overnight after central accounting defines the adjustment, and D333-P105 describes the counter applying it and the resulting transactions returning to POL FS in the normal summarised flow."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D333-P113",
+            "to_passage_id": "D333-P114",
+            "type": "QUALIFIES",
+            "explanation": "D333-P113 describes validation and rejection of correction detail lines into TPS_TC_ERRORS with valid rows written to the agent interface table, and D333-P114 describes the bulk loader sending one Riposte message per branch correction and the end-job file rename."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D333-P115",
+            "to_passage_id": "D333-P117",
+            "type": "QUALIFIES",
+            "explanation": "D333-P115 records error handling that checks file consistency and whether corrections can be actioned at counters, and D333-P117 records the input/share/audit directories and their different housekeeping responsibilities."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D129-P020",
+            "to_passage_id": "D031-P014",
+            "type": "QUALIFIES",
+            "explanation": "D031-P014 describes the S80 correction-delivery process, while D129-P020 says the acknowledgement-agent design lacked detail and there was no clear evidence how Pathway controlled dissemination of data to specific outlets, qualifying confidence in delivery controls."
+          },
+          {
+            "question_id": "Q007",
+            "from_passage_id": "D323-P003",
+            "to_passage_id": "D323-P004",
+            "type": "QUALIFIES",
+            "explanation": "D323-P003 records the branch database support tool as running under an SSC read-only role but connecting as APPSUP with write permission, with changes audited and only one recorded use on 03/03/2010 for Branch 226542, and D323-P004 records that JOURNAL_SEQ_DENSE_SET_CHECK_ENABLED had not changed since 05-Oct-2009."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": true,
+          "2": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D312-P016",
+            "to_passage_id": "D314-P003",
+            "type": "QUALIFIES",
+            "explanation": "D312-P016 records the 10-May-2004 Marine Drive decision paper view that Castleton could not evidence a computer problem and had not followed balancing advice, while D314-P003 records the later email conclusion that discrepancies came from recorded transactions versus declared cash, not software or hardware."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D312-P003",
+            "to_passage_id": "D314-P004",
+            "type": "QUALIFIES",
+            "explanation": "D312-P003 records that the AP card reader had problems but kit could not be changed and that no remming-in or Lottery problems occurred during the four weeks with RS, while D314-P004 records the PM using a slave machine for rems and Lottery errors traced to wrong CAP entry rather than terminal communication failure."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D314-P002",
+            "to_passage_id": "D314-P013",
+            "type": "QUALIFIES",
+            "explanation": "D314-P002 records a message-store check finding internal reconciliation okay but declared cash far from system records, and D314-P013 identifies the attached NBSC/HSH call log for 16/01/04-28/04/04 plus an ad hoc request for prior check extracts as independent records to test the assertions."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D298-P004",
+            "to_passage_id": "D298-P001",
+            "type": "QUALIFIES",
+            "explanation": "D298-P001 suggests an opening audit could compare opening and closing stock/cash, but D298-P004 says the case would still rely on Horizon transaction logs between the audits and cannot remove Horizon from the picture by relying mainly on the audits."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D298-P005",
+            "to_passage_id": "D312-P015",
+            "type": "QUALIFIES",
+            "explanation": "D298-P005 says proving the losses is contested because the auditor considered it inappropriate for her to state the loss figure and the RLM was unfamiliar with the document, and D312-P015 explains that final balances show net weekly discrepancies affected by suspense-account transfers."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D324-P002",
+            "to_passage_id": "D324-P003",
+            "type": "QUALIFIES",
+            "explanation": "D324-P002 and D324-P003 record Tony Kane's inability to explain suspense-account transfers: adjustments changed cash totals but not the difference, and the \u00a3103.11 surplus plus \u00a3100 authorised shortage and later \u00a3101.21 shortage remained unexplained pending discussion with the retail line manager."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D326-P003",
+            "to_passage_id": "D326-P006",
+            "type": "QUALIFIES",
+            "explanation": "D326-P003 identifies the Tivoli log as an independent record in which Anne Chambers saw nothing out of the ordinary and one event as irrelevant, while D326-P006 records that the Post Office did not accept the Tivoli log contradicted Ruth Simpson's evidence."
+          },
+          {
+            "question_id": "Q008",
+            "from_passage_id": "D314-P008",
+            "to_passage_id": "D314-P011",
+            "type": "QUALIFIES",
+            "explanation": "D314-P008 identifies a Darlington appeal file handled by Lesley Joyce and John H Jones as an independent record source, and D314-P011 records Andrew Wise and Andrew Price concluding Horizon was working properly and suggesting manual checks around remittances."
+          }
+        ],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "Incomplete source anchors"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 2685341,
+      "output_tokens": 42022,
+      "reasoning_tokens": 32494
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 612.562,
+    "wall": 612.6089999999995,
+    "discovery_failures": 0,
+    "reconciliation_failed": false,
+    "discovery_attempts": 138,
+    "verified_discovery": 138,
+    "reconciliation_overflow": 0
+  },
+  "B": {
+    "cases": [
+      {
+        "question_id": "Q001",
+        "nodes": {
+          "1": true,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q002",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q003",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          1,
+          1
+        ],
+        "required_docs": [
+          2,
+          3
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q004",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          1,
+          1
+        ],
+        "opposing": [
+          2,
+          2
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": true,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q005",
+        "nodes": {
+          "1": false,
+          "2": true,
+          "3": true
+        },
+        "decisive": [
+          2,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q006",
+        "nodes": {
+          "1": true,
+          "2": true,
+          "3": false
+        },
+        "decisive": [
+          2,
+          3
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          2,
+          2
+        ],
+        "complete_passages": false,
+        "expected_edges": 1,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q007",
+        "nodes": {
+          "1": false,
+          "2": false,
+          "3": false
+        },
+        "decisive": [
+          0,
+          2
+        ],
+        "opposing": [
+          0,
+          1
+        ],
+        "required_docs": [
+          0,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 2,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "No registered directed target matched"
+        }
+      },
+      {
+        "question_id": "Q008",
+        "nodes": {
+          "1": false,
+          "2": true
+        },
+        "decisive": [
+          1,
+          2
+        ],
+        "opposing": [
+          0,
+          0
+        ],
+        "required_docs": [
+          1,
+          1
+        ],
+        "complete_passages": false,
+        "expected_edges": 0,
+        "complete_chain": false,
+        "emitted_edges": [],
+        "review": {
+          "complete": false,
+          "correct_registered": 0,
+          "reason": "Incomplete source anchors"
+        }
+      }
+    ],
+    "usage": {
+      "input_tokens": 636885,
+      "output_tokens": 40169,
+      "reasoning_tokens": 24803
+    },
+    "usage_missing": 0,
+    "requests": 2,
+    "cumulative": 352.046,
+    "wall": 352.1089999999999,
+    "discovery_failures": 0,
+    "reconciliation_failed": false,
+    "discovery_attempts": 129,
+    "verified_discovery": 128,
+    "reconciliation_overflow": 0
+  }
+}

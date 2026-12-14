@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_08",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 663939,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "0b22e8cb588965ede447cdc35b4a3fbc7ea9ad1cf845cacc428f6d072a2eb4a9",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.047,
+  "x_request_id": "req_proxy_mxm3neyg_vw8rre",
+  "first_event_s": 1.047,
+  "request_id": "resp_01a2706238d37936ab68406fe16f71f4",
+  "reasoning_started_s": 11.703,
+  "first_answer_token_s": 177.078,
+  "output": "{\"coverage\":[\n{\"missing_categories\":[\"recorded support\",\"opposing evidence\",\"stated scope or requirement\",\"qualifying inference\"],\"question_id\":\"Q001\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"recorded support\",\"opposing evidence\",\"stated scope or requirement\",\"qualifying inference\"],\"question_id\":\"Q002\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"incident-specific support\",\"opposing evidence\",\"stated scope or requirement\",\"qualifying inference\"],\"question_id\":\"Q003\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"FAD111025-specific support\",\"opposing evidence\",\"stated scope or requirement\",\"qualifying inference\"],\"question_id\":\"Q004\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"PC0052526-specific support\",\"opposing evidence\",\"stated scope or requirement\",\"qualifying inference\"],\"question_id\":\"Q005\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"EPOSS/TIP specification\",\"end-to-end report content\"],\"question_id\":\"Q006\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"TPS correction escalation detail\",\"financial-integrity verification of TPS corrections\"],\"question_id\":\"Q007\",\"search_result\":\"NONE_LOCATED\"},\n{\"missing_categories\":[\"Marine Drive 2004 assertions\",\"Marine Drive 2004 independent records\"],\"question_id\":\"Q008\",\"search_result\":\"NONE_LOCATED\"}\n],\"passages\":[{\"passage_id\":\"9db35909a78d7fba\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"c967b02d156119ab\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"b4438d5eb97b6e9b\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"21eab019db9988ed\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"6853c4738d007fc6\",\"question_id\":\"Q006\",\"role\":\"OPPOSE\"},{\"passage_id\":\"c7c5e11b30e582a8\",\"question_id\":\"Q006\",\"role\":\"OPPOSE\"},{\"passage_id\":\"0b374d94fd5bce4c\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"f1805a90a1615b99\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"7c7c64c22404f1be\",\"question_id\":\"Q006\",\"role\":\"SUPPORT\"},{\"passage_id\":\"fccf55f416c4ee1e\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"427259f97ac58594\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"b4438d5eb97b6e9b\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"5c915d729ffd4b5e\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"964a7ec1cd5ca794\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"2c8f29f491886bab\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"af223b550aa28cf2\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"9db35909a78d7fba\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"c967b02d156119ab\",\"question_id\":\"Q007\",\"role\":\"SUPPORT\"},{\"passage_id\":\"6853c4738d007fc6\",\"question_id\":\"Q007\",\"role\":\"OPPOSE\"},{\"passage_id\":\"c7c5e11b30e582a8\",\"question_id\":\"Q007\",\"role\":\"OPPOSE\"},{\"passage_id\":\"b58c435d4e725f80\",\"question_id\":\"Q007\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"b3c4b733cfe83803\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"9ad57ce633912c21\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"23ee786a2a274bbf\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"761da87c1800aac0\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"9b11974b3d3a8d10\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"8163bf4d2e13ffdf\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"066507cd0f778cc8\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"28554a188ab24626\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"36b44422f501ce45\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"ac26a8b6060f14f0\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"eae2e84bdca60f92\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"870e701c8822cd59\",\"question_id\":\"Q008\",\"role\":\"SUPPORT\"},{\"passage_id\":\"482984e72e7fb84b\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"ef04422f54e7bc3c\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"872e637a31c5334c\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"d5bd2fe0665cdb25\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"74e306b7fee733f4\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"848ea0cd89cebdd9\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"e33ad1848214b81a\",\"question_id\":\"Q004\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"67fe1c3503b70e6e\",\"question_id\":\"Q005\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"e380a796df61e727\",\"question_id\":\"Q005\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"bfce414456d5c390\",\"question_id\":\"Q005\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"b3c4b733cfe83803\",\"question_id\":\"Q003\",\"role\":\"QUALIFICATION\"},{\"passage_id\":\"761da87c1800aac0\",\"question_id\":\"Q003\",\"role\":\"QUALIFICATION\"}]}",
+  "usage": {
+    "input_tokens": 167742,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 10350,
+    "output_tokens_details": {
+      "reasoning_tokens": 8806
+    },
+    "total_tokens": 178092
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 195.297
+}

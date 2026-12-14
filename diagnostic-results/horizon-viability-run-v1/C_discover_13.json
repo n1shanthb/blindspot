@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_13",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 726982,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "c860822f82985c9601c838e090b04a8f876f7887d354ab2c4e17f07d4083b175",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.719,
+  "x_request_id": "req_proxy_mxm3t8w5_gd6ac9",
+  "first_event_s": 0.719,
+  "request_id": "resp_01a270665deb78ffa9d30244481499d6",
+  "reasoning_started_s": 12.031,
+  "first_answer_token_s": 145.062,
+  "output": "{\"coverage\":[{\"missing_categories\":[\"supporting\",\"opposing\",\"scope_or_requirement\",\"qualifying\"],\"question_id\":\"Q001\",\"search_result\":\"NONE_LOCATED\"}]  ,\n\n\n\n\n\n\n\n\n  \"passages\": []}",
+  "usage": {
+    "input_tokens": 184465,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7668,
+    "output_tokens_details": {
+      "reasoning_tokens": 7608
+    },
+    "total_tokens": 192133
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 147.031
+}

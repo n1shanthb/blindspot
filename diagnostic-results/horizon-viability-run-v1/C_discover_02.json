@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_02",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 632151,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "5c731b964bffafa56196f9897b3aaaf0ea3a78625ed49464f33e559d1b8adc05",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.734,
+  "x_request_id": "req_proxy_mxm3g28x_6grrg9",
+  "first_event_s": 0.734,
+  "request_id": "resp_01a2705cfbae7fd7915604c36ba801f8",
+  "reasoning_started_s": 9.391,
+  "first_answer_token_s": 142.734,
+  "output": "{\n  \"coverage\": [\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q001\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q002\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q003\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q004\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q005\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"explicit EPOSS/TIP reconciliation specification\",\n        \"source limitations specific to the EPOSS/TIP specification\"\n      ],\n      \"question_id\": \"Q006\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"specific TPS correction delivery failure or escalation record\",\n        \"independently established financial-integrity verification record\"\n      ],\n      \"question_id\": \"Q007\",\n      \"search_result\": \"NONE_LOCATED\"\n    },\n    {\n      \"missing_categories\": [\n        \"supporting\",\n        \"opposing\",\n        \"scope_or_requirement\",\n        \"qualifying\"\n      ],\n      \"question_id\": \"Q008\",\n      \"search_result\": \"NONE_LOCATED\"\n    }\n  ]\n  ,\n  \"passages\": []\n}",
+  "usage": {
+    "input_tokens": 178534,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 8147,
+    "output_tokens_details": {
+      "reasoning_tokens": 7656
+    },
+    "total_tokens": 186681
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 149.375
+}

@@ -1,0 +1,33 @@
+{
+  "label": "C_discover_00",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 664805,
+  "max_output_tokens": 12000,
+  "strict": true,
+  "prompt_hash": "a926311dbdcaafafe8b55da28f0cd0640477ed053bcc0aed78984bf193c779c0",
+  "schema_hash": "74e92afe4d3a9508c0e63dcfaaffc13596d5c4931d50e719a5c0bf0abf4a5c7f",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.735,
+  "x_request_id": "req_proxy_mxm3g28z_eqf718",
+  "first_event_s": 0.735,
+  "request_id": "resp_01a2705cfba5727e974046fcd52c8af9",
+  "reasoning_started_s": 6.11,
+  "first_answer_token_s": 147.407,
+  "output": "{\"coverage\": [\n  {\"missing_categories\": [\"recorded cause for the 2008 Branch 106129 discrepancy\", \"recorded cause for the 2010 FAD138824 discrepancy\", \"release-number distinction between the two\", \"limits of individual attribution\"], \"question_id\": \"Q001\", \"search_result\": \"NONE_LOCATED\"}\n],\n\n\n\n  \"passages\": []}",
+  "usage": {
+    "input_tokens": 176015,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7829,
+    "output_tokens_details": {
+      "reasoning_tokens": 7740
+    },
+    "total_tokens": 183844
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 149.079
+}

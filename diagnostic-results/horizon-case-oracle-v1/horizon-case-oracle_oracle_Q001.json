@@ -1,0 +1,33 @@
+{
+  "label": "horizon-case-oracle_oracle_Q001",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 24477,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "050714c27f9043da9ee0cf3f6edbad24dc3297d4e08f61b757c32928d3e59d2e",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.391,
+  "x_request_id": "req_proxy_mxm298sc_bd7mbi",
+  "first_event_s": 0.391,
+  "request_id": "resp_01a2703e7ec97f6ba61dfea26a543c92",
+  "reasoning_started_s": 1.172,
+  "first_answer_token_s": 16.922,
+  "output": "{\"assessments\":[{\"question_id\":\"Q001\",\"status\":\"SATISFIED\",\"reasoning_summary\":\"Both incidents are attributed in the source records to documented software defects rather than user or branch error. For Branch 106129 in 2008, POL00001313 records: \\\"ranch 106129 appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.\\\" That record also logs \\\"Defect cause updated to 14: Development - Code\\\". For FAD138824 in 2010, POL00028898 records \\\"BSC have ruled out user error -\\\", identifies \\\"a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J. A fix is currently being worked on.\\\", and closes with \\\"the software issue that caused the discrepancy is being monitored and all instances are being reported directly to POL Duty anager with all the relevant figures and reports.\\\" The later statements that \\\"the branch accounts will need to be corrected\\\" describe remediation, not an attribution to user or branch error. No applicable evidence in the supplied records attributes either incident to user/branch error.\" ,\"decisive_distinction\":\"Documented software defects are identified for both incidents; the only express attribution evidence rules out user error for the 2010 incident and assigns a development-code defect for the 2008 incident.\",\"missing_evidence\":[],\"alternative_explanations\":[] ,\"remaining_uncertainty\":\"The 2010 record identifies a Cancel-button defect during rollover, so the precise triggering sequence is not fully resolved, but the record does not support user/branch error as the explanation.\",\"citations\":[{\"doc_id\":\"POL00001313\",\"quote\":\"ranch 106129 appears to have been affected by a known software problem (PC0153498) which causes a non-zero trading position, a receipts and payments mismatch and an incorrect discrepancy.\" ,\"role\":\"CONTEXT\"}, {\"doc_id\":\"POL00001313\",\"quote\":\"Defect cause updated to 14: Development - Code\",\"role\":\"CONTEXT\"},{\"doc_id\":\"POL00028898\",\"quote\":\"BSC have ruled out user error -\",\"role\":\"CONTEXT\"},{\"doc_id\":\"POL00028898\",\"quote\":\"there is a known problem with the use of the Cancel button during stock unit rollover. This is fully described in KEL wrightm33145J. A fix is currently being worked on.\",\"role\":\"CONTEXT\"},{\"doc_id\":\"POL00028898\",\"quote\":\"the software issue that caused the discrepancy is being monitored and all instances are being reported directly to POL Duty anager with all the relevant figures and reports.\",\"role\":\"CONTEXT\"}]}]}",
+  "usage": {
+    "input_tokens": 7559,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2191,
+    "output_tokens_details": {
+      "reasoning_tokens": 1598
+    },
+    "total_tokens": 9750
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 21.422
+}

@@ -1,0 +1,508 @@
+{
+  "groups": {
+    "Q001": {
+      "D022-P001": [
+        "SUPPORT"
+      ],
+      "D022-P002": [
+        "SUPPORT"
+      ],
+      "D154-P001": [
+        "SUPPORT"
+      ],
+      "D154-P006": [
+        "SUPPORT"
+      ],
+      "D154-P007": [
+        "SUPPORT"
+      ],
+      "D154-P008": [
+        "QUALIFICATION"
+      ],
+      "D154-P009": [
+        "QUALIFICATION"
+      ],
+      "D170-P001": [
+        "QUALIFICATION"
+      ],
+      "D170-P003": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q002": {
+      "D263-P002": [
+        "SUPPORT"
+      ],
+      "D263-P003": [
+        "SUPPORT"
+      ],
+      "D263-P005": [
+        "SUPPORT"
+      ],
+      "D263-P007": [
+        "SUPPORT"
+      ],
+      "D180-P003": [
+        "SUPPORT"
+      ],
+      "D180-P005": [
+        "SUPPORT"
+      ],
+      "D156-P005": [
+        "SUPPORT"
+      ],
+      "D156-P006": [
+        "QUALIFICATION"
+      ],
+      "D156-P012": [
+        "QUALIFICATION"
+      ],
+      "D271-P002": [
+        "SUPPORT"
+      ],
+      "D271-P004": [
+        "QUALIFICATION"
+      ],
+      "D263-P010": [
+        "SUPPORT"
+      ],
+      "D306-P001": [
+        "QUALIFICATION"
+      ],
+      "D306-P004": [
+        "SUPPORT"
+      ]
+    },
+    "Q003": {
+      "D287-P001": [
+        "SUPPORT"
+      ],
+      "D291-P001": [
+        "SUPPORT"
+      ],
+      "D144-P001": [
+        "SUPPORT"
+      ],
+      "D287-P020": [
+        "SUPPORT"
+      ],
+      "D287-P025": [
+        "SUPPORT"
+      ],
+      "D287-P026": [
+        "SUPPORT"
+      ],
+      "D287-P027": [
+        "QUALIFICATION"
+      ],
+      "D289-P001": [
+        "SUPPORT"
+      ],
+      "D289-P002": [
+        "QUALIFICATION"
+      ],
+      "D291-P035": [
+        "SUPPORT"
+      ],
+      "D291-P036": [
+        "SUPPORT"
+      ],
+      "D291-P037": [
+        "SUPPORT"
+      ],
+      "D291-P038": [
+        "SUPPORT"
+      ],
+      "D291-P044": [
+        "SUPPORT"
+      ],
+      "D144-P026": [
+        "SUPPORT"
+      ],
+      "D144-P027": [
+        "SUPPORT"
+      ],
+      "D144-P028": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "D299-P001": [
+        "SUPPORT"
+      ],
+      "D299-P003": [
+        "SUPPORT"
+      ],
+      "D299-P004": [
+        "SUPPORT"
+      ],
+      "D299-P006": [
+        "SUPPORT"
+      ],
+      "D307-P002": [
+        "SUPPORT"
+      ],
+      "D307-P033": [
+        "SUPPORT"
+      ],
+      "D307-P034": [
+        "SUPPORT"
+      ],
+      "D307-P037": [
+        "SUPPORT"
+      ],
+      "D307-P040": [
+        "SUPPORT"
+      ],
+      "D307-P041": [
+        "SUPPORT"
+      ],
+      "D307-P047": [
+        "SUPPORT"
+      ],
+      "D307-P050": [
+        "QUALIFICATION"
+      ],
+      "D307-P051": [
+        "QUALIFICATION"
+      ],
+      "D309-P001": [
+        "SUPPORT"
+      ],
+      "D309-P003": [
+        "SUPPORT"
+      ],
+      "D309-P004": [
+        "SUPPORT"
+      ],
+      "D309-P005": [
+        "SUPPORT"
+      ],
+      "D309-P007": [
+        "SUPPORT"
+      ],
+      "D309-P008": [
+        "SUPPORT"
+      ],
+      "D309-P010": [
+        "QUALIFICATION"
+      ],
+      "D309-P011": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q005": {
+      "D091-P001": [
+        "SUPPORT"
+      ],
+      "D091-P003": [
+        "SUPPORT"
+      ],
+      "D091-P004": [
+        "QUALIFICATION"
+      ],
+      "D091-P005": [
+        "QUALIFICATION"
+      ],
+      "D091-P006": [
+        "SUPPORT"
+      ],
+      "D091-P008": [
+        "SUPPORT"
+      ],
+      "D091-P009": [
+        "SUPPORT"
+      ],
+      "D091-P010": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q006": {
+      "D003-P001": [
+        "SUPPORT"
+      ],
+      "D003-P009": [
+        "SUPPORT"
+      ],
+      "D003-P010": [
+        "SUPPORT"
+      ],
+      "D003-P011": [
+        "SUPPORT"
+      ],
+      "D003-P012": [
+        "SUPPORT"
+      ],
+      "D003-P029": [
+        "QUALIFICATION"
+      ],
+      "D003-P041": [
+        "SUPPORT"
+      ],
+      "D003-P042": [
+        "SUPPORT"
+      ],
+      "D004-P001": [
+        "SUPPORT"
+      ],
+      "D004-P002": [
+        "SUPPORT"
+      ],
+      "D004-P003": [
+        "SUPPORT"
+      ],
+      "D004-P007": [
+        "SUPPORT"
+      ],
+      "D004-P008": [
+        "SUPPORT"
+      ],
+      "D004-P022": [
+        "SUPPORT"
+      ],
+      "D004-P023": [
+        "SUPPORT"
+      ],
+      "D004-P024": [
+        "SUPPORT"
+      ],
+      "D153-P001": [
+        "QUALIFICATION"
+      ],
+      "D153-P020": [
+        "SUPPORT"
+      ],
+      "D031-P001": [
+        "SUPPORT"
+      ],
+      "D031-P011": [
+        "QUALIFICATION"
+      ],
+      "D031-P012": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q007": {
+      "D031-P014": [
+        "SUPPORT"
+      ],
+      "D031-P015": [
+        "SUPPORT"
+      ],
+      "D333-P101": [
+        "SUPPORT"
+      ],
+      "D333-P103": [
+        "SUPPORT"
+      ],
+      "D333-P105": [
+        "SUPPORT"
+      ],
+      "D333-P108": [
+        "SUPPORT"
+      ],
+      "D333-P110": [
+        "SUPPORT"
+      ],
+      "D333-P112": [
+        "SUPPORT"
+      ],
+      "D333-P113": [
+        "SUPPORT"
+      ],
+      "D333-P114": [
+        "SUPPORT"
+      ],
+      "D333-P115": [
+        "SUPPORT"
+      ],
+      "D333-P117": [
+        "SUPPORT"
+      ],
+      "D323-P001": [
+        "SUPPORT"
+      ],
+      "D323-P002": [
+        "SUPPORT"
+      ],
+      "D323-P003": [
+        "SUPPORT"
+      ],
+      "D323-P004": [
+        "SUPPORT"
+      ],
+      "D031-P011": [
+        "QUALIFICATION"
+      ],
+      "D031-P012": [
+        "QUALIFICATION"
+      ],
+      "D031-P033": [
+        "QUALIFICATION"
+      ],
+      "D031-P034": [
+        "QUALIFICATION"
+      ],
+      "D031-P038": [
+        "SUPPORT"
+      ],
+      "D031-P039": [
+        "SUPPORT"
+      ],
+      "D031-P040": [
+        "SUPPORT"
+      ],
+      "D285-P031": [
+        "QUALIFICATION"
+      ],
+      "D129-P020": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q008": {
+      "D324-P001": [
+        "QUALIFICATION"
+      ],
+      "D324-P002": [
+        "QUALIFICATION"
+      ],
+      "D324-P003": [
+        "QUALIFICATION"
+      ],
+      "D298-P001": [
+        "QUALIFICATION"
+      ],
+      "D298-P004": [
+        "QUALIFICATION"
+      ],
+      "D298-P005": [
+        "QUALIFICATION"
+      ],
+      "D314-P001": [
+        "SUPPORT"
+      ],
+      "D314-P002": [
+        "SUPPORT"
+      ],
+      "D314-P003": [
+        "SUPPORT"
+      ],
+      "D314-P004": [
+        "SUPPORT"
+      ],
+      "D314-P005": [
+        "SUPPORT"
+      ],
+      "D314-P008": [
+        "SUPPORT"
+      ],
+      "D314-P011": [
+        "SUPPORT"
+      ],
+      "D314-P012": [
+        "SUPPORT"
+      ],
+      "D314-P013": [
+        "SUPPORT"
+      ],
+      "D312-P003": [
+        "SUPPORT"
+      ],
+      "D312-P013": [
+        "SUPPORT"
+      ],
+      "D312-P015": [
+        "SUPPORT"
+      ],
+      "D312-P016": [
+        "QUALIFICATION"
+      ],
+      "D326-P001": [
+        "SUPPORT"
+      ],
+      "D326-P003": [
+        "QUALIFICATION"
+      ],
+      "D326-P006": [
+        "QUALIFICATION"
+      ],
+      "D326-P008": [
+        "SUPPORT"
+      ]
+    }
+  },
+  "discovery_failures": 0,
+  "discovery_attempts": 138,
+  "verified_discovery": 138,
+  "edges": [
+    {
+      "from_passage_id": "D314-P001",
+      "to_passage_id": "D314-P002",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "D314-P001 records that prior checks and NBSC/HSH calls were sought as evidence, while D314-P002 states that Anne Chambers used message-store viewing and that extracts for particular incorrect declarations required an ad hoc request.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P002",
+      "to_passage_id": "D314-P004",
+      "type": "TECHNICAL_CORROBORATION",
+      "explanation": "D314-P002 records Anne Chambers' checks that internal reconciliation and cheques were OK and that declared cash diverged from recorded cash transactions, while D314-P004 concludes there was no system problem and the discrepancy was between recorded transactions and declared cash, not software or hardware.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D312-P003",
+      "to_passage_id": "D326-P003",
+      "type": "TECHNICAL_CORROBORATION",
+      "explanation": "D312-P003 records a system crash/reboot that did not affect the balance and no remming-in problems, while D326-P003 records Anne Chambers' Tivoli-log observation of 'Nothing out of the Ordinary' for the relevant call.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D312-P015",
+      "to_passage_id": "D324-P003",
+      "type": "QUALIFIES",
+      "explanation": "D312-P015 explains that a transfer into suspense produced a further loss and thus the net discrepancy, while D324-P003 records Tony Kane's inability to explain why a \u00a3103.11 surplus and \u00a3100 authorised shortage remained after the transfer and his suspicion that the test setup was wrong.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D312-P016",
+      "to_passage_id": "D298-P004",
+      "type": "QUALIFIES",
+      "explanation": "D312-P016 concludes the Marine Drive discrepancy was a loss rather than a computer problem, while D298-P004 states that even with an opening audit the Horizon transaction logs are needed to calculate the amount due from transactions.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D326-P003",
+      "to_passage_id": "D326-P008",
+      "type": "PROCEDURAL_DEPENDENCY",
+      "explanation": "D326-P003 raises Anne Chambers' Tivoli-log statement for the skeleton, while D326-P008 sets conditions for recalling Simpson and Chambers, including judge permission, completing cross-examination that day, and costs in the case.",
+      "question_id": "Q008"
+    },
+    {
+      "from_passage_id": "D314-P011",
+      "to_passage_id": "D312-P016",
+      "type": "QUALIFIES",
+      "explanation": "D314-P011 recommends snapshots before and after rems and a manual check, while D312-P016 records that Castleton did not take advice to do individual balancing or daily balance snapshots until several weeks into the losses.",
+      "question_id": "Q008"
+    }
+  ],
+  "invalid_edges": [],
+  "reconciliation_failed": false,
+  "usage": {
+    "input_tokens": 28479,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 8748,
+    "output_tokens_details": {
+      "reasoning_tokens": 8126
+    },
+    "total_tokens": 37227,
+    "reasoning_tokens": 8126
+  },
+  "usage_missing": 0,
+  "requests": 1,
+  "cumulative": 79.281,
+  "wall": 79.281,
+  "reconciliation_overflow": 0,
+  "usage_scope": "new reconciliation only"
+}

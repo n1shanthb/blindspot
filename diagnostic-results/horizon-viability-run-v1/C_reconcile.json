@@ -1,0 +1,33 @@
+{
+  "label": "C_reconcile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 38449,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "c23840c8b2373d7cd7ff1c4e2504eaf1e1f0d70cd0d4c36ef98ff587c43960c1",
+  "schema_hash": "f4c3c10d9c357a9f58d1b82c2f9d396e886e2450e729317e226fe986bf127f9e",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 1.047,
+  "x_request_id": "req_proxy_mxm40ikt_jk4ut1",
+  "first_event_s": 1.047,
+  "request_id": "resp_01a2706b8ca17ad28038e2c768438bb0",
+  "reasoning_started_s": 1.281,
+  "first_answer_token_s": 56.047,
+  "output": "{\"relationships\":[\n{\"question_id\":\"Q001\",\"from_passage_id\":\"\" ,\"to_passage_id\":\"\",\"type\":\"QUALIFIES\",\"explanation\":\"No passage IDs were supplied for this question, so evidence about Branch 106129 or FAD138824 is not located in this input.\"},\n{\"question_id\":\"Q002\",\"from_passage_id\":\"\",\"to_passage_id\":\"\",\"type\":\"QUALIFIES\",\"explanation\":\"No passage IDs were supplied for this question, so evidence about the Callendar Square mechanism or S90 is not located in this input.\"},\n{\"question_id\":\"Q003\",\"from_passage_id\":\"761da87c1800aac0\",\"to_passage_id\":\"b3c4b733cfe83803\",\"type\":\"QUALIFIES\",\"explanation\":\"Both passages qualify the outreach-migration remedy by tying it to coordinated core and outreach kit migration and to correcting PHU/core-data inaccuracies up front, while neither identifies PC0246997 or PC0247207, so incident-specific evidence is not located in this input.\"},\n{\"question_id\":\"Q004\",\"from_passage_id\":\"482984e72e7fb84b\",\"to_passage_id\":\"872e637a31c5334c\",\"type\":\"QUALIFIES\",\"explanation\":\"The qualification passages address partial communications failures, branch-router and PHU hardware replacement, HNG-X architecture, audit/software-fix issues, and an SPMR's 2008 Bracknell assertion about one-sided journal entries, but none names FAD111025, so incident-specific attribution is not located in this input.\"},\n{\"question_id\":\"Q005\",\"from_passage_id\":\"67fe1c3503b70e6e\",\"to_passage_id\":\"e380a796df61e727\",\"type\":\"QUALIFIES\",\"explanation\":\"The qualification passages address cash-discrepancy suspensions during migration, PO Local cash and remittance procedures, and an audit where a challenged discrepancy was found to be a field-support error, but none names PC0052526, so the separate cash and cheque discrepancy evidence is not located in this input.\"},\n{\"question_id\":\"Q006\",\"from_passage_id\":\"6853c4738d007fc6\",\"to_passage_id\":\"c7c5e11b30e582a8\",\"type\":\"QUALIFIES\",\"explanation\":\"The SUPPORT passages define the HNG-X Reconciliation Service's APS/POLSAP scope, zero-value handling, OLTs and 2013 service-description status, while the OPPOSE passages limit that scope by saying there is no formal POLSAP-Credence or Credence-APS reconciliation and Credence must not be used for financial integrity; EPOSS/TIP-specific evidence is not located in this input.\"},\n{\"question_id\":\"Q007\",\"from_passage_id\":\"fccf55f416c4ee1e\",\"to_passage_id\":\"c7c5e11b30e582a8\",\"type\":\"QUALIFIES\",\"explanation\":\"The SUPPORT passages place Transaction Corrections in the TPS/BIM and Branch Database workflow and escalation in the Major Incident protocol, while the OPPOSE passage states that Credence is not a formal reconciliation source and financial integrity is reconciled only between POLSAP and APS Clients.\"},\n{\"question_id\":\"Q008\",\"from_passage_id\":\"761da87c1800aac0\",\"to_passage_id\":\"b3c4b733cfe83803\",\"type\":\"QUALIFIES\",\"explanation\":\"The SUPPORT passages describe PHU/router kit deployment, core-data accuracy, cash and stock remittance/settlement procedures, and related delivered documents, but none identifies a Marine Drive 2004 assertion, so that assertion and the independent records that could test it are not located in this input.\"}\n]}",
+  "usage": {
+    "input_tokens": 9508,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 5934,
+    "output_tokens_details": {
+      "reasoning_tokens": 5139
+    },
+    "total_tokens": 15442
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 60.609
+}

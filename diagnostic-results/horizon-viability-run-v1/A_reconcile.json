@@ -1,0 +1,33 @@
+{
+  "label": "A_reconcile",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 2192,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "14cd4ad3f89f8d6c3827acddee0e40045a19eb21fa26eec88cbb44b5dc4e06d7",
+  "schema_hash": "f4c3c10d9c357a9f58d1b82c2f9d396e886e2450e729317e226fe986bf127f9e",
+  "reasoning_effort": "low",
+  "hard_deadline": 900,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.344,
+  "x_request_id": "req_proxy_mxm38wh4_7z8ftc",
+  "first_event_s": 0.344,
+  "request_id": "resp_01a27057e1707d809b074a5688beefa2",
+  "reasoning_started_s": 0.859,
+  "first_answer_token_s": 4.844,
+  "output": "{\"relationships\":[\n{\"question_id\":\"Q001\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so no recorded cause, release, or attribution limit can be mapped; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q002\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so the Callendar Square mismatch mechanism and post-S90 record cannot be traced; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q003\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so PC0246997, PC0247207, and the proposed remedy cannot be reconciled; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q004\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so hardware replacement and competing explanations for FAD111025 and related calls cannot be traced; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q005\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so the separate cash and cheque discrepancies in PC0052526 and the closure explanation cannot be reconciled; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q006\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so the scope and source limitations of the EPOSS/TIP and APS reconciliation specifications cannot be identified; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q007\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so TPS correction delivery and escalation cannot be distinguished from financial-integrity verification; the evidence category is not located in this input.\"}\n,\n{\"question_id\":\"Q008\",\"from_passage_id\":\":\",\"to_passage_id\":\":\",\"type\":\"QUALIFIES\",\"explanation\":\"No operational source passages were supplied in this input, so the Marine Drive 2004 kit or remming assertions and the independent records that could test them cannot be identified; the evidence category is not located in this input.\"}\n]}",
+  "usage": {
+    "input_tokens": 545,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 921,
+    "output_tokens_details": {
+      "reasoning_tokens": 348
+    },
+    "total_tokens": 1466
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 10.344
+}

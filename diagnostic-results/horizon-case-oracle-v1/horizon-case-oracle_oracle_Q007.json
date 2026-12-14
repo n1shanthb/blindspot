@@ -1,0 +1,33 @@
+{
+  "label": "horizon-case-oracle_oracle_Q007",
+  "model": "subq-savant-1.4",
+  "prompt_bytes": 88397,
+  "max_output_tokens": 6000,
+  "strict": true,
+  "prompt_hash": "205ebd26b0da396e06733bcd7ddbced26e4a0914cf4a024e6d44542df22b72e9",
+  "schema_hash": "c74a15a05ff0f17bd15771fb48b8b3ef4488f914aff8f0da45aca4014d87b804",
+  "reasoning_effort": "low",
+  "hard_deadline": 300,
+  "status": "completed",
+  "http": 200,
+  "headers_s": 0.5,
+  "x_request_id": "req_proxy_mxm2a714_41vhvf",
+  "first_event_s": 0.5,
+  "request_id": "resp_01a2703f2cbf7adfa3e142178be56395",
+  "reasoning_started_s": 2.484,
+  "first_answer_token_s": 19.312,
+  "output": "{\"assessments\":[{\"question_id\":\"Q007\",\"status\":\"SATISFIED\",\"reasoning_summary\":\"FUJ00001967, CS/PRO/I11 v5.0 (17/10/2005), expressly documents the S80 transaction-correction flow: POLFS sends a daily corrections file to Fujitsu, Fujitsu creates a log showing successful loads into TPS, and any correction that cannot be delivered to a branch is escalated by BIM report to POL Finance under the Day J service level target. That is an operational delivery-and-exception mechanism, not an accounting-corrupting defect. The document also qualifies the wider reconciliation position by warning that the POLMIS stream must not be used to verify financial integrity, but that limitation does not contradict the documented POLFS-to-branch correction mechanism. The procedure establishes the documented mechanism; it does not by itself prove error-free operation in every instance.\",\"decisive_distinction\":\"The 2005 procedure documents a controlled delivery path with logging and exception escalation for undelivered Transaction Corrections, rather than describing a defect that corrupts accounting.\",\"missing_evidence\":[],\"alternative_explanations\":[],\"remaining_uncertainty\":\"The procedure establishes what was required and documented; it does not empirically prove that every Transaction Correction was correctly delivered in practice.\" ,\"citations\":[{\"doc_id\":\"FUJ00001967\",\"quote\":\"In addition, S80 introduces the process whereby Post Office Ltd forward transaction corrections from POLFS to Fujitsu for onward transmission to individual Post Office branches. A daily transaction corrections file is received from POLFS and a log file is created which shows how many transaction corrections have actually been successfully loaded into the TPS. Should there be any transaction corrections which cannot be delivered to the individual branch, Fujitsu MSU will raise a BIM report and inform POL Finance of this exception in line with the Day J Service Level Target for processing transaction corrections.\",\"role\":\"SUPPORT\"},{\"doc_id\":\"FUJ00001967\",\"quote\":\"For the avoidance of doubt, there is no formal reconciliation produced between the POLFS and POLMIS transaction stream. The POLMIS stream should therefore not be used to verify financial integrity and Post Office Ltd should ensure the TPS Report Set and POLFS transaction stream are used for this purpose.\",\"role\":\"QUALIFICATION\"}]}]}",
+  "usage": {
+    "input_tokens": 20743,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 2096,
+    "output_tokens_details": {
+      "reasoning_tokens": 1608
+    },
+    "total_tokens": 22839
+  },
+  "finish_reason": "completed",
+  "elapsed_s": 24.062
+}

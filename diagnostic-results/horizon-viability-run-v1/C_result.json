@@ -1,0 +1,225 @@
+{
+  "groups": {
+    "Q006": {
+      "9db35909a78d7fba": [
+        "SUPPORT"
+      ],
+      "c967b02d156119ab": [
+        "SUPPORT"
+      ],
+      "b4438d5eb97b6e9b": [
+        "SUPPORT"
+      ],
+      "21eab019db9988ed": [
+        "SUPPORT"
+      ],
+      "6853c4738d007fc6": [
+        "OPPOSE"
+      ],
+      "c7c5e11b30e582a8": [
+        "OPPOSE"
+      ],
+      "0b374d94fd5bce4c": [
+        "SUPPORT"
+      ],
+      "f1805a90a1615b99": [
+        "SUPPORT"
+      ],
+      "7c7c64c22404f1be": [
+        "SUPPORT"
+      ]
+    },
+    "Q007": {
+      "fccf55f416c4ee1e": [
+        "SUPPORT"
+      ],
+      "427259f97ac58594": [
+        "SUPPORT"
+      ],
+      "b4438d5eb97b6e9b": [
+        "SUPPORT"
+      ],
+      "5c915d729ffd4b5e": [
+        "SUPPORT"
+      ],
+      "964a7ec1cd5ca794": [
+        "SUPPORT"
+      ],
+      "2c8f29f491886bab": [
+        "SUPPORT"
+      ],
+      "af223b550aa28cf2": [
+        "SUPPORT"
+      ],
+      "9db35909a78d7fba": [
+        "SUPPORT"
+      ],
+      "c967b02d156119ab": [
+        "SUPPORT"
+      ],
+      "6853c4738d007fc6": [
+        "OPPOSE"
+      ],
+      "c7c5e11b30e582a8": [
+        "OPPOSE"
+      ],
+      "b58c435d4e725f80": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q008": {
+      "b3c4b733cfe83803": [
+        "SUPPORT"
+      ],
+      "9ad57ce633912c21": [
+        "SUPPORT"
+      ],
+      "23ee786a2a274bbf": [
+        "SUPPORT"
+      ],
+      "761da87c1800aac0": [
+        "SUPPORT"
+      ],
+      "9b11974b3d3a8d10": [
+        "SUPPORT"
+      ],
+      "8163bf4d2e13ffdf": [
+        "SUPPORT"
+      ],
+      "066507cd0f778cc8": [
+        "SUPPORT"
+      ],
+      "28554a188ab24626": [
+        "SUPPORT"
+      ],
+      "36b44422f501ce45": [
+        "SUPPORT"
+      ],
+      "ac26a8b6060f14f0": [
+        "SUPPORT"
+      ],
+      "eae2e84bdca60f92": [
+        "SUPPORT"
+      ],
+      "870e701c8822cd59": [
+        "SUPPORT"
+      ]
+    },
+    "Q004": {
+      "482984e72e7fb84b": [
+        "QUALIFICATION"
+      ],
+      "ef04422f54e7bc3c": [
+        "QUALIFICATION"
+      ],
+      "872e637a31c5334c": [
+        "QUALIFICATION"
+      ],
+      "d5bd2fe0665cdb25": [
+        "QUALIFICATION"
+      ],
+      "74e306b7fee733f4": [
+        "QUALIFICATION"
+      ],
+      "848ea0cd89cebdd9": [
+        "QUALIFICATION"
+      ],
+      "e33ad1848214b81a": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q005": {
+      "67fe1c3503b70e6e": [
+        "QUALIFICATION"
+      ],
+      "e380a796df61e727": [
+        "QUALIFICATION"
+      ],
+      "bfce414456d5c390": [
+        "QUALIFICATION"
+      ]
+    },
+    "Q003": {
+      "b3c4b733cfe83803": [
+        "QUALIFICATION"
+      ],
+      "761da87c1800aac0": [
+        "QUALIFICATION"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "question_id": "Q003",
+      "from_passage_id": "761da87c1800aac0",
+      "to_passage_id": "b3c4b733cfe83803",
+      "type": "QUALIFIES",
+      "explanation": "Both passages qualify the outreach-migration remedy by tying it to coordinated core and outreach kit migration and to correcting PHU/core-data inaccuracies up front, while neither identifies PC0246997 or PC0247207, so incident-specific evidence is not located in this input."
+    },
+    {
+      "question_id": "Q004",
+      "from_passage_id": "482984e72e7fb84b",
+      "to_passage_id": "872e637a31c5334c",
+      "type": "QUALIFIES",
+      "explanation": "The qualification passages address partial communications failures, branch-router and PHU hardware replacement, HNG-X architecture, audit/software-fix issues, and an SPMR's 2008 Bracknell assertion about one-sided journal entries, but none names FAD111025, so incident-specific attribution is not located in this input."
+    },
+    {
+      "question_id": "Q005",
+      "from_passage_id": "67fe1c3503b70e6e",
+      "to_passage_id": "e380a796df61e727",
+      "type": "QUALIFIES",
+      "explanation": "The qualification passages address cash-discrepancy suspensions during migration, PO Local cash and remittance procedures, and an audit where a challenged discrepancy was found to be a field-support error, but none names PC0052526, so the separate cash and cheque discrepancy evidence is not located in this input."
+    },
+    {
+      "question_id": "Q006",
+      "from_passage_id": "6853c4738d007fc6",
+      "to_passage_id": "c7c5e11b30e582a8",
+      "type": "QUALIFIES",
+      "explanation": "The SUPPORT passages define the HNG-X Reconciliation Service's APS/POLSAP scope, zero-value handling, OLTs and 2013 service-description status, while the OPPOSE passages limit that scope by saying there is no formal POLSAP-Credence or Credence-APS reconciliation and Credence must not be used for financial integrity; EPOSS/TIP-specific evidence is not located in this input."
+    },
+    {
+      "question_id": "Q007",
+      "from_passage_id": "fccf55f416c4ee1e",
+      "to_passage_id": "c7c5e11b30e582a8",
+      "type": "QUALIFIES",
+      "explanation": "The SUPPORT passages place Transaction Corrections in the TPS/BIM and Branch Database workflow and escalation in the Major Incident protocol, while the OPPOSE passage states that Credence is not a formal reconciliation source and financial integrity is reconciled only between POLSAP and APS Clients."
+    },
+    {
+      "question_id": "Q008",
+      "from_passage_id": "761da87c1800aac0",
+      "to_passage_id": "b3c4b733cfe83803",
+      "type": "QUALIFIES",
+      "explanation": "The SUPPORT passages describe PHU/router kit deployment, core-data accuracy, cash and stock remittance/settlement procedures, and related delivered documents, but none identifies a Marine Drive 2004 assertion, so that assertion and the independent records that could test it are not located in this input."
+    }
+  ],
+  "invalid_edges": [
+    {
+      "question_id": "Q001",
+      "from_passage_id": "",
+      "to_passage_id": "",
+      "type": "QUALIFIES",
+      "explanation": "No passage IDs were supplied for this question, so evidence about Branch 106129 or FAD138824 is not located in this input."
+    },
+    {
+      "question_id": "Q002",
+      "from_passage_id": "",
+      "to_passage_id": "",
+      "type": "QUALIFIES",
+      "explanation": "No passage IDs were supplied for this question, so evidence about the Callendar Square mechanism or S90 is not located in this input."
+    }
+  ],
+  "discovery_failures": 9,
+  "reconciliation_failed": false,
+  "discovery_attempts": 95,
+  "verified_discovery": 45,
+  "usage": {
+    "input_tokens": 1916430,
+    "output_tokens": 92296,
+    "reasoning_tokens": 78802
+  },
+  "usage_missing": 6,
+  "requests": 18,
+  "cumulative": 1486.8899999999999,
+  "wall": 60.656000000000006,
+  "reconciliation_overflow": 0
+}

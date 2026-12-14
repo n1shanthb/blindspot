@@ -1,0 +1,35 @@
+{
+  "cases": 8,
+  "documents": 16,
+  "document_ids": [
+    "CLM-03_bay_b09_clearance.txt",
+    "CONF-08_feeder_f03_a.txt",
+    "CONF-09_feeder_f03_b.txt",
+    "CTRL-07_backup_gen_sop.txt",
+    "DIGEST-16_q2_audit.pdf",
+    "DIST-10_north40_2021.txt",
+    "INC-05_relay_trip_bug.txt",
+    "INSP-04_b09_field_audit.txt",
+    "LOG-02_north4_telemetry.csv",
+    "MEMO-11_south8_causation.txt",
+    "OPS-12_maintenance.txt",
+    "OPS-13_invoice.txt",
+    "OPS-14_training.txt",
+    "POL-01_substation_sla.md",
+    "REL-06_relayfw_patch.json",
+    "SPEC-15_scada_telemetry.docx"
+  ],
+  "token_estimate_method": "o200k_base",
+  "requests": [
+    {
+      "request": "direct",
+      "input_estimate": 1871,
+      "output_limit": 12000,
+      "deadline_seconds": 360
+    }
+  ],
+  "pending_assessment_upper_bound": 0,
+  "calls": 1,
+  "input_estimate": 1871,
+  "output_allocation": 12000
+}

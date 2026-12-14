@@ -1,52 +1,111 @@
-# Blindspot — Closed-Corpus Evidence Integrity Engine
+# Blindspot
 
-Blindspot is an evidence integrity and reconciliation engine powered by **Savant (`subq-savant-1.4`)**. Given a large, heterogeneous collection of operational records, it reconstructs whether reported operational conclusions and accounting discrepancies are independently supported, contradicted, unresolved, or lack sufficient corpus evidence—using typed evidence certificates and deterministic verbatim-span verification.
+**Full context found 3/3 required passages. Adaptive retrieval found 0/3.** The question was whether a transaction correction log could establish financial integrity in the UK Post Office Horizon system (Q007). Retrieval’s 54-record selection missed the one specification that held all three.
 
-## Architecture
+Blindspot puts **434 records spanning 2.2 million tokens into one Savant request**. Reviewers can follow an accounting discrepancy across software releases, inspect the original text and check what the records actually establish.
 
-```mermaid
-flowchart LR
-  A["Operational Records (.txt/.rst/.md)"] --> B["Ingest & Leakage/Dedup (ingest.py)"]
-  B --> C["Global Context Assembly (2.20M o200k tokens)"]
-  C --> D["Savant Streaming Inference (transport.py)"]
-  D --> E["Typed Evidence Certificates (7 Dimensions)"]
-  E --> F["Deterministic Verifier (verifier_v2.py: SHA-256, Offsets, Quotes)"]
-  F --> G["Forensic Investigation Workspace (blindspot/ui/index.html)"]
+Across all eight questions, full context recovered **15/23 required passages** and adaptive retrieval recovered **12/23**. All 138 full-context passage references resolved to source text.
+
+[Run the demo](#run-the-recorded-demo) · [Explore the case](#two-discrepancies-two-software-releases) · [Inspect the results](#evidence-discovery-benchmark) · [Review the methodology](#how-to-audit-a-finding)
+
+![Blindspot Data Journal showing a timeline of 434 records and the two highlighted exhibits from 2008 and 2010](screenshots_v3/09_overview_1280x800.png)
+
+## What retrieval missed on Q007
+
+**Does a delivery log establish financial integrity?** Exhibit `FUJ00001967` describes three details a reviewer needs to keep together.
+
+- **Delivery.** A daily corrections file arrives, and a log records how many corrections loaded successfully.
+- **Escalation.** If a correction cannot reach a branch, the support unit must report the exception under the Day J service target.
+- **A limit on verification.** The specification warns against using the POLMIS stream to verify financial integrity because there is no formal reconciliation with POLFS.
+
+The first two passages describe how corrections should move through the system. The third explains why a reviewer needs separate evidence to verify the accounts.
+
+## Two discrepancies, two software releases
+
+Could branch error alone explain two accounting discrepancies recorded two years apart? The **C1 guided walkthrough** follows two support records through the archive.
+
+| When | Original exhibit | What the record adds |
+|---|---|---|
+| February 2008 | `POL00001313` · Legacy Horizon T80 | The ticket records a **+186.73** discrepancy, points to a known software problem and classifies the defect as a code issue. |
+| September 2010 | `POL00028898` · Horizon Online HNG-X 01.00 | The ticket records **23.97**, describes an office rollover problem and calls for a correction to branch accounts. |
+
+Together, the records challenge an explanation based solely on user error. They leave open whether the two releases shared a code defect and what caused any individual's financial loss.
+
+**Why the full archive mattered here.** In the [original comparison](BENCHMARK_REPORT.md), the first map-reduce pipeline omitted both amounts and the correction instruction from its intermediate summaries. The final step therefore lost details present in the source records. Savant saw both exhibits in a single **2,262,977-input-token** request and cited them together. The [saved C1 audit](runs/c1_c6_c7_audit.json) lets you inspect what survived each approach.
+
+## Run the recorded demo
+
+From the repository root, use Python 3.11 or newer. The recorded investigation uses saved results and requires no API key.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install tiktoken
+python setup_reader.py
+python blindspot/server.py 8765
 ```
 
-## Corpus & Leakage-Screening Methodology
+In PowerShell, replace the activation line with `.\.venv\Scripts\Activate.ps1`.
 
-- **Source Archive:** `dracos/pohi-evidence` (UK Post Office Horizon IT Inquiry public exhibits, plain UTF-8 text).
-- **Screening ([build_corpus.py](build_corpus.py)):**
-  - Excluded `10,462` documents by title (witness statements, court judgments, inquiry responses, counsel advice, retrospective summaries, agreements).
-  - Excluded `393` documents by post-2015 date or litigation/copyright date markers; `165` lacking pre-2016 dates.
-  - Excluded `155` documents by full-text content screening (`EWHC`, `Justice Fraser`, `Bates & Ors`, `Second Sight`, `Clarke Advice`, `RLIT000`, `POL0002284`, `POL0011297`, `POL0046059`).
-  - Applied SHA-256 and prefix/mid-body near-duplicate detection.
-- **Frozen Corpus ([corpus_manifest.json](benchmark/corpus_manifest.json)):** `434` contemporaneous records (`217` `FUJ` + `217` `POL`, `2,203,147` `o200k_base` tokens).
-- **Held-Out Evaluation Reference:** `RLIT0000007` (*Bates & Ors v Post Office Ltd (No 6) [2019] EWHC 3408 (QB)*), excluded from all model-visible inputs.
+The setup command downloads the pinned public archive once (~149 MB) and verifies all 434 exhibits. Skip that command for the lightweight recorded walkthrough without full document text.
 
-## Reproduction & Quick-Start for Judges
+Open [localhost:8765](http://127.0.0.1:8765). In **Documents**, open `FUJ00001967` and search for `financial integrity` and `Day J` to inspect the Q007 evidence. For the historical cross-release case, return to **Overview** and select **Launch C1 guided walkthrough**. Follow the two highlighted records, compare the release dates, then open **Benchmark** to inspect the original runs or **Report** to export the findings.
 
-1. **Instant Recorded Demo (no API key required):**
-   ```powershell
-   python blindspot/server.py 8765
-   ```
-   Open `http://127.0.0.1:8765` to explore the 434-record Horizon Evidence Landscape, Flagship `C1` Walkthrough, Archival Reader, and Benchmark Lab.
-2. **Live Investigation (BYO SubQ API Key):**
-   - Click `+ New investigation` in the top bar.
-   - Upload your own `.txt`, `.md`, `.rst`, `.csv`, `.json`, `.log`, `.pdf`, or `.docx` files—or upload the included sample operational audit corpora (`test_corpus_aquavault/` or `test_corpus_aerocargo/`, excluding `frozen_expected_outcomes.json`).
-   - Enter your private `SUBQ_API_KEY` (kept in browser memory only; never persisted or logged).
-3. **Offline Regression & Unit Tests:**
-   ```powershell
-   python -m unittest test_blindspot.py test_generic_adjudicator.py -v
-   ```
-4. **Full Horizon Corpus Reproduction (optional):**
-   - Download `dracos/pohi-evidence` into `downloads/pohi-evidence.tar.gz` and run `python build_corpus.py`.
-   - Run deterministic verification & v2 rescore: `python verifier_v2.py`.
+## Evidence discovery benchmark
 
-## Limitations & Ethical-Use Documentation
+A separate experiment asked **which evidence reaches the reviewer**. Both arms used Savant High, the same eight questions, the same discovery instructions and the same passage verification rules. Full context received all 434 records. Adaptive retrieval selected 54 records using search and reference expansion.
 
-- **Retrospective Research Demonstration:** Evaluated against held-out public judicial findings; Blindspot does not claim to discover new historical facts, overturn convictions, or adjudicate individual guilt or financial causation.
-- **Absence vs. Non-Occurrence:** `INSUFFICIENT_CORPUS` denotes that the supplied closed packet lacks records to prove or refute a claim—never that an unrecorded event did not occur.
-- **Citation vs. Entailment:** Deterministic verification proves `doc_id` existence and verbatim span offsets; semantic entailment is evaluated separately.
-- **Redistribution:** Original inquiry exhibits are referenced via manifest hashes and `source_url` links; download `dracos/pohi-evidence` from its upstream repository rather than bundling raw exhibits.
+| Measure | Full context | Adaptive retrieval |
+|---|---:|---:|
+| Required passages recovered | **15/23 (65.2%)** | 12/23 (52.2%) |
+| Decisive passages | **11/17** | 9/17 |
+| Opposing passages | **4/6** | 3/6 |
+| Required question–document pairs | **11/14** | 10/14 |
+| Questions with every required passage | **2/8** | 1/8 |
+| Returned references resolving to source text | **138/138** | 128/129 |
+| Discovery input tokens, provider-reported | 2,655,748 | 610,081 |
+
+Full context recovered two more decisive passages and one more opposing passage using **4.35×** the discovery input tokens. Q007 accounts for the entire net difference. Across the other seven questions, each arm recovered 12 passages, with different misses. [Compare the results question by question.](HORIZON_RECONCILIATION.md)
+
+We reused these eight cases during development to refine the discovery instructions and passage validation. The scoring targets stayed frozen. This comparison describes performance on those cases. The held-out court judgment belongs to the separate historical evaluation.
+
+### What it doesn't do yet
+
+Blindspot helps reviewers find evidence. Automatically connecting it into complete chains remains an open problem. In the [reconciliation replay](HORIZON_RECONCILIATION.md), both arms matched **0/13** required relationships and completed **0/8** chains under the frozen rules for source pairs, direction and relationship type.
+
+## How to audit a finding
+
+1. **Check the archive.** The [frozen manifest](benchmark/corpus_manifest.json) lists 217 Fujitsu and 217 Post Office records, their source URLs and SHA-256 hashes. The archive contains 2,203,147 tokens measured with `o200k_base`. Provider counts also reflect request formatting, instructions and passage labels.
+2. **Check what the model could see.** The [corpus builder](build_corpus.py) screens titles, dates, retrospective material and duplicates. The 2019 Horizon Issues judgment (`RLIT0000007`) was held out for historical comparison. The discovery benchmark uses its own frozen passage targets, excluded from inference.
+3. **Check the citation.** In the discovery experiment, Savant returns passage IDs. The [resolver](passage_resolution.py) checks that each ID belongs to the supplied records. The [replay code](reconcile_saved.py) checks the source hash and reconstructs the text at the recorded offsets. The [scorer](score_horizon_viability.py) requires coverage of the full reference span.
+4. **Check the interpretation.** A valid citation establishes where the text came from. Reviewers still decide whether it supports the claim, whether another record qualifies it and whether the relevant period and software version match.
+
+Run the passage and reconciliation tests locally without calling Savant.
+
+```bash
+python -m unittest -v test_passage_resolution test_reconcile_saved
+```
+
+## Investigate your own records
+
+Select **+ New investigation**, supply a SubQ API key and upload records you have permission to send to the provider. For a sample case, use [AquaVault](test_corpus_aquavault/) or [AeroCargo](test_corpus_aerocargo/). Leave out `frozen_expected_outcomes.json` so the model sees only the case materials.
+
+Text, Markdown, reStructuredText, CSV, JSON and log files are supported. For PDF and Word documents, install the optional readers.
+
+```bash
+python -m pip install pypdf python-docx
+```
+
+Live investigations use the existing application pipeline. The passage-discovery comparison above is a separate research run.
+
+## Source archive setup
+
+Run `python setup_reader.py` from the repository root. It uses the [pinned public archive](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e), restores records in manifest order and verifies the complete text against the frozen SHA-256 hash. A verified existing corpus skips the download.
+
+| Optional environment variable | Default | Purpose |
+|---|---|---|
+| `BLINDSPOT_ARCHIVE` | `downloads/pohi-evidence.tar.gz` | Use a local archive or choose where to cache the download. |
+| `BLINDSPOT_CORPUS_DIR` | `benchmark/` | Set the directory for `corpus_frozen.txt` in both setup and the reader. |
+| `BLINDSPOT_BUILD_DIR` | `benchmark/rebuild/` | Keep the optional `python build_corpus.py` screening run separate from the frozen manifest. |
+
+Blindspot is a retrospective research tool. Its findings concern the supplied records. Missing evidence leaves a question open, and a documented system fault alone cannot establish individual responsibility or loss.

@@ -1,0 +1,82 @@
+{
+  "cases": 8,
+  "documents": 21,
+  "document_ids": [
+    "POL00001313",
+    "POL00028898",
+    "POL00028984",
+    "POL00030241",
+    "FUJ00083664",
+    "FUJ00083721",
+    "POL00028742",
+    "FUJ00083379",
+    "FUJ00085831",
+    "FUJ00085838",
+    "FUJ00085913",
+    "FUJ00086578",
+    "FUJ00086579",
+    "FUJ00086680",
+    "FUJ00086682",
+    "FUJ00066821",
+    "FUJ00001367",
+    "FUJ00001567",
+    "FUJ00001967",
+    "FUJ00002031",
+    "POL00071236"
+  ],
+  "token_estimate_method": "o200k_base",
+  "requests": [
+    {
+      "request": "oracle_Q001",
+      "input_estimate": 7256,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q002",
+      "input_estimate": 15462,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q003",
+      "input_estimate": 27980,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q004",
+      "input_estimate": 16113,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q005",
+      "input_estimate": 2461,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q006",
+      "input_estimate": 27629,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q007",
+      "input_estimate": 20499,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    },
+    {
+      "request": "oracle_Q008",
+      "input_estimate": 4082,
+      "output_limit": 6000,
+      "deadline_seconds": 300
+    }
+  ],
+  "pending_assessment_upper_bound": 0,
+  "calls": 8,
+  "input_estimate": 121482,
+  "output_allocation": 48000
+}

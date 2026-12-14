@@ -2,13 +2,15 @@
 from __future__ import annotations
 import hashlib
 import json
+import os
 import re
 import tarfile
 from pathlib import Path
 import tiktoken
 
-ARC = Path(r"e:\avent\blindspot_gate\downloads\pohi-evidence.tar.gz")
-OUT_DIR = Path(r"e:\avent\blindspot_gate\benchmark")
+BASE = Path(__file__).resolve().parent
+ARC = Path(os.getenv("BLINDSPOT_ARCHIVE", BASE / "downloads/pohi-evidence.tar.gz"))
+OUT_DIR = Path(os.getenv("BLINDSPOT_BUILD_DIR", BASE / "benchmark" / "rebuild"))
 ENC = tiktoken.get_encoding("o200k_base")
 
 # Hard content-level leakage patterns (retrospective judgments, inquiries, expert summaries)

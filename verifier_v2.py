@@ -1,11 +1,12 @@
 """Section 2 & 3: Citation/span integrity verifier (v2) with offsets, hashes, and rescoring."""
 from __future__ import annotations
 import json
+import os
 import re
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-CORPUS_PATH = BASE / "benchmark" / "corpus_frozen.txt"
+CORPUS_PATH = Path(os.getenv("BLINDSPOT_CORPUS_DIR", BASE / "benchmark")) / "corpus_frozen.txt"
 MANIFEST_PATH = BASE / "benchmark" / "corpus_manifest.json"
 GT_V2_PATH = BASE / "benchmark" / "frozen_ground_truth_v2.json"
 RUNS_DIR = BASE / "runs"

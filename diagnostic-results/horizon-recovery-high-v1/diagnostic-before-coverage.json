@@ -1,0 +1,148 @@
+{
+  "A": {
+    "Q001": {
+      "anchors": [
+        1,
+        2
+      ],
+      "required_docs": [
+        "POL00001313",
+        "POL00028898"
+      ]
+    },
+    "Q002": {
+      "anchors": [
+        3
+      ],
+      "required_docs": [
+        "FUJ00083721"
+      ]
+    },
+    "Q003": {
+      "anchors": [
+        1
+      ],
+      "required_docs": [
+        "FUJ00085913",
+        "POL00028742"
+      ]
+    },
+    "Q004": {
+      "anchors": [
+        1,
+        2,
+        3
+      ],
+      "required_docs": [
+        "FUJ00086578",
+        "FUJ00086682"
+      ]
+    },
+    "Q005": {
+      "anchors": [
+        2,
+        3
+      ],
+      "required_docs": [
+        "FUJ00066821"
+      ]
+    },
+    "Q006": {
+      "anchors": [
+        1,
+        2
+      ],
+      "required_docs": [
+        "FUJ00001367"
+      ]
+    },
+    "Q007": {
+      "anchors": [
+        1,
+        2,
+        3
+      ],
+      "required_docs": [
+        "FUJ00001967"
+      ]
+    },
+    "Q008": {
+      "anchors": [
+        1
+      ],
+      "required_docs": [
+        "POL00071236"
+      ]
+    }
+  },
+  "B": {
+    "Q001": {
+      "anchors": [
+        1
+      ],
+      "required_docs": [
+        "POL00001313"
+      ]
+    },
+    "Q002": {
+      "anchors": [
+        2
+      ],
+      "required_docs": [
+        "FUJ00083721"
+      ]
+    },
+    "Q003": {
+      "anchors": [
+        1,
+        2
+      ],
+      "required_docs": [
+        "FUJ00085913",
+        "POL00028742"
+      ]
+    },
+    "Q004": {
+      "anchors": [
+        1,
+        2,
+        3
+      ],
+      "required_docs": [
+        "FUJ00086578",
+        "FUJ00086682"
+      ]
+    },
+    "Q005": {
+      "anchors": [
+        2,
+        3
+      ],
+      "required_docs": [
+        "FUJ00066821"
+      ]
+    },
+    "Q006": {
+      "anchors": [
+        1,
+        2
+      ],
+      "required_docs": [
+        "FUJ00001367",
+        "FUJ00001567"
+      ]
+    },
+    "Q007": {
+      "anchors": [],
+      "required_docs": []
+    },
+    "Q008": {
+      "anchors": [
+        2
+      ],
+      "required_docs": [
+        "POL00071236"
+      ]
+    }
+  }
+}
