@@ -1,3 +1,7 @@
+import sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(ROOT), str(ROOT / "benchmark" / "scripts")]
 import unittest
 from passage_resolution import validate_discovery
 

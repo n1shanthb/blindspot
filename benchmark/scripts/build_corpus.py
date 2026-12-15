@@ -8,7 +8,7 @@ import tarfile
 from pathlib import Path
 import tiktoken
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent.parent
 ARC = Path(os.getenv("BLINDSPOT_ARCHIVE", BASE / "downloads/pohi-evidence.tar.gz"))
 OUT_DIR = Path(os.getenv("BLINDSPOT_BUILD_DIR", BASE / "benchmark" / "rebuild"))
 ENC = tiktoken.get_encoding("o200k_base")

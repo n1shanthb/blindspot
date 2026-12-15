@@ -1,3 +1,8 @@
+import sys
+from pathlib import Path
+_B = Path(__file__).resolve().parent
+_R = _B.parent.parent
+sys.path[:0] = [str(_R), str(_B)]
 """Offline coverage audit for the matched run. Edge adjudication is a separate input."""
 from pathlib import Path
 import json, sys

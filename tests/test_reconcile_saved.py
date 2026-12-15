@@ -1,3 +1,7 @@
+import sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(ROOT), str(ROOT / "benchmark" / "scripts")]
 import unittest
 
 from blindspot.reasoning_prompts import obj, validate_schema

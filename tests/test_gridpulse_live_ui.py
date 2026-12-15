@@ -6,11 +6,11 @@ import time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 import transport
 
-CORPUS = BASE / "test_corpus_gridpulse"
+CORPUS = BASE / "examples" / "gridpulse"
 SHOTS = BASE / "screenshots_audit"
 SHOTS.mkdir(parents=True, exist_ok=True)
 

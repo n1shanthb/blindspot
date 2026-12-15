@@ -7,7 +7,7 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer
 
 import sys
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
 from blindspot.ingest import assemble_global_context, ingest_documents

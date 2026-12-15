@@ -14,7 +14,7 @@ from blindspot.ingest import ID_PAT, token_estimate_method
 from verifier_v2 import GT_V2_PATH, load_corpus_records
 from score_reasoning import score_reasoning
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent.parent
 RUNS = BASE / "runs"
 GRID = "live_1797176101_42771f"
 MODES = ("gridpulse-direct", "horizon-case-oracle", "gridpulse-saved-packets",
@@ -34,7 +34,7 @@ def frozen_docs():
 def gridpulse():
     saved = read(RUNS / "investigations" / f"{GRID}.json")
     docs = read(RUNS / "investigations" / f"{GRID}_docs.json")
-    expected = read(BASE / "test_corpus_gridpulse" / "frozen_expected_outcomes.json")["cases"]
+    expected = read(BASE / "examples" / "gridpulse" / "frozen_expected_outcomes.json")["cases"]
     questions = reasoning.prepare_questions(saved["objective"])
     if len(docs) != 16 or len(questions) != 8:
         raise ValueError("GridPulse artifacts do not contain the expected document and question counts")

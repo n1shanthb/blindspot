@@ -16,7 +16,7 @@ Across all eight questions, full context recovered **15/23 required passages** a
 
 [![Watch the Blindspot 1080p competition demo film](assets/thumbnail.png)](https://github.com/n1shanthb/blindspot/blob/codex/evidence-direct/demo-video/out/blindspot-final-1080p.mp4)
 
-Watch the [110-second 1080p competition demo film](https://github.com/n1shanthb/blindspot/blob/codex/evidence-direct/demo-video/out/blindspot-final-1080p.mp4) (preserved on the `codex/evidence-direct` branch; reproducible Remotion sources and scripts are in [demo-video/](demo-video/)).
+Watch the [110-second 1080p competition demo film](https://github.com/n1shanthb/blindspot/blob/codex/evidence-direct/demo-video/out/blindspot-final-1080p.mp4) (preserved on the `codex/evidence-direct` branch).
 
 ## What retrieval missed on Q007
 
@@ -84,14 +84,14 @@ Blindspot helps reviewers find evidence. Automatically connecting it into comple
 ## How to audit a finding
 
 1. **Check the archive.** The [frozen manifest](benchmark/corpus_manifest.json) lists 217 Fujitsu and 217 Post Office records, their source URLs and SHA-256 hashes. The archive contains 2,203,147 tokens measured with `o200k_base`. Provider counts also reflect request formatting, instructions and passage labels.
-2. **Check what the model could see.** The [corpus builder](build_corpus.py) screens titles, dates, retrospective material and duplicates. The 2019 Horizon Issues judgment (`RLIT0000007`) was held out for historical comparison. The discovery benchmark uses its own frozen passage targets, excluded from inference.
-3. **Check the citation.** In the discovery experiment, Savant returns passage IDs. The [resolver](passage_resolution.py) checks that each ID belongs to the supplied records. The [replay code](reconcile_saved.py) checks the source hash and reconstructs the text at the recorded offsets. The [scorer](score_horizon_viability.py) requires coverage of the full reference span.
+2. **Check what the model could see.** The [corpus builder](benchmark/scripts/build_corpus.py) screens titles, dates, retrospective material and duplicates. The 2019 Horizon Issues judgment (`RLIT0000007`) was held out for historical comparison. The discovery benchmark uses its own frozen passage targets, excluded from inference.
+3. **Check the citation.** In the discovery experiment, Savant returns passage IDs. The [resolver](benchmark/scripts/passage_resolution.py) checks that each ID belongs to the supplied records. The [replay code](benchmark/scripts/reconcile_saved.py) checks the source hash and reconstructs the text at the recorded offsets. The [scorer](benchmark/scripts/score_horizon_viability.py) requires coverage of the full reference span.
 4. **Check the interpretation.** A valid citation establishes where the text came from. Reviewers still decide whether it supports the claim, whether another record qualifies it and whether the relevant period and software version match.
 
 Run the passage and reconciliation tests locally without calling Savant.
 
 ```bash
-python -m unittest -v test_passage_resolution test_reconcile_saved
+python -m unittest -v tests/test_passage_resolution.py tests/test_reconcile_saved.py
 ```
 
 ## Investigate your own records
@@ -114,7 +114,7 @@ Run `python setup_reader.py` from the repository root. It uses the [pinned publi
 |---|---|---|
 | `BLINDSPOT_ARCHIVE` | `downloads/pohi-evidence.tar.gz` | Use a local archive or choose where to cache the download. |
 | `BLINDSPOT_CORPUS_DIR` | `benchmark/` | Set the directory for `corpus_frozen.txt` in both setup and the reader. |
-| `BLINDSPOT_BUILD_DIR` | `benchmark/rebuild/` | Keep the optional `python build_corpus.py` screening run separate from the frozen manifest. |
+| `BLINDSPOT_BUILD_DIR` | `benchmark/rebuild/` | Keep the optional `python benchmark/scripts/build_corpus.py` screening run separate from the frozen manifest. |
 
 ## License & attribution
 

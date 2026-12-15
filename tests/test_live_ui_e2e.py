@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent
 SHOTS = BASE / "screenshots"
 SHOTS.mkdir(parents=True, exist_ok=True)
 

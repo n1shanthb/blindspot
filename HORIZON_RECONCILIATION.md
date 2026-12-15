@@ -24,4 +24,4 @@ Both arms stayed at 0/13 exact directed typed matches and 0/8 complete chains. E
 | A full context | 11/14 | 11/17 | 4/6 | 28479 | 8748 | 8126 | 79.281 |
 | B adaptive retrieval | 10/14 | 9/17 | 3/6 | 25691 | 11267 | 8208 | 137.406 |
 
-Times and tokens cover the two concurrent reconciliation requests only. Saved private artifacts are in diagnostic-results/horizon-typed-relations-v1. Run python audit_reconciliation.py --typed and python score_horizon_viability.py --typed locally with those artifacts. The review file records structural exclusions only.
+Times and tokens cover the two concurrent reconciliation requests only. Saved private artifacts are in diagnostic-results/horizon-typed-relations-v1. Run python benchmark/scripts/audit_reconciliation.py --typed and python benchmark/scripts/score_horizon_viability.py --typed locally with those artifacts. The review file records structural exclusions only.

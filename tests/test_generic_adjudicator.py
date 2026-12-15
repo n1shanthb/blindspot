@@ -4,7 +4,7 @@ import sys
 import unittest
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
 from blindspot.generic_adjudicator import derive_generic_status, rescore_legacy_aquavault_cert

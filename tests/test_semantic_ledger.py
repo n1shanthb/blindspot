@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
 from blindspot.recovery_pipeline import build_claim_contract_from_dict

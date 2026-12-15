@@ -1,3 +1,8 @@
+import sys
+from pathlib import Path
+_B = Path(__file__).resolve().parent
+_R = _B.parent.parent
+sys.path[:0] = [str(_R), str(_B)]
 """Matched reconciliation of saved evidence. No discovery or answer generation."""
 import argparse
 import hashlib

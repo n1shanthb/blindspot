@@ -15,11 +15,11 @@ This document indexes the preserved research scripts, frozen targets, and histor
   - `diagnostic-results/horizon-typed-relations-v1/` — Typed relationship reconciliation replay (`0/13` registered links matched, `0/8` complete chains across both arms).
   - `diagnostic-results/horizon-viability-run-v1/`, `horizon-recovery-high-v1/`, `horizon-coverage-replay-v1/` — Earlier discovery and budget-gate runs preserved for auditability.
 - **Verification & scoring scripts:**
-  - `passage_resolution.py` / `test_passage_resolution.py`
-  - `reconcile_saved.py` / `test_reconcile_saved.py`
-  - `audit_reconciliation.py` (`python audit_reconciliation.py --typed`)
-  - `score_horizon_viability.py` (`python score_horizon_viability.py --typed`)
-  - `run_horizon_viability.py`
+  - `benchmark/scripts/passage_resolution.py` / `tests/test_passage_resolution.py`
+  - `benchmark/scripts/reconcile_saved.py` / `tests/test_reconcile_saved.py`
+  - `benchmark/scripts/audit_reconciliation.py` (`python benchmark/scripts/audit_reconciliation.py --typed`)
+  - `benchmark/scripts/score_horizon_viability.py` (`python benchmark/scripts/score_horizon_viability.py --typed`)
+  - `benchmark/scripts/run_horizon_viability.py`
 
 ## 2. Historical Epistemic & Reasoning Benchmarks (Preserved Failures)
 

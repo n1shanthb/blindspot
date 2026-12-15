@@ -4,3 +4,5 @@ benchmark/corpus_frozen.txt
 __pycache__/
 *.tmp
 runs/investigations/
+node_modules/
+demo-video/

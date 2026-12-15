@@ -1,3 +1,8 @@
+import sys
+from pathlib import Path
+_B = Path(__file__).resolve().parent
+_R = _B.parent.parent
+sys.path[:0] = [str(_R), str(_B)]
 """One-shot Horizon discovery comparison."""
 import json, re, time, hashlib, sys
 from collections import Counter, defaultdict
