@@ -7,7 +7,7 @@ import re
 import time
 from threading import Lock
 
-import transport
+from blindspot import transport
 from blindspot.ingest import count_tokens as token_count
 from blindspot.certificate_adapter import build_certificate, evidence_atom
 from blindspot.evidence_store import EvidenceStore

@@ -5,7 +5,7 @@ import os
 import re
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 CORPUS_PATH = Path(os.getenv("BLINDSPOT_CORPUS_DIR", BASE / "benchmark")) / "corpus_frozen.txt"
 MANIFEST_PATH = BASE / "benchmark" / "corpus_manifest.json"
 GT_V2_PATH = BASE / "benchmark" / "frozen_ground_truth_v2.json"

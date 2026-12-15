@@ -10,7 +10,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import transport
+from blindspot import transport
 from blindspot.ingest import count_tokens
 from blindspot.reasoning_prompts import STRING, array, enum, obj, validate_schema
 from run_reasoning_diagnostics import frozen_docs, read

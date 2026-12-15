@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 from pathlib import Path
-from verifier import GT_PATH, load_doc_index, verify_certificates
+from blindspot.verifier import GT_PATH, load_doc_index, verify_certificates
 
 RUNS = Path(r"e:\avent\blindspot_gate\runs")
 GT = json.loads(GT_PATH.read_text(encoding="utf-8"))

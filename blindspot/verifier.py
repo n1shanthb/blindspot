@@ -4,7 +4,7 @@ import json
 import re
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 CORPUS_PATH = BASE / "benchmark" / "corpus_frozen.txt"
 MANIFEST_PATH = BASE / "benchmark" / "corpus_manifest.json"
 GT_PATH = BASE / "benchmark" / "frozen_ground_truth.json"

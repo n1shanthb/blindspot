@@ -13,7 +13,7 @@ sys.path.insert(0, str(BASE))
 from blindspot.ingest import assemble_global_context, ingest_documents
 from blindspot.engine import load_recorded_investigation
 from blindspot.server import Handler
-from verifier_v2 import load_corpus_records, verify_quote_span
+from blindspot.verifier_v2 import load_corpus_records, verify_quote_span
 
 
 class BlindspotTests(unittest.TestCase):

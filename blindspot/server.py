@@ -19,7 +19,7 @@ from blindspot.engine import (
     run_live_investigation,
     start_live_investigation_job,
 )
-from verifier_v2 import load_corpus_records
+from blindspot.verifier_v2 import load_corpus_records
 
 UI_PATH = BASE / "blindspot" / "ui" / "index.html"
 _CORPUS_CACHE = None

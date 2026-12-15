@@ -3,7 +3,7 @@ from dataclasses import dataclass, asdict
 from hashlib import sha256
 import re
 
-from verifier_v2 import verify_quote_span_strict
+from blindspot.verifier_v2 import verify_quote_span_strict
 
 
 @dataclass(frozen=True)

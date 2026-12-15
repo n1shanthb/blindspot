@@ -4,10 +4,10 @@ import json
 import re
 from pathlib import Path
 
-import transport
-from verifier_v2 import load_corpus_records, verify_quote_span
+from blindspot import transport
+from blindspot.verifier_v2 import load_corpus_records, verify_quote_span
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 RUNS = BASE / "runs"
 transport.OUTPUT = RUNS
 

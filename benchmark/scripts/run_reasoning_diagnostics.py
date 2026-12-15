@@ -8,10 +8,10 @@ from pathlib import Path
 import re
 from threading import Lock
 
-import transport
+from blindspot import transport
 from blindspot import direct_reasoning as reasoning
 from blindspot.ingest import ID_PAT, token_estimate_method
-from verifier_v2 import GT_V2_PATH, load_corpus_records
+from blindspot.verifier_v2 import GT_V2_PATH, load_corpus_records
 from score_reasoning import score_reasoning
 
 BASE = Path(__file__).resolve().parent.parent.parent

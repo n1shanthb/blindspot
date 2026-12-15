@@ -10,14 +10,14 @@ BASE = Path(__file__).resolve().parent.parent
 import sys
 sys.path.insert(0, str(BASE))
 
-import transport
+from blindspot import transport
 from blindspot.semantic_ledger import (
     CLAIM_LEDGER_ASSESS_PROPS,
     OBLIGATION_CHALLENGE_PROPS,
     adjudicate_obligation_ledger,
     needs_targeted_challenge,
 )
-from verifier_v2 import verify_quote_span
+from blindspot.verifier_v2 import verify_quote_span
 
 CLAIM_TYPES = [
     "existence",

@@ -9,11 +9,11 @@ BASE = Path(r"e:\avent\blindspot_gate")
 BENCH = BASE / "benchmark"
 RUNS = BASE / "runs"
 
-import transport
-from pipeline_v2 import derive_status_deterministic, run_stage_cd_review, score_adjudicated, stage_b_verify
+from blindspot import transport
+from blindspot.pipeline_v2 import derive_status_deterministic, run_stage_cd_review, score_adjudicated, stage_b_verify
 from run_arms import _bm25_rank
-from verifier import OUTPUT_PROPS
-from verifier_v2 import verify_quote_span
+from blindspot.verifier import OUTPUT_PROPS
+from blindspot.verifier_v2 import verify_quote_span
 
 transport.OUTPUT = RUNS
 

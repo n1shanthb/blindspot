@@ -10,8 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import tiktoken
 
-import transport
-from verifier import OUTPUT_PROPS, load_doc_index, verify_certificates
+from blindspot import transport
+from blindspot.verifier import OUTPUT_PROPS, load_doc_index, verify_certificates
 
 BASE = Path(r"e:\avent\blindspot_gate")
 BENCH = BASE / "benchmark"

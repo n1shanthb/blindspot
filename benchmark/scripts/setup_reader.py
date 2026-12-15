@@ -9,7 +9,7 @@ import tarfile
 import tempfile
 import urllib.request
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent.parent
 ARCHIVE = Path(os.getenv("BLINDSPOT_ARCHIVE", BASE / "downloads/pohi-evidence.tar.gz"))
 OUTPUT = Path(os.getenv("BLINDSPOT_CORPUS_DIR", BASE / "benchmark")) / "corpus_frozen.txt"
 URL = "https://codeload.github.com/dracos/pohi-evidence/tar.gz/a3b94ffdb562315daef5207ffc564f23e0f0215e"

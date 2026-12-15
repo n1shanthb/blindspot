@@ -49,7 +49,7 @@ From the repository root, use Python 3.11 or newer. The recorded investigation u
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python setup_reader.py
+python benchmark/scripts/setup_reader.py
 python blindspot/server.py 8765
 ```
 
@@ -108,7 +108,7 @@ Live investigations use the existing application pipeline. The passage-discovery
 
 ## Source archive setup
 
-Run `python setup_reader.py` from the repository root. It uses the [pinned public archive](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e), restores records in manifest order and verifies the complete text against the frozen SHA-256 hash. A verified existing corpus skips the download.
+Run `python benchmark/scripts/setup_reader.py` from the repository root. It uses the [pinned public archive](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e), restores records in manifest order and verifies the complete text against the frozen SHA-256 hash. A verified existing corpus skips the download.
 
 | Optional environment variable | Default | Purpose |
 |---|---|---|

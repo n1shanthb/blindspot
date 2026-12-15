@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
-import transport
+from blindspot import transport
 
 CORPUS = BASE / "examples" / "aerocargo"
 SHOTS = BASE / "screenshots_audit"

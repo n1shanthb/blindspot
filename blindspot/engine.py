@@ -13,7 +13,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 
-import transport
+from blindspot import transport
 from blindspot.recovery_pipeline import (
     CONTRACT_EXTRACTION_PROPS,
     build_claim_contract_from_dict,
@@ -22,7 +22,7 @@ from blindspot.recovery_pipeline import (
 from blindspot.direct_reasoning import (ReasoningConfig, prepare_questions,
                                         run_evidence_investigation)
 from blindspot.ingest import assemble_global_context, ingest_documents
-from pipeline_v2 import stage_b_verify
+from blindspot.pipeline_v2 import stage_b_verify
 
 RUNS = BASE / "runs"
 INV_DIR = RUNS / "investigations"

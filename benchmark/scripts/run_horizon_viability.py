@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from math import log
-import transport
+from blindspot import transport
 from blindspot.ingest import count_tokens, ID_PAT
 from blindspot.reasoning_prompts import obj, array, STRING, enum, validate_schema
 from run_reasoning_diagnostics import frozen_docs, lexical

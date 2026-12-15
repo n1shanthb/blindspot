@@ -6,10 +6,10 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import transport
+from blindspot import transport
 from run_arms import _bm25_rank, load_cases, load_corpus_docs
-from verifier import OUTPUT_PROPS
-from verifier_v2 import GT_V2_PATH, load_corpus_records, rescore_v2
+from blindspot.verifier import OUTPUT_PROPS
+from blindspot.verifier_v2 import GT_V2_PATH, load_corpus_records, rescore_v2
 
 BASE = Path(r"e:\avent\blindspot_gate")
 RUNS = BASE / "runs"
