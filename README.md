@@ -1,8 +1,10 @@
 # Blindspot
 
-**Full context found 3/3 required passages. Adaptive retrieval found 0/3.** The question was whether a transaction correction log could establish financial integrity in the UK Post Office Horizon system (Q007). Retrieval’s 54-record selection missed the one specification that held all three.
+**The problem.** When an investigation spans millions of tokens across hundreds of technical and operational records, search-based retrieval can miss a single specification that qualifies the rest of the archive—and chunked summaries can drop exact figures and instructions before review.
 
-Blindspot puts **434 records spanning 2.2 million tokens into one Savant request**. Reviewers can follow an accounting discrepancy across software releases, inspect the original text and check what the records actually establish.
+**The solution.** Blindspot puts **434 records spanning 2.2 million corpus tokens in a 2.66 million-input-token Savant request**, verifies every cited passage against its original source hash and character offsets, and surfaces the primary evidence for human review.
+
+**What it found on Q007.** Full context found **3/3 required passages**; adaptive retrieval found **0/3**. The question was whether a transaction correction log could establish financial integrity in the UK Post Office Horizon system. Retrieval’s 54-record selection missed the one specification (`FUJ00001967`) that held all three.
 
 Across all eight questions, full context recovered **15/23 required passages** and adaptive retrieval recovered **12/23**. All 138 full-context passage references resolved to source text.
 
@@ -49,7 +51,7 @@ In PowerShell, replace the activation line with `.\.venv\Scripts\Activate.ps1`.
 
 The setup command downloads the pinned public archive once (~149 MB) and verifies all 434 exhibits. Skip that command for the lightweight recorded walkthrough without full document text.
 
-Open [localhost:8765](http://127.0.0.1:8765). In **Documents**, open `FUJ00001967` and search for `financial integrity` and `Day J` to inspect the Q007 evidence. For the historical cross-release case, return to **Overview** and select **Launch C1 guided walkthrough**. Follow the two highlighted records, compare the release dates, then open **Benchmark** to inspect the original runs or **Report** to export the findings.
+Open [localhost:8765](http://127.0.0.1:8765). From **Overview**, select **Launch Q007 guided walkthrough** to step through the three recovered `FUJ00001967` passages alongside the saved adaptive retrieval miss, then click **Inspect FUJ00001967** (or open `FUJ00001967` in **Documents** and search for `financial integrity` and `Day J`). For the historical cross-release case, select **Launch C1 guided walkthrough**, then open **Benchmark** to inspect the **15/23 vs 12/23** discovery comparison and historical runs, or **Report** to export the findings.
 
 ## Evidence discovery benchmark
 
@@ -107,5 +109,11 @@ Run `python setup_reader.py` from the repository root. It uses the [pinned publi
 | `BLINDSPOT_ARCHIVE` | `downloads/pohi-evidence.tar.gz` | Use a local archive or choose where to cache the download. |
 | `BLINDSPOT_CORPUS_DIR` | `benchmark/` | Set the directory for `corpus_frozen.txt` in both setup and the reader. |
 | `BLINDSPOT_BUILD_DIR` | `benchmark/rebuild/` | Keep the optional `python build_corpus.py` screening run separate from the frozen manifest. |
+
+## License & attribution
+
+- **Source archive:** UK Post Office Horizon Inquiry public exhibits via [dracos/pohi-evidence](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e) (pinned commit `a3b94ffdb562315daef5207ffc564f23e0f0215e`).
+- **Model inference:** Powered by SubQ Savant (`subq-savant-1.4` / Savant High).
+- **Repository status:** Competition submission prototype; no standalone `LICENSE` file is currently bundled in this repository.
 
 Blindspot is a retrospective research tool. Its findings concern the supplied records. Missing evidence leaves a question open, and a documented system fault alone cannot establish individual responsibility or loss.
