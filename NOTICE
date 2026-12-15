@@ -1,0 +1,16 @@
+Blindspot — Third-Party Attribution & Data Notice
+
+1. Post Office Horizon IT Inquiry Public Exhibits
+   - Source: https://github.com/dracos/pohi-evidence
+   - Pinned revision: a3b94ffdb562315daef5207ffc564f23e0f0215e
+   - The 434-record pre-2016 archive is NOT redistributed in this Git tree.
+     `setup_reader.py` downloads the pinned public archive on demand and
+     verifies every document against its frozen SHA-256 hash.
+
+2. Model Inference
+   - Live and recorded research runs use SubQ Savant (`subq-savant-1.4` /
+     Savant High) via the user-supplied API key in live mode.
+
+3. Synthetic Example Corpora
+   - `examples/aquavault/` and `examples/aerocargo/` are original synthetic
+     fixtures created for domain-independent verification.

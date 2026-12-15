@@ -10,7 +10,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 import transport
 
-CORPUS = BASE / "test_corpus_aquavault"
+CORPUS = BASE / "examples" / "aquavault"
 SHOTS = BASE / "screenshots_audit"
 SHOTS.mkdir(parents=True, exist_ok=True)
 

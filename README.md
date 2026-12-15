@@ -8,9 +8,15 @@
 
 Across all eight questions, full context recovered **15/23 required passages** and adaptive retrieval recovered **12/23**. All 138 full-context passage references resolved to source text.
 
-[Run the demo](#run-the-recorded-demo) · [Explore the case](#two-discrepancies-two-software-releases) · [Inspect the results](#evidence-discovery-benchmark) · [Review the methodology](#how-to-audit-a-finding)
+[Run the demo](#run-the-recorded-demo) · [Watch the film](#demo-film) · [Explore the case](#two-discrepancies-two-software-releases) · [Inspect the results](#evidence-discovery-benchmark) · [Research archive](docs/RESEARCH_ARCHIVE.md)
 
-![Blindspot Data Journal showing a timeline of 434 records and the two highlighted exhibits from 2008 and 2010](screenshots_v3/09_overview_1280x800.png)
+![Blindspot Data Journal showing a timeline of 434 records and the two highlighted exhibits from 2008 and 2010](assets/screenshots/overview_1280x800.png)
+
+## Demo film
+
+[![Watch the Blindspot 1080p competition demo film](assets/thumbnail.png)](https://github.com/n1shanthb/blindspot/blob/codex/evidence-direct/demo-video/out/blindspot-final-1080p.mp4)
+
+Watch the [110-second 1080p competition demo film](https://github.com/n1shanthb/blindspot/blob/codex/evidence-direct/demo-video/out/blindspot-final-1080p.mp4) (preserved on the `codex/evidence-direct` branch; reproducible Remotion sources and scripts are in [demo-video/](demo-video/)).
 
 ## What retrieval missed on Q007
 
@@ -42,7 +48,7 @@ From the repository root, use Python 3.11 or newer. The recorded investigation u
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install tiktoken
+python -m pip install -r requirements.txt
 python setup_reader.py
 python blindspot/server.py 8765
 ```
@@ -90,7 +96,7 @@ python -m unittest -v test_passage_resolution test_reconcile_saved
 
 ## Investigate your own records
 
-Select **+ New investigation**, supply a SubQ API key and upload records you have permission to send to the provider. For a sample case, use [AquaVault](test_corpus_aquavault/) or [AeroCargo](test_corpus_aerocargo/). Leave out `frozen_expected_outcomes.json` so the model sees only the case materials.
+Select **+ New investigation**, supply a SubQ API key and upload records you have permission to send to the provider. For a sample case, use [AquaVault](examples/aquavault/) or [AeroCargo](examples/aerocargo/). Leave out `frozen_expected_outcomes.json` so the model sees only the case materials.
 
 Text, Markdown, reStructuredText, CSV, JSON and log files are supported. For PDF and Word documents, install the optional readers.
 
@@ -112,8 +118,8 @@ Run `python setup_reader.py` from the repository root. It uses the [pinned publi
 
 ## License & attribution
 
-- **Source archive:** UK Post Office Horizon Inquiry public exhibits via [dracos/pohi-evidence](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e) (pinned commit `a3b94ffdb562315daef5207ffc564f23e0f0215e`).
-- **Model inference:** Powered by SubQ Savant (`subq-savant-1.4` / Savant High).
-- **Repository status:** Competition submission prototype; no standalone `LICENSE` file is currently bundled in this repository.
+- **Software license:** Original Blindspot code is licensed under the [MIT License](LICENSE).
+- **Third-party attribution:** Public Horizon Inquiry exhibits are sourced from [dracos/pohi-evidence](https://github.com/dracos/pohi-evidence/tree/a3b94ffdb562315daef5207ffc564f23e0f0215e) (`a3b94ffdb562315daef5207ffc564f23e0f0215e`); see [NOTICE](NOTICE) for third-party data and model notices.
+- **Research archive:** See [docs/RESEARCH_ARCHIVE.md](docs/RESEARCH_ARCHIVE.md) for all preserved discovery, reconciliation, and historical failure artifacts.
 
 Blindspot is a retrospective research tool. Its findings concern the supplied records. Missing evidence leaves a question open, and a documented system fault alone cannot establish individual responsibility or loss.
