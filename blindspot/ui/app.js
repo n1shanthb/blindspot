@@ -1421,7 +1421,7 @@ function newView() {
         <small class="muted">${liveFilesList.length + (livePaste.trim() ? 1 : 0)} record(s) · 2.5M context capacity</small>
         <hr>
         <label style="font-size:12px">Private SubQ API Key (memory-only)<input id="live-key" type="password" value="${esc(liveKey)}" placeholder="sk-proj-..." autocomplete="off"></label>
-        <p class="muted" style="font-size:11.5px;margin-top:-8px">Local single-user prototype: uploaded text is sent to <code>api.subq.ai</code> during inference; keys are never persisted or logged.</p>
+        <p class="muted" style="font-size:11.5px;margin-top:-8px">Local single-user execution: uploaded text is sent to <code>api.subq.ai</code> during inference; keys are never persisted or logged.</p>
         <div style="margin-bottom:10px"><span class="${ready ? 'tag verified' : 'tag amber'}">${ready ? 'Ready to investigate' : 'Awaiting key & evidence'}</span></div>
         <button class="primary" style="width:100%" id="live-start" ${ready && !liveRunning ? '' : 'disabled'}>${liveRunning ? `Running (${liveElapsed.toFixed(1)}s)...` : 'Start investigation'}</button>
         ${liveRunning ? `<button class="outline" style="width:100%;margin-top:8px" id="live-cancel">Cancel investigation</button>` : ''}

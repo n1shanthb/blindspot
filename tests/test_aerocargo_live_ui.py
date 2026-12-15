@@ -30,7 +30,6 @@ def main():
     try:
         with sync_playwright() as p:
             b = p.chromium.launch(
-                executable_path=r"C:\Users\Nishanth\AppData\Local\ms-playwright\chromium-1228\chrome-win64\chrome.exe",
                 headless=True,
             )
             page = b.new_page(viewport={"width": 1440, "height": 900})

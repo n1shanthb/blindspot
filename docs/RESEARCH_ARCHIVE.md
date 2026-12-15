@@ -21,7 +21,7 @@ This document indexes the preserved research scripts, frozen targets, and histor
   - `benchmark/scripts/score_horizon_viability.py` (`python benchmark/scripts/score_horizon_viability.py --typed`)
   - `benchmark/scripts/run_horizon_viability.py`
 
-## 2. Historical Epistemic & Reasoning Benchmarks (Preserved Failures)
+## 2. Research and Evaluation Archive (Epistemic & Reasoning Benchmarks)
 
 - **Summary report:** [BENCHMARK_REPORT.md](../BENCHMARK_REPORT.md)
 - **Saved artifacts (`runs/`):**

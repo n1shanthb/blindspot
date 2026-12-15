@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from blindspot.verifier import GT_PATH, load_doc_index, verify_certificates
 
-RUNS = Path(r"e:\avent\blindspot_gate\runs")
+RUNS = Path(__file__).resolve().parent.parent.parent / "runs"
 GT = json.loads(GT_PATH.read_text(encoding="utf-8"))
 GT_BY_ID = {c["case_id"]: c for c in GT["cases"]}
 

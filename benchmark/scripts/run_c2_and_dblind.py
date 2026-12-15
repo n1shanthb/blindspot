@@ -11,7 +11,7 @@ from run_arms import _bm25_rank, load_cases, load_corpus_docs
 from blindspot.verifier import OUTPUT_PROPS
 from blindspot.verifier_v2 import GT_V2_PATH, load_corpus_records, rescore_v2
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent.parent
 RUNS = BASE / "runs"
 transport.OUTPUT = RUNS
 

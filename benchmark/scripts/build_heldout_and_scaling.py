@@ -6,7 +6,7 @@ import tarfile
 from pathlib import Path
 import tiktoken
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent.parent
 BENCH = BASE / "benchmark"
 ARC = BASE / "downloads" / "pohi-evidence.tar.gz"
 ENC = tiktoken.get_encoding("o200k_base")

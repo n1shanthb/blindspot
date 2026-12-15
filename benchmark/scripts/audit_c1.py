@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent.parent
 CORPUS = (BASE / "benchmark" / "corpus_frozen.txt").read_text(encoding="utf-8")
 DOCS = {}
 for blk in CORPUS.split("\n\n=== DOCUMENT "):

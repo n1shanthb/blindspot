@@ -13,7 +13,7 @@ import tiktoken
 from blindspot import transport
 from blindspot.verifier import OUTPUT_PROPS, load_doc_index, verify_certificates
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent.parent
 BENCH = BASE / "benchmark"
 RUNS = BASE / "runs"
 transport.OUTPUT = RUNS

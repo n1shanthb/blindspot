@@ -5,7 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-BASE = Path(r"e:\avent\blindspot_gate")
+BASE = Path(__file__).resolve().parent.parent.parent
 BENCH = BASE / "benchmark"
 RUNS = BASE / "runs"
 

@@ -11,7 +11,7 @@ SHOTS.mkdir(parents=True, exist_ok=True)
 
 
 def load_key() -> str:
-    for line in Path(r"e:\avent\.env").read_text(encoding="utf-8").splitlines():
+    for line in BASE / ".env".read_text(encoding="utf-8").splitlines():
         if line.strip().startswith("SUBQ_API_KEY="):
             return line.split("=", 1)[1].strip()
     raise RuntimeError("SUBQ_API_KEY missing")
@@ -28,7 +28,6 @@ def main():
     try:
         with sync_playwright() as p:
             b = p.chromium.launch(
-                executable_path=r"C:\Users\Nishanth\AppData\Local\ms-playwright\chromium-1228\chrome-win64\chrome.exe",
                 headless=True,
             )
             page = b.new_page(viewport={"width": 1366, "height": 900})
