@@ -25,7 +25,7 @@ from blindspot.ingest import assemble_global_context, ingest_documents
 from blindspot.pipeline_v2 import stage_b_verify
 
 RUNS = BASE / "runs"
-INV_DIR = RUNS / "investigations"
+INV_DIR = Path("/tmp/blindspot_investigations") if os.getenv("VERCEL") else (RUNS / "investigations")
 BENCH = BASE / "benchmark"
 GT_V2_PATH = BENCH / "frozen_ground_truth_v2.json"
 

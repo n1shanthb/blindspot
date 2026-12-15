@@ -6,3 +6,6 @@ __pycache__/
 runs/investigations/
 node_modules/
 demo-video/
+.vercel/
+
+.vercel
